@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "app_1_1",
+   "date": "2026-12-13",
+   "kind": "app",
+   "title": "Version 1.1: controls, fight moves and your own pins",
+   "body": "New Controls screen with PS5 and Xbox buttons for moving, fighting, guns, driving and swimming. Long-press the map to drop your own pin with a name and a note. The Guide adds a secrets checklist and money tips.",
+   "tr": {
+    "de": {
+     "title": "Version 1.1: Steuerung, Kampfmoves und eigene Pins",
+     "body": "Neu: die Steuerung mit PS5- und Xbox-Tasten für Laufen, Kämpfen, Waffen, Fahren und Schwimmen. Halte die Karte gedrückt, um einen eigenen Pin mit Namen und Notiz zu setzen. Im Guide gibt es jetzt eine Geheimnis-Checkliste und Geld-Tipps."
+    },
+    "es": {
+     "title": "Versión 1.1: controles, movimientos de pelea y tus propios pines",
+     "body": "Nueva pantalla de controles con los botones de PS5 y Xbox para moverte, pelear, disparar, conducir y nadar. Mantén pulsado el mapa para poner tu propio pin con nombre y nota. La guía añade una lista de secretos y consejos para ganar dinero."
+    },
+    "fr": {
+     "title": "Version 1.1 : commandes, coups de combat et vos propres repères",
+     "body": "Nouvel écran Commandes avec les touches PS5 et Xbox pour se déplacer, se battre, tirer, conduire et nager. Appuyez longuement sur la carte pour poser votre propre repère avec un nom et une note. Le guide ajoute une liste de secrets et des astuces pour gagner de l'argent."
+    },
+    "it": {
+     "title": "Versione 1.1: comandi, mosse di lotta e i tuoi segnaposto",
+     "body": "Nuova schermata Comandi con i tasti PS5 e Xbox per muoversi, combattere, sparare, guidare e nuotare. Tieni premuto sulla mappa per aggiungere un tuo segnaposto con nome e nota. La guida aggiunge una lista dei segreti e consigli per fare soldi."
+    },
+    "pt": {
+     "title": "Versão 1.1: controles, golpes de luta e seus próprios marcadores",
+     "body": "Nova tela de Controles com os botões de PS5 e Xbox para andar, lutar, atirar, dirigir e nadar. Toque e segure no mapa para colocar seu próprio marcador com nome e nota. O guia ganhou uma lista de segredos e dicas para ganhar dinheiro."
+    },
+    "ru": {
+     "title": "Версия 1.1: управление, приёмы в драке и свои метки",
+     "body": "Новый экран «Управление» с кнопками PS5 и Xbox для ходьбы, драк, стрельбы, вождения и плавания. Удерживайте палец на карте, чтобы поставить свою метку с названием и заметкой. В гайде появились список секретов и советы по заработку."
+    },
+    "uk": {
+     "title": "Версія 1.1: керування, прийоми в бійці та власні мітки",
+     "body": "Новий екран «Керування» з кнопками PS5 і Xbox для ходьби, бійок, стрільби, водіння та плавання. Утримуйте палець на мапі, щоб поставити власну мітку з назвою й нотаткою. У гайді з'явилися список секретів і поради, як заробити."
+    },
+    "pl": {
+     "title": "Wersja 1.1: sterowanie, ciosy w walce i własne pinezki",
+     "body": "Nowy ekran Sterowanie z przyciskami PS5 i Xbox do chodzenia, walki, strzelania, jazdy i pływania. Przytrzymaj palec na mapie, aby dodać własną pinezkę z nazwą i notatką. W poradniku jest teraz lista sekretów i porady, jak zarobić."
+    },
+    "ja": {
+     "title": "バージョン1.1：操作方法、格闘技、自分だけのピン",
+     "body": "移動、格闘、銃、運転、水泳のPS5とXboxのボタンをまとめた操作方法画面を追加。マップを長押しすると、名前とメモ付きの自分のピンを置けます。ガイドには秘密のチェックリストとお金稼ぎのコツも加わりました。"
+    },
+    "ko": {
+     "title": "버전 1.1: 조작법, 격투 기술, 나만의 핀",
+     "body": "이동, 격투, 총기, 운전, 수영에 쓰는 PS5와 Xbox 버튼을 모은 조작법 화면이 새로 생겼습니다. 지도를 길게 누르면 이름과 메모가 있는 나만의 핀을 놓을 수 있어요. 가이드에는 비밀 체크리스트와 돈 버는 팁이 추가됐습니다."
+    }
+   }
+  },
+  {
+   "id": "map_dupes_1",
+   "date": "2026-12-13",
+   "kind": "map",
+   "title": "Cleaner map: duplicate pins merged",
+   "body": "Drone and race pins that showed twice now sit once at their start point, and new encounters and relics are on the map. Anything you marked moved along with them.",
+   "pin": "G2488",
+   "tr": {
+    "de": {
+     "title": "Aufgeräumte Karte: doppelte Pins zusammengeführt",
+     "body": "Drohnen- und Rennpins, die doppelt zu sehen waren, stehen jetzt einmal an ihrem Startpunkt, und neue Begegnungen und Relikte sind auf der Karte. Deine Markierungen sind mitgewandert."
+    },
+    "es": {
+     "title": "Mapa más limpio: pines duplicados unidos",
+     "body": "Los pines de drones y carreras que salían dos veces ahora aparecen una sola vez en su punto de inicio, y hay nuevos encuentros y reliquias en el mapa. Lo que marcaste se ha movido con ellos."
+    },
+    "fr": {
+     "title": "Carte plus claire : repères en double fusionnés",
+     "body": "Les repères de drones et de courses affichés en double n'apparaissent plus qu'une fois, à leur point de départ, et de nouvelles rencontres et reliques sont sur la carte. Ce que vous aviez coché a suivi."
+    },
+    "it": {
+     "title": "Mappa più pulita: segnaposto doppi uniti",
+     "body": "I segnaposto di droni e gare che comparivano due volte ora sono uno solo al punto di partenza, e sulla mappa ci sono nuovi incontri e reliquie. Ciò che avevi segnato si è spostato con loro."
+    },
+    "pt": {
+     "title": "Mapa mais limpo: marcadores duplicados unidos",
+     "body": "Marcadores de drones e corridas que apareciam duas vezes agora ficam uma vez só no ponto de partida, e há novos encontros e relíquias no mapa. O que você marcou foi junto."
+    },
+    "ru": {
+     "title": "Карта чище: дубли меток объединены",
+     "body": "Метки дронов и гонок, которые показывались дважды, теперь стоят один раз в точке старта, а на карте появились новые встречи и реликвии. Ваши отметки перенесены вместе с ними."
+    },
+    "uk": {
+     "title": "Чистіша мапа: дублікати міток об'єднано",
+     "body": "Мітки дронів і перегонів, що показувалися двічі, тепер стоять один раз у точці старту, а на мапі з'явилися нові зустрічі та реліквії. Ваші позначки перенесено разом із ними."
+    },
+    "pl": {
+     "title": "Czystsza mapa: zdublowane pinezki połączone",
+     "body": "Pinezki dronów i wyścigów, które pokazywały się podwójnie, są teraz raz w punkcie startu, a na mapie są nowe spotkania i relikwie. Twoje oznaczenia przeniosły się razem z nimi."
+    },
+    "ja": {
+     "title": "マップを整理：重複したピンを統合",
+     "body": "二重に表示されていたドローンとレースのピンは、スタート地点に1つだけになりました。新しい遭遇イベントと遺物もマップに追加。付けた印も一緒に移っています。"
+    },
+    "ko": {
+     "title": "더 깔끔해진 지도: 중복 핀 통합",
+     "body": "두 번 표시되던 드론과 레이스 핀이 이제 출발 지점에 하나만 있고, 새로운 조우 이벤트와 유물도 지도에 추가됐습니다. 표시해 둔 것도 함께 옮겨졌어요."
+    }
+   }
+  },
+  {
+   "id": "find_monument_7304",
+   "date": "2026-11-30",
+   "kind": "find",
+   "title": "Players cracked the four horses monument code",
+   "body": "Each horse at the Monument of Leonidan Supremacy carries a symbol tied to another landmark. Put together with two clue emails, they give 7304: the code for the upstairs keypad in Evergreen Cabin at Lake Tallaloko (after Chapter 2). Inside are a one-of-a-kind knife and jewellery worth over $60,000.",
+   "source": "Reddit players, reported by Rockstar Intel",
+   "link": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
+   "pin": "L3754",
+   "tr": {
+    "de": {
+     "title": "Spieler knacken den Code am Vier-Pferde-Denkmal",
+     "body": "Jedes Pferd am Monument of Leonidan Supremacy trägt ein Symbol, das zu einem anderen Wahrzeichen gehört. Zusammen mit zwei Hinweis-E-Mails ergibt das 7304: den Code für das Tastenfeld oben in der Evergreen Cabin am Lake Tallaloko (ab Kapitel 2). Drinnen liegen ein einzigartiges Messer und Schmuck im Wert von über $60.000."
+    },
+    "es": {
+     "title": "Los jugadores descifran el código del monumento de los cuatro caballos",
+     "body": "Cada caballo del Monument of Leonidan Supremacy lleva un símbolo ligado a otro lugar emblemático. Junto con dos correos con pistas, dan 7304: el código del teclado del piso de arriba de Evergreen Cabin, en Lake Tallaloko (después del capítulo 2). Dentro hay un cuchillo único y joyas por más de $60.000."
+    },
+    "fr": {
+     "title": "Les joueurs ont percé le code du monument aux quatre chevaux",
+     "body": "Chaque cheval du Monument of Leonidan Supremacy porte un symbole lié à un autre lieu célèbre. Avec deux e-mails d'indices, ils donnent 7304 : le code du clavier à l'étage d'Evergreen Cabin, à Lake Tallaloko (après le chapitre 2). À l'intérieur : un couteau unique et des bijoux valant plus de 60 000 $."
+    },
+    "it": {
+     "title": "I giocatori hanno svelato il codice del monumento dei quattro cavalli",
+     "body": "Ogni cavallo del Monument of Leonidan Supremacy porta un simbolo legato a un altro luogo famoso. Insieme a due email con indizi danno 7304: il codice del tastierino al piano di sopra di Evergreen Cabin, a Lake Tallaloko (dopo il capitolo 2). Dentro ci sono un coltello unico e gioielli per oltre $60.000."
+    },
+    "pt": {
+     "title": "Jogadores decifraram o código do monumento dos quatro cavalos",
+     "body": "Cada cavalo do Monument of Leonidan Supremacy tem um símbolo ligado a outro ponto famoso. Junto com dois e-mails de pistas, eles formam 7304: o código do teclado no andar de cima da Evergreen Cabin, no Lake Tallaloko (depois do capítulo 2). Lá dentro há uma faca única e joias que valem mais de $60.000."
+    },
+    "ru": {
+     "title": "Игроки разгадали код памятника с четырьмя лошадьми",
+     "body": "На каждой лошади у Monument of Leonidan Supremacy есть символ, связанный с другой достопримечательностью. Вместе с двумя письмами-подсказками они дают 7304 — код от панели на втором этаже Evergreen Cabin у Lake Tallaloko (после главы 2). Внутри уникальный нож и украшения дороже $60 000."
+    },
+    "uk": {
+     "title": "Гравці розгадали код пам'ятника з чотирма кіньми",
+     "body": "На кожному коні біля Monument of Leonidan Supremacy є символ, пов'язаний з іншою пам'яткою. Разом із двома листами-підказками вони дають 7304 — код від панелі на другому поверсі Evergreen Cabin біля Lake Tallaloko (після розділу 2). Усередині унікальний ніж і прикраси на понад $60 000."
+    },
+    "pl": {
+     "title": "Gracze złamali kod pomnika czterech koni",
+     "body": "Każdy koń przy Monument of Leonidan Supremacy ma symbol powiązany z innym znanym miejscem. Razem z dwoma e-mailami ze wskazówkami dają 7304: kod do klawiatury na piętrze Evergreen Cabin nad Lake Tallaloko (po rozdziale 2). W środku czeka unikatowy nóż i biżuteria warta ponad $60 000."
+    },
+    "ja": {
+     "title": "4頭の馬の記念碑のコードをプレイヤーが解読",
+     "body": "Monument of Leonidan Supremacyの馬には、それぞれ別の名所につながるシンボルが刻まれています。ヒントの2通のメールと合わせると7304になり、Lake TallalokoのEvergreen Cabin 2階にあるキーパッドが開きます（チャプター2以降）。中には一点物のナイフと$60,000以上の宝飾品があります。"
+    },
+    "ko": {
+     "title": "플레이어들이 네 마리 말 기념비 코드를 풀었습니다",
+     "body": "Monument of Leonidan Supremacy의 말마다 다른 명소와 연결된 상징이 있습니다. 단서 이메일 두 통과 합치면 7304가 되고, Lake Tallaloko의 Evergreen Cabin 2층 키패드 코드입니다(챕터 2 이후). 안에는 하나뿐인 칼과 $60,000가 넘는 보석이 있어요."
+    }
+   }
+  }
+ ]
+}
