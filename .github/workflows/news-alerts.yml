@@ -1,0 +1,45 @@
+# News alerts for "Cheats & Map for GTA 6".
+#
+# Lives in the hosted-content repo (Falliot/CandlesUp) as
+# .github/workflows/news-alerts.yml, next to a copy of send.py at
+# gta6-companion/push/send.py. After a merge that changes news.json it sends
+# one alert for the newest new item that has "push": true.
+#
+# Secret FIREBASE_SERVICE_ACCOUNT: the JSON of a Firebase service account
+# key (Firebase console > Project settings > Service accounts). Set it in
+# the repo's Settings > Secrets and variables > Actions; never commit it.
+name: News alerts
+
+on:
+  push:
+    branches: [main]
+    paths: [gta6-companion/news.json]
+
+permissions:
+  contents: read
+
+concurrency: news-alerts
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Send the alert
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # The feed as it was before this push; no alert if it did not exist.
+          if git cat-file -e "$BEFORE:gta6-companion/news.json" 2>/dev/null; then
+            git show "$BEFORE:gta6-companion/news.json" > /tmp/old-news.json
+            python3 gta6-companion/push/send.py gta6-companion/news.json /tmp/old-news.json
+          else
+            echo "no earlier news.json: nothing sent"
+          fi
