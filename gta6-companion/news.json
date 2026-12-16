@@ -1,6 +1,87 @@
 {
- "version": 1,
+ "version": 2,
  "items": [
+  {
+   "id": "find_electric_fang",
+   "date": "2026-12-15",
+   "kind": "find",
+   "push": true,
+   "title": "A secret tattoo hides in Electric Fang",
+   "body": "Use the arcade machine inside Electric Fang Tattoo on Coral Avenue in Stockyard. The shop flashes neon for a few seconds and a hidden back tattoo unlocks. Buy it, use the machine again, and a new T-shirt appears at Stock 305. Needs the Ultimate Edition; Lucia can get tattoos from Chapter 2.",
+   "source": "Enigma Gaming, reported by PlayStation LifeStyle",
+   "link": "https://www.playstationlifestyle.net/2026/12/15/gta-6-bizarre-tattoo-shop-unexpected-surprise",
+   "pin": "L1482",
+   "tr": {
+    "de": {
+     "title": "Im Electric Fang versteckt sich ein geheimes Tattoo",
+     "body": "Benutze den Arcade-Automaten im Electric Fang Tattoo an der Coral Avenue in Stockyard. Der Laden leuchtet ein paar Sekunden in Neonfarben und ein verstecktes Rückentattoo wird freigeschaltet. Kaufe es, benutze den Automaten noch einmal, und bei Stock 305 gibt es ein neues T-Shirt. Nur mit der Ultimate Edition; Lucia kann ab Kapitel 2 Tattoos bekommen."
+    },
+    "es": {
+     "title": "Electric Fang esconde un tatuaje secreto",
+     "body": "Usa la máquina recreativa de Electric Fang Tattoo, en Coral Avenue, Stockyard. El local se ilumina con neones unos segundos y se desbloquea un tatuaje oculto para la espalda. Cómpralo, usa la máquina otra vez y aparecerá una camiseta nueva en Stock 305. Requiere la Ultimate Edition; Lucia puede tatuarse desde el capítulo 2."
+    },
+    "fr": {
+     "title": "Un tatouage secret se cache chez Electric Fang",
+     "body": "Utilisez la borne d'arcade d'Electric Fang Tattoo, sur Coral Avenue à Stockyard. Le salon s'illumine de néons quelques secondes et un tatouage de dos caché se débloque. Achetez-le, relancez la borne, et un nouveau t-shirt apparaît chez Stock 305. Il faut l'Ultimate Edition ; Lucia peut se faire tatouer à partir du chapitre 2."
+    },
+    "it": {
+     "title": "Da Electric Fang si nasconde un tatuaggio segreto",
+     "body": "Usa il cabinato arcade dentro Electric Fang Tattoo, in Coral Avenue a Stockyard. Il negozio si accende di neon per qualche secondo e si sblocca un tatuaggio nascosto per la schiena. Compralo, usa di nuovo il cabinato e da Stock 305 compare una nuova maglietta. Serve la Ultimate Edition; Lucia può tatuarsi dal capitolo 2."
+    },
+    "pt": {
+     "title": "O Electric Fang esconde uma tatuagem secreta",
+     "body": "Use a máquina de arcade dentro do Electric Fang Tattoo, na Coral Avenue, em Stockyard. A loja pisca em neon por alguns segundos e uma tatuagem escondida para as costas é liberada. Compre a tatuagem, use a máquina de novo e uma camiseta nova aparece na Stock 305. Exige a Ultimate Edition; Lucia pode se tatuar a partir do capítulo 2."
+    },
+    "ru": {
+     "title": "В Electric Fang спрятана секретная татуировка",
+     "body": "Включите аркадный автомат в салоне Electric Fang Tattoo на Coral Avenue в Stockyard. Салон на несколько секунд вспыхнет неоном, и откроется скрытая татуировка на спину. Купите её и включите автомат ещё раз: в Stock 305 появится новая футболка. Нужна Ultimate Edition; Люсия может делать татуировки с главы 2."
+    },
+    "uk": {
+     "title": "В Electric Fang сховане секретне татуювання",
+     "body": "Увімкніть аркадний автомат у салоні Electric Fang Tattoo на Coral Avenue в Stockyard. Салон на кілька секунд спалахне неоном, і відкриється приховане татуювання на спину. Купіть його та ввімкніть автомат ще раз: у Stock 305 з'явиться нова футболка. Потрібна Ultimate Edition; Люсія може робити татуювання з розділу 2."
+    },
+    "pl": {
+     "title": "W Electric Fang ukryto sekretny tatuaż",
+     "body": "Użyj automatu arcade w salonie Electric Fang Tattoo przy Coral Avenue w Stockyard. Salon na kilka sekund rozbłyśnie neonami i odblokuje się ukryty tatuaż na plecy. Kup go, użyj automatu jeszcze raz, a w Stock 305 pojawi się nowa koszulka. Wymaga Ultimate Edition; Lucia może się tatuować od rozdziału 2."
+    },
+    "ja": {
+     "title": "Electric Fangに隠しタトゥーがある",
+     "body": "StockyardのCoral AvenueにあるElectric Fang Tattooで、店内のアーケード筐体を使いましょう。店内が数秒間ネオンに光り、隠された背中のタトゥーが解放されます。それを購入してもう一度筐体を使うと、Stock 305に新しいTシャツが並びます。Ultimate Editionが必要です。ルシアがタトゥーを入れられるのはチャプター2からです。"
+    },
+    "ko": {
+     "title": "Electric Fang에 숨겨진 비밀 타투",
+     "body": "Stockyard의 Coral Avenue에 있는 Electric Fang Tattoo에서 가게 안 아케이드 기계를 사용하세요. 가게가 몇 초 동안 네온으로 번쩍이고 숨겨진 등 타투가 해금됩니다. 타투를 산 뒤 기계를 다시 사용하면 Stock 305에 새 티셔츠가 생깁니다. Ultimate Edition이 필요하며, 루시아는 챕터 2부터 타투를 할 수 있어요."
+    },
+    "nl": {
+     "title": "In Electric Fang zit een geheime tattoo verstopt",
+     "body": "Gebruik de arcadekast in Electric Fang Tattoo aan Coral Avenue in Stockyard. De zaak licht een paar seconden op in neon en er komt een verborgen rugtattoo vrij. Koop hem, gebruik de kast nog een keer en bij Stock 305 ligt een nieuw T-shirt. Alleen met de Ultimate Edition; Lucia kan vanaf hoofdstuk 2 tattoos laten zetten."
+    },
+    "tr": {
+     "title": "Electric Fang'de gizli bir dövme saklı",
+     "body": "Stockyard'da Coral Avenue'daki Electric Fang Tattoo'nun içindeki atari makinesini kullan. Dükkân birkaç saniyeliğine neon ışıklarla parlar ve gizli bir sırt dövmesi açılır. Dövmeyi satın al, makineyi bir kez daha kullan; Stock 305'te yeni bir tişört çıkar. Ultimate Edition gerekir; Lucia 2. bölümden itibaren dövme yaptırabilir."
+    },
+    "vi": {
+     "title": "Electric Fang giấu một hình xăm bí mật",
+     "body": "Hãy dùng máy arcade trong tiệm Electric Fang Tattoo trên Coral Avenue ở Stockyard. Cả tiệm sáng rực đèn neon trong vài giây và một hình xăm lưng ẩn được mở khóa. Mua hình xăm đó, dùng máy thêm lần nữa và một chiếc áo thun mới sẽ xuất hiện ở Stock 305. Cần có Ultimate Edition; Lucia xăm được từ chương 2."
+    },
+    "el": {
+     "title": "Ένα κρυφό τατουάζ στο Electric Fang",
+     "body": "Χρησιμοποίησε το arcade μέσα στο Electric Fang Tattoo, στην Coral Avenue του Stockyard. Το μαγαζί φωτίζεται με νέον για λίγα δευτερόλεπτα και ξεκλειδώνεται ένα κρυφό τατουάζ πλάτης. Αγόρασέ το, χρησιμοποίησε ξανά το arcade και στο Stock 305 εμφανίζεται ένα νέο μπλουζάκι. Χρειάζεται η Ultimate Edition· η Lucia μπορεί να κάνει τατουάζ από το κεφάλαιο 2."
+    },
+    "zh": {
+     "title": "Electric Fang 裡藏著一款秘密刺青",
+     "body": "到 Stockyard 的 Coral Avenue，使用 Electric Fang Tattoo 店內的街機。整間店會閃爍幾秒霓虹燈光，並解鎖一款隱藏的背部刺青。買下它後再用一次街機，Stock 305 就會出現一件新 T 恤。需要 Ultimate Edition；Lucia 從第 2 章起才能刺青。"
+    },
+    "th": {
+     "title": "Electric Fang ซ่อนรอยสักลับเอาไว้",
+     "body": "ใช้ตู้เกมอาร์เคดในร้าน Electric Fang Tattoo บน Coral Avenue ย่าน Stockyard ร้านจะสว่างวาบด้วยแสงนีออนไม่กี่วินาที แล้วรอยสักกลางหลังที่ซ่อนอยู่จะปลดล็อก ซื้อรอยสักนั้น แล้วใช้ตู้เกมอีกครั้ง จะมีเสื้อยืดตัวใหม่ที่ร้าน Stock 305 ต้องมี Ultimate Edition และ Lucia สักได้ตั้งแต่บทที่ 2"
+    },
+    "id": {
+     "title": "Ada tato rahasia di Electric Fang",
+     "body": "Gunakan mesin arcade di dalam Electric Fang Tattoo di Coral Avenue, Stockyard. Toko akan menyala neon selama beberapa detik dan tato punggung tersembunyi terbuka. Beli tatonya, gunakan mesin itu sekali lagi, dan kaus baru muncul di Stock 305. Perlu Ultimate Edition; Lucia bisa ditato mulai Bab 2."
+    }
+   }
+  },
   {
    "id": "app_1_1",
    "date": "2026-12-13",
@@ -47,6 +128,34 @@
     "ko": {
      "title": "버전 1.1: 조작법, 격투 기술, 나만의 핀",
      "body": "이동, 격투, 총기, 운전, 수영에 쓰는 PS5와 Xbox 버튼을 모은 조작법 화면이 새로 생겼습니다. 지도를 길게 누르면 이름과 메모가 있는 나만의 핀을 놓을 수 있어요. 가이드에는 비밀 체크리스트와 돈 버는 팁이 추가됐습니다."
+    },
+    "nl": {
+     "title": "Versie 1.1: besturing, vechtmoves en je eigen pins",
+     "body": "Nieuw scherm Besturing met PS5- en Xbox-knoppen voor bewegen, vechten, wapens, rijden en zwemmen. Houd de kaart ingedrukt om je eigen pin met een naam en een notitie te plaatsen. De Gids krijgt een checklist met geheimen en geldtips."
+    },
+    "tr": {
+     "title": "Sürüm 1.1: kontroller, dövüş hareketleri ve kendi pinlerin",
+     "body": "Hareket, dövüş, silahlar, sürüş ve yüzme için PS5 ve Xbox tuşlarını gösteren yeni Kontroller ekranı. Haritaya uzun basarak adı ve notu olan kendi pinini bırak. Rehbere bir sırlar listesi ve para ipuçları eklendi."
+    },
+    "vi": {
+     "title": "Phiên bản 1.1: điều khiển, đòn đánh và ghim của riêng bạn",
+     "body": "Màn hình Điều khiển mới với các nút PS5 và Xbox cho di chuyển, chiến đấu, súng, lái xe và bơi. Nhấn giữ bản đồ để thả ghim của riêng bạn kèm tên và ghi chú. Phần Hướng dẫn có thêm danh sách bí mật và mẹo kiếm tiền."
+    },
+    "el": {
+     "title": "Έκδοση 1.1: χειρισμός, κινήσεις μάχης και τα δικά σου pins",
+     "body": "Νέα οθόνη Χειρισμός με τα κουμπιά PS5 και Xbox για κίνηση, μάχη, όπλα, οδήγηση και κολύμπι. Πάτησε παρατεταμένα στον χάρτη για να βάλεις το δικό σου pin με όνομα και σημείωση. Ο Οδηγός αποκτά λίστα με μυστικά και συμβουλές για χρήματα."
+    },
+    "zh": {
+     "title": "1.1 版：操作、格鬥招式和你自己的圖釘",
+     "body": "全新的「操作」畫面，列出移動、格鬥、槍械、駕駛和游泳的 PS5 與 Xbox 按鍵。長按地圖即可放下自己的圖釘，並加上名稱和備註。「攻略」新增秘密清單和賺錢訣竅。"
+    },
+    "th": {
+     "title": "เวอร์ชัน 1.1: การควบคุม ท่าต่อสู้ และหมุดของคุณเอง",
+     "body": "หน้าจอการควบคุมใหม่ แสดงปุ่ม PS5 และ Xbox สำหรับการเคลื่อนที่ การต่อสู้ ปืน การขับขี่ และการว่ายน้ำ กดค้างบนแผนที่เพื่อปักหมุดของคุณเองพร้อมชื่อและโน้ต คู่มือมีเช็กลิสต์ความลับและเคล็ดลับหาเงินเพิ่มเข้ามา"
+    },
+    "id": {
+     "title": "Versi 1.1: kontrol, jurus bertarung, dan pin milikmu",
+     "body": "Layar Kontrol baru dengan tombol PS5 dan Xbox untuk bergerak, bertarung, senjata, mengemudi, dan berenang. Tekan lama peta untuk menaruh pin milikmu dengan nama dan catatan. Panduan kini punya daftar rahasia dan tips uang."
     }
    }
   },
@@ -97,6 +206,353 @@
     "ko": {
      "title": "더 깔끔해진 지도: 중복 핀 통합",
      "body": "두 번 표시되던 드론과 레이스 핀이 이제 출발 지점에 하나만 있고, 새로운 조우 이벤트와 유물도 지도에 추가됐습니다. 표시해 둔 것도 함께 옮겨졌어요."
+    },
+    "nl": {
+     "title": "Opgeruimde kaart: dubbele pins samengevoegd",
+     "body": "Drone- en racepins die dubbel stonden, staan nu één keer op hun startpunt, en er staan nieuwe ontmoetingen en relikwieën op de kaart. Alles wat je had afgevinkt is meeverhuisd."
+    },
+    "tr": {
+     "title": "Daha temiz harita: yinelenen pinler birleştirildi",
+     "body": "İki kez görünen dron ve yarış pinleri artık başlangıç noktalarında bir kez duruyor; haritaya yeni karşılaşmalar ve kalıntılar eklendi. İşaretlediğin her şey onlarla birlikte taşındı."
+    },
+    "vi": {
+     "title": "Bản đồ gọn hơn: đã gộp các ghim trùng",
+     "body": "Các ghim drone và đua xe từng hiện hai lần giờ chỉ còn một ghim tại điểm xuất phát, và bản đồ có thêm các cuộc chạm trán và di vật mới. Mọi thứ bạn đã đánh dấu đều được chuyển theo."
+    },
+    "el": {
+     "title": "Πιο καθαρός χάρτης: τα διπλά pins ενώθηκαν",
+     "body": "Τα pins για drones και αγώνες που εμφανίζονταν δύο φορές τώρα υπάρχουν μία φορά, στο σημείο εκκίνησης, και στον χάρτη μπήκαν νέες συναντήσεις και κειμήλια. Ό,τι είχες σημειώσει μεταφέρθηκε μαζί τους."
+    },
+    "zh": {
+     "title": "更清爽的地圖：重複的圖釘已合併",
+     "body": "之前重複顯示的無人機和競速圖釘，現在只會在起點出現一次，地圖上也新增了遭遇事件和遺物。你標記過的內容都已一併轉移。"
+    },
+    "th": {
+     "title": "แผนที่สะอาดขึ้น: รวมหมุดที่ซ้ำกันแล้ว",
+     "body": "หมุดโดรนและหมุดการแข่งที่เคยแสดงซ้ำสองครั้ง ตอนนี้เหลือหมุดเดียวที่จุดเริ่มต้น และมีเหตุการณ์กับโบราณวัตถุใหม่บนแผนที่ ทุกอย่างที่คุณทำเครื่องหมายไว้ถูกย้ายตามมาด้วย"
+    },
+    "id": {
+     "title": "Peta lebih rapi: pin ganda digabung",
+     "body": "Pin drone dan balapan yang tampil dua kali kini hanya muncul sekali di titik awalnya, dan ada pertemuan serta relik baru di peta. Semua yang sudah kamu tandai ikut dipindahkan."
+    }
+   }
+  },
+  {
+   "id": "find_burg_labs",
+   "date": "2026-12-10",
+   "kind": "find",
+   "title": "Sunken Burg Industries labs off Little Hardin Island",
+   "body": "Big yellow buoys in the sea east of Little Hardin Island mark an abandoned Burg Industries lab on the seabed. Dive down and swim in through the hatch underneath. Inside are scuba gear, staff emails about the shutdown and a poem that points to the four monuments behind the Evergreen Cabin code. Players count five of these labs. The map button shows the island's lighthouse; the buoys are out to sea, east of it.",
+   "source": "Enigma Gaming, reported by PlayStation LifeStyle",
+   "link": "https://www.playstationlifestyle.net/2026/12/11/gta-6-underwater-easter-egg-burg-industries",
+   "pin": "L3422",
+   "tr": {
+    "de": {
+     "title": "Versunkene Labore von Burg Industries vor Little Hardin Island",
+     "body": "Große gelbe Bojen im Meer östlich von Little Hardin Island markieren ein verlassenes Labor von Burg Industries auf dem Meeresgrund. Tauche hinab und schwimme durch die Luke an der Unterseite hinein. Drinnen findest du Tauchausrüstung, Mitarbeiter-E-Mails zur Schließung und ein Gedicht, das zu den vier Denkmälern hinter dem Code der Evergreen Cabin führt. Spieler zählen fünf dieser Labore. Der Kartenknopf zeigt den Leuchtturm der Insel; die Bojen liegen östlich davon auf dem Meer."
+    },
+    "es": {
+     "title": "Laboratorios hundidos de Burg Industries frente a Little Hardin Island",
+     "body": "Unas grandes boyas amarillas en el mar, al este de Little Hardin Island, marcan un laboratorio abandonado de Burg Industries en el fondo. Bucea y entra por la escotilla de la parte inferior. Dentro hay equipo de buceo, correos del personal sobre el cierre y un poema que apunta a los cuatro monumentos del código de Evergreen Cabin. Los jugadores cuentan cinco laboratorios así. El botón del mapa muestra el faro de la isla; las boyas están mar adentro, al este."
+    },
+    "fr": {
+     "title": "Des labos Burg Industries engloutis au large de Little Hardin Island",
+     "body": "De grosses bouées jaunes en mer, à l'est de Little Hardin Island, signalent un laboratoire Burg Industries abandonné au fond de l'eau. Plongez et entrez par la trappe située en dessous. À l'intérieur : du matériel de plongée, des e-mails du personnel sur la fermeture et un poème qui renvoie aux quatre monuments du code d'Evergreen Cabin. Les joueurs comptent cinq laboratoires de ce type. Le bouton de la carte montre le phare de l'île ; les bouées sont au large, à l'est."
+    },
+    "it": {
+     "title": "Laboratori Burg Industries sommersi al largo di Little Hardin Island",
+     "body": "Grandi boe gialle in mare, a est di Little Hardin Island, segnalano un laboratorio abbandonato della Burg Industries sul fondale. Immergiti ed entra dal portello sul lato inferiore. Dentro ci sono attrezzatura da sub, email del personale sulla chiusura e una poesia che rimanda ai quattro monumenti del codice di Evergreen Cabin. I giocatori contano cinque laboratori così. Il pulsante della mappa mostra il faro dell'isola; le boe sono al largo, a est."
+    },
+    "pt": {
+     "title": "Laboratórios submersos da Burg Industries perto de Little Hardin Island",
+     "body": "Grandes boias amarelas no mar, a leste de Little Hardin Island, marcam um laboratório abandonado da Burg Industries no fundo do mar. Mergulhe e entre pela escotilha na parte de baixo. Lá dentro há equipamento de mergulho, e-mails da equipe sobre o fechamento e um poema que aponta para os quatro monumentos do código da Evergreen Cabin. Os jogadores contam cinco laboratórios assim. O botão do mapa mostra o farol da ilha; as boias ficam em alto-mar, a leste."
+    },
+    "ru": {
+     "title": "Затонувшие лаборатории Burg Industries у Little Hardin Island",
+     "body": "Большие жёлтые буи в море к востоку от Little Hardin Island отмечают заброшенную лабораторию Burg Industries на дне. Нырните и заплывите внутрь через люк снизу. Внутри лежат снаряжение для дайвинга, письма сотрудников о закрытии и стихотворение, которое указывает на четыре памятника из загадки с кодом Evergreen Cabin. Игроки насчитали пять таких лабораторий. Кнопка карты показывает маяк на острове; буи находятся в море к востоку от него."
+    },
+    "uk": {
+     "title": "Затонулі лабораторії Burg Industries біля Little Hardin Island",
+     "body": "Великі жовті буї в морі на схід від Little Hardin Island позначають покинуту лабораторію Burg Industries на дні. Пірніть і запливіть усередину через люк знизу. Усередині лежать спорядження для дайвінгу, листи працівників про закриття та вірш, що вказує на чотири пам'ятники із загадки з кодом Evergreen Cabin. Гравці нарахували п'ять таких лабораторій. Кнопка карти показує маяк на острові; буї розташовані в морі на схід від нього."
+    },
+    "pl": {
+     "title": "Zatopione laboratoria Burg Industries koło Little Hardin Island",
+     "body": "Duże żółte boje na morzu na wschód od Little Hardin Island oznaczają opuszczone laboratorium Burg Industries na dnie. Zanurkuj i wpłyń do środka przez właz od spodu. W środku są sprzęt do nurkowania, e-maile pracowników o zamknięciu i wiersz, który wskazuje cztery pomniki z zagadki z kodem do Evergreen Cabin. Gracze naliczyli pięć takich laboratoriów. Przycisk mapy pokazuje latarnię na wyspie; boje są na morzu, na wschód od niej."
+    },
+    "ja": {
+     "title": "Little Hardin Island沖に沈んだBurg Industriesの研究所",
+     "body": "Little Hardin Islandの東の海に浮かぶ大きな黄色いブイは、海底に放棄されたBurg Industriesの研究所の目印です。潜って、底面のハッチから中に入りましょう。中にはスキューバ装備、閉鎖についての社員メール、そしてEvergreen Cabinのコードにつながる4つの記念碑を示す詩があります。プレイヤーによると研究所は5か所あるようです。マップボタンは島の灯台を表示します。ブイはその東の沖合にあります。"
+    },
+    "ko": {
+     "title": "Little Hardin Island 앞바다에 가라앉은 Burg Industries 연구소",
+     "body": "Little Hardin Island 동쪽 바다의 큰 노란 부표는 해저에 버려진 Burg Industries 연구소를 표시합니다. 잠수해서 아래쪽 해치로 들어가세요. 안에는 스쿠버 장비, 폐쇄에 관한 직원 이메일, 그리고 Evergreen Cabin 코드와 연결된 네 기념비를 가리키는 시가 있습니다. 플레이어들은 이런 연구소가 다섯 곳이라고 합니다. 지도 버튼은 섬의 등대를 보여 주며, 부표는 그 동쪽 바다에 있어요."
+    },
+    "nl": {
+     "title": "Gezonken labs van Burg Industries bij Little Hardin Island",
+     "body": "Grote gele boeien in zee ten oosten van Little Hardin Island markeren een verlaten lab van Burg Industries op de zeebodem. Duik omlaag en zwem naar binnen via het luik aan de onderkant. Binnen liggen duikspullen, e-mails van personeel over de sluiting en een gedicht dat wijst naar de vier monumenten achter de code van Evergreen Cabin. Spelers tellen vijf van deze labs. De kaartknop toont de vuurtoren van het eiland; de boeien liggen ten oosten daarvan op zee."
+    },
+    "tr": {
+     "title": "Little Hardin Island açıklarında batık Burg Industries laboratuvarları",
+     "body": "Little Hardin Island'ın doğusunda, denizdeki büyük sarı şamandıralar deniz dibinde terk edilmiş bir Burg Industries laboratuvarını gösterir. Dal ve alttaki kapaktan içeri yüz. İçeride dalış ekipmanı, kapanışla ilgili personel e-postaları ve Evergreen Cabin kodunun arkasındaki dört anıta işaret eden bir şiir var. Oyuncular bu laboratuvarlardan beş tane sayıyor. Harita düğmesi adanın deniz fenerini gösterir; şamandıralar onun doğusunda, açıktadır."
+    },
+    "vi": {
+     "title": "Các phòng thí nghiệm Burg Industries chìm ngoài khơi Little Hardin Island",
+     "body": "Những chiếc phao vàng lớn trên biển phía đông Little Hardin Island đánh dấu một phòng thí nghiệm Burg Industries bị bỏ hoang dưới đáy biển. Hãy lặn xuống và bơi vào qua cửa sập ở mặt dưới. Bên trong có đồ lặn, email của nhân viên về việc đóng cửa và một bài thơ chỉ tới bốn tượng đài đứng sau mật mã của Evergreen Cabin. Người chơi đếm được năm phòng thí nghiệm như vậy. Nút bản đồ hiển thị ngọn hải đăng của đảo; các phao nằm ngoài biển, về phía đông."
+    },
+    "el": {
+     "title": "Βυθισμένα εργαστήρια της Burg Industries ανοιχτά του Little Hardin Island",
+     "body": "Μεγάλες κίτρινες σημαδούρες στη θάλασσα, ανατολικά του Little Hardin Island, δείχνουν ένα εγκαταλελειμμένο εργαστήριο της Burg Industries στον βυθό. Βούτηξε και μπες από την καταπακτή στο κάτω μέρος. Μέσα θα βρεις εξοπλισμό κατάδυσης, email του προσωπικού για το κλείσιμο και ένα ποίημα που οδηγεί στα τέσσερα μνημεία πίσω από τον κωδικό του Evergreen Cabin. Οι παίκτες μετρούν πέντε τέτοια εργαστήρια. Το κουμπί του χάρτη δείχνει τον φάρο του νησιού· οι σημαδούρες είναι στα ανοιχτά, ανατολικά του."
+    },
+    "zh": {
+     "title": "Little Hardin Island 外海沉沒的 Burg Industries 實驗室",
+     "body": "Little Hardin Island 以東海面上的大型黃色浮標，標示著海底一座廢棄的 Burg Industries 實驗室。潛下去，從底部的艙口游進去。裡面有潛水裝備、員工談論關閉的電子郵件，還有一首詩，指向 Evergreen Cabin 密碼背後的四座紀念碑。玩家數出共有五座這樣的實驗室。地圖按鈕會顯示島上的燈塔；浮標在燈塔以東的海上。"
+    },
+    "th": {
+     "title": "แล็บ Burg Industries ที่จมอยู่นอกชายฝั่ง Little Hardin Island",
+     "body": "ทุ่นสีเหลืองขนาดใหญ่ในทะเลทางตะวันออกของ Little Hardin Island คือจุดสังเกตของแล็บร้างของ Burg Industries ที่อยู่ก้นทะเล ดำน้ำลงไปแล้วว่ายเข้าทางประตูด้านใต้ ข้างในมีอุปกรณ์ดำน้ำ อีเมลของพนักงานเรื่องการปิดแล็บ และบทกลอนที่ชี้ไปยังอนุสาวรีย์ทั้งสี่ซึ่งเป็นที่มาของรหัส Evergreen Cabin ผู้เล่นนับแล็บแบบนี้ได้ห้าแห่ง ปุ่มแผนที่จะแสดงประภาคารของเกาะ ส่วนทุ่นอยู่กลางทะเลทางตะวันออกของประภาคาร"
+    },
+    "id": {
+     "title": "Lab Burg Industries yang tenggelam di lepas Little Hardin Island",
+     "body": "Pelampung kuning besar di laut sebelah timur Little Hardin Island menandai lab Burg Industries yang terbengkalai di dasar laut. Menyelamlah dan masuk lewat palka di bagian bawah. Di dalamnya ada perlengkapan selam, email staf tentang penutupan, dan puisi yang menunjuk ke empat monumen di balik kode Evergreen Cabin. Pemain menghitung ada lima lab seperti ini. Tombol peta menampilkan mercusuar pulau; pelampungnya ada di laut, di sebelah timurnya."
+    }
+   }
+  },
+  {
+   "id": "find_liberty_city_ship",
+   "date": "2026-12-09",
+   "kind": "find",
+   "title": "A Liberty City clue on a cargo ship in Millport",
+   "body": "The cargo ship Platypus IV in Millport carries a map of Liberty City and the number 290428. Players read it as 29 April 2028, twenty years after GTA IV came out. Rockstar has said nothing, so take it as a fun nod, not an announcement.",
+   "source": "Players on X, reported by PlayStation LifeStyle",
+   "link": "https://www.playstationlifestyle.net/2026/12/10/gta-6-liberty-city-clue-gta-4-comeback",
+   "pin": "L1984",
+   "tr": {
+    "de": {
+     "title": "Ein Liberty-City-Hinweis auf einem Frachtschiff in Millport",
+     "body": "Auf dem Frachtschiff Platypus IV in Millport finden sich eine Karte von Liberty City und die Zahl 290428. Spieler lesen sie als 29. April 2028, zwanzig Jahre nach dem Erscheinen von GTA IV. Rockstar hat nichts dazu gesagt: also eine nette Anspielung, keine Ankündigung."
+    },
+    "es": {
+     "title": "Una pista de Liberty City en un carguero de Millport",
+     "body": "El carguero Platypus IV, en Millport, lleva un mapa de Liberty City y el número 290428. Los jugadores lo leen como 29 de abril de 2028, veinte años después del lanzamiento de GTA IV. Rockstar no ha dicho nada, así que tómalo como un guiño, no como un anuncio."
+    },
+    "fr": {
+     "title": "Un indice sur Liberty City à bord d'un cargo à Millport",
+     "body": "Le cargo Platypus IV, à Millport, porte une carte de Liberty City et le nombre 290428. Les joueurs y lisent le 29 avril 2028, vingt ans après la sortie de GTA IV. Rockstar n'a rien dit : prenez-le comme un clin d'œil, pas comme une annonce."
+    },
+    "it": {
+     "title": "Un indizio su Liberty City su una nave cargo a Millport",
+     "body": "La nave cargo Platypus IV, a Millport, porta una mappa di Liberty City e il numero 290428. I giocatori lo leggono come 29 aprile 2028, vent'anni dopo l'uscita di GTA IV. Rockstar non ha detto nulla: prendilo come una strizzata d'occhio, non come un annuncio."
+    },
+    "pt": {
+     "title": "Uma pista de Liberty City em um cargueiro em Millport",
+     "body": "O cargueiro Platypus IV, em Millport, traz um mapa de Liberty City e o número 290428. Os jogadores leem como 29 de abril de 2028, vinte anos depois do lançamento de GTA IV. A Rockstar não disse nada, então encare como uma brincadeira, não como um anúncio."
+    },
+    "ru": {
+     "title": "Намёк на Liberty City на грузовом судне в Millport",
+     "body": "На грузовом судне Platypus IV в Millport есть карта Liberty City и число 290428. Игроки читают его как 29 апреля 2028 года, двадцать лет со дня выхода GTA IV. Rockstar ничего не говорила, так что это забавная отсылка, а не анонс."
+    },
+    "uk": {
+     "title": "Натяк на Liberty City на вантажному судні в Millport",
+     "body": "На вантажному судні Platypus IV у Millport є карта Liberty City та число 290428. Гравці читають його як 29 квітня 2028 року, двадцять років від виходу GTA IV. Rockstar нічого не казала, тож це кумедне відсилання, а не анонс."
+    },
+    "pl": {
+     "title": "Trop z Liberty City na statku towarowym w Millport",
+     "body": "Na statku towarowym Platypus IV w Millport jest mapa Liberty City i liczba 290428. Gracze czytają ją jako 29 kwietnia 2028, dwadzieścia lat po premierze GTA IV. Rockstar nic nie powiedział, więc to raczej mrugnięcie okiem niż zapowiedź."
+    },
+    "ja": {
+     "title": "Millportの貨物船にリバティーシティの手がかり",
+     "body": "Millportの貨物船Platypus IVには、リバティーシティの地図と「290428」という数字があります。プレイヤーはこれを、GTA IVの発売から20年後にあたる2028年4月29日だと読んでいます。Rockstarは何も発表していないので、告知ではなく遊び心のある小ネタとして楽しみましょう。"
+    },
+    "ko": {
+     "title": "Millport 화물선에 있는 리버티 시티 단서",
+     "body": "Millport의 화물선 Platypus IV에는 리버티 시티 지도와 숫자 290428이 있습니다. 플레이어들은 이를 GTA IV 출시 20년 뒤인 2028년 4월 29일로 읽고 있어요. Rockstar는 아무 말도 하지 않았으니, 발표가 아니라 재미있는 오마주로 봐 주세요."
+    },
+    "nl": {
+     "title": "Een Liberty City-aanwijzing op een vrachtschip in Millport",
+     "body": "Op het vrachtschip Platypus IV in Millport staan een kaart van Liberty City en het getal 290428. Spelers lezen dat als 29 april 2028, twintig jaar na de release van GTA IV. Rockstar heeft niets gezegd, dus zie het als een leuke knipoog en niet als een aankondiging."
+    },
+    "tr": {
+     "title": "Millport'taki bir yük gemisinde Liberty City ipucu",
+     "body": "Millport'taki Platypus IV yük gemisinde bir Liberty City haritası ve 290428 sayısı var. Oyuncular bunu GTA IV'ün çıkışından yirmi yıl sonrası, 29 Nisan 2028 olarak okuyor. Rockstar bir şey söylemedi; bunu bir duyuru değil, hoş bir gönderme olarak gör."
+    },
+    "vi": {
+     "title": "Manh mối về Liberty City trên tàu chở hàng ở Millport",
+     "body": "Tàu chở hàng Platypus IV ở Millport có một tấm bản đồ Liberty City và con số 290428. Người chơi đọc nó là ngày 29 tháng 4 năm 2028, tròn hai mươi năm kể từ khi GTA IV ra mắt. Rockstar chưa nói gì, nên hãy coi đây là một chi tiết vui chứ không phải thông báo."
+    },
+    "el": {
+     "title": "Ένα στοιχείο για το Liberty City σε φορτηγό πλοίο στο Millport",
+     "body": "Το φορτηγό πλοίο Platypus IV στο Millport έχει έναν χάρτη του Liberty City και τον αριθμό 290428. Οι παίκτες τον διαβάζουν ως 29 Απριλίου 2028, είκοσι χρόνια μετά την κυκλοφορία του GTA IV. Η Rockstar δεν έχει πει τίποτα, οπότε δες το ως ένα διασκεδαστικό κλείσιμο του ματιού και όχι ως ανακοίνωση."
+    },
+    "zh": {
+     "title": "Millport 貨船上的 Liberty City 線索",
+     "body": "Millport 的貨船 Platypus IV 上有一張 Liberty City 地圖和數字 290428。玩家把它解讀為 2028 年 4 月 29 日，也就是 GTA IV 發售二十週年。Rockstar 沒有任何表示，所以把它當成有趣的彩蛋就好，不是正式公告。"
+    },
+    "th": {
+     "title": "เบาะแส Liberty City บนเรือสินค้าที่ Millport",
+     "body": "เรือสินค้า Platypus IV ที่ Millport มีแผนที่ Liberty City และตัวเลข 290428 ผู้เล่นตีความว่าเป็นวันที่ 29 เมษายน 2028 ซึ่งครบยี่สิบปีนับจาก GTA IV วางจำหน่าย Rockstar ยังไม่ได้พูดอะไร จึงควรมองว่าเป็นมุกสนุก ๆ ไม่ใช่การประกาศ"
+    },
+    "id": {
+     "title": "Petunjuk Liberty City di kapal kargo di Millport",
+     "body": "Kapal kargo Platypus IV di Millport memuat peta Liberty City dan angka 290428. Pemain membacanya sebagai 29 April 2028, dua puluh tahun setelah GTA IV rilis. Rockstar belum berkata apa-apa, jadi anggap saja ini kedipan iseng, bukan pengumuman."
+    }
+   }
+  },
+  {
+   "id": "patch_1_003_001",
+   "date": "2026-12-08",
+   "kind": "patch",
+   "title": "Third patch fixes three stuck story missions",
+   "body": "Rockstar's 8 December update (1.003.001 on PS5) fixes progress blockers in Fully Catered, Power Play and The Cartel Heist, plus autosave, wanted level and text bugs. It is about 0.6 GB on PS5 and 1.8 GB on Xbox.",
+   "source": "Rockstar Games, reported by Insider Gaming",
+   "link": "https://insider-gaming.com/gta-6-patch-notes/",
+   "tr": {
+    "de": {
+     "title": "Dritter Patch behebt drei blockierte Story-Missionen",
+     "body": "Rockstars Update vom 8. Dezember (1.003.001 auf PS5) behebt Fortschrittsblocker in Fully Catered, Power Play und The Cartel Heist sowie Fehler bei Autosave, Fahndungslevel und Texten. Es ist etwa 0,6 GB groß auf PS5 und 1,8 GB auf Xbox."
+    },
+    "es": {
+     "title": "El tercer parche arregla tres misiones de historia bloqueadas",
+     "body": "La actualización de Rockstar del 8 de diciembre (1.003.001 en PS5) corrige bloqueos de progreso en Fully Catered, Power Play y The Cartel Heist, además de fallos de autoguardado, nivel de búsqueda y textos. Ocupa unos 0,6 GB en PS5 y 1,8 GB en Xbox."
+    },
+    "fr": {
+     "title": "Le troisième patch corrige trois missions d'histoire bloquées",
+     "body": "La mise à jour de Rockstar du 8 décembre (1.003.001 sur PS5) corrige des blocages de progression dans Fully Catered, Power Play et The Cartel Heist, ainsi que des bugs de sauvegarde automatique, d'indice de recherche et de texte. Elle pèse environ 0,6 Go sur PS5 et 1,8 Go sur Xbox."
+    },
+    "it": {
+     "title": "La terza patch sistema tre missioni della storia bloccate",
+     "body": "L'aggiornamento di Rockstar dell'8 dicembre (1.003.001 su PS5) risolve i blocchi di avanzamento in Fully Catered, Power Play e The Cartel Heist, oltre a bug di salvataggio automatico, livello di sospetto e testi. Pesa circa 0,6 GB su PS5 e 1,8 GB su Xbox."
+    },
+    "pt": {
+     "title": "Terceiro patch corrige três missões da história travadas",
+     "body": "A atualização da Rockstar de 8 de dezembro (1.003.001 no PS5) corrige travas de progresso em Fully Catered, Power Play e The Cartel Heist, além de bugs de salvamento automático, nível de procurado e textos. Tem cerca de 0,6 GB no PS5 e 1,8 GB no Xbox."
+    },
+    "ru": {
+     "title": "Третий патч чинит три застрявшие сюжетные миссии",
+     "body": "Обновление Rockstar от 8 декабря (1.003.001 на PS5) исправляет блокировку прохождения в Fully Catered, Power Play и The Cartel Heist, а также ошибки автосохранения, уровня розыска и текста. Размер: около 0,6 ГБ на PS5 и 1,8 ГБ на Xbox."
+    },
+    "uk": {
+     "title": "Третій патч лагодить три завислі сюжетні місії",
+     "body": "Оновлення Rockstar від 8 грудня (1.003.001 на PS5) виправляє блокування проходження у Fully Catered, Power Play і The Cartel Heist, а також помилки автозбереження, рівня розшуку й тексту. Розмір: близько 0,6 ГБ на PS5 і 1,8 ГБ на Xbox."
+    },
+    "pl": {
+     "title": "Trzeci patch naprawia trzy zablokowane misje fabularne",
+     "body": "Aktualizacja Rockstara z 8 grudnia (1.003.001 na PS5) naprawia blokady postępu w Fully Catered, Power Play i The Cartel Heist oraz błędy autozapisu, poziomu poszukiwań i tekstów. Waży około 0,6 GB na PS5 i 1,8 GB na Xboksie."
+    },
+    "ja": {
+     "title": "3回目のパッチで進行不能のストーリーミッション3つを修正",
+     "body": "Rockstarの12月8日のアップデート（PS5では1.003.001）で、Fully Catered、Power Play、The Cartel Heistの進行不能バグと、オートセーブ、手配レベル、テキストの不具合が修正されました。サイズはPS5で約0.6GB、Xboxで約1.8GBです。"
+    },
+    "ko": {
+     "title": "세 번째 패치로 막혀 있던 스토리 미션 3개 수정",
+     "body": "Rockstar의 12월 8일 업데이트(PS5 기준 1.003.001)는 Fully Catered, Power Play, The Cartel Heist의 진행 불가 버그와 자동 저장, 수배 레벨, 텍스트 오류를 고칩니다. 용량은 PS5에서 약 0.6GB, Xbox에서 약 1.8GB입니다."
+    },
+    "nl": {
+     "title": "Derde patch herstelt drie vastgelopen verhaalmissies",
+     "body": "De update van Rockstar van 8 december (1.003.001 op PS5) lost voortgangsblokkades op in Fully Catered, Power Play en The Cartel Heist, plus bugs met automatisch opslaan, het gezocht-niveau en tekst. Hij is ongeveer 0,6 GB op PS5 en 1,8 GB op Xbox."
+    },
+    "tr": {
+     "title": "Üçüncü yama, takılan üç hikâye görevini düzeltiyor",
+     "body": "Rockstar'ın 8 Aralık güncellemesi (PS5'te 1.003.001) Fully Catered, Power Play ve The Cartel Heist görevlerindeki ilerleme engellerini, ayrıca otomatik kayıt, aranma seviyesi ve metin hatalarını gideriyor. Boyutu PS5'te yaklaşık 0,6 GB, Xbox'ta 1,8 GB."
+    },
+    "vi": {
+     "title": "Bản vá thứ ba sửa ba nhiệm vụ cốt truyện bị kẹt",
+     "body": "Bản cập nhật ngày 8 tháng 12 của Rockstar (1.003.001 trên PS5) sửa lỗi chặn tiến trình trong Fully Catered, Power Play và The Cartel Heist, cùng các lỗi tự động lưu, mức truy nã và văn bản. Dung lượng khoảng 0,6 GB trên PS5 và 1,8 GB trên Xbox."
+    },
+    "el": {
+     "title": "Το τρίτο patch διορθώνει τρεις κολλημένες αποστολές ιστορίας",
+     "body": "Η ενημέρωση της Rockstar στις 8 Δεκεμβρίου (1.003.001 στο PS5) διορθώνει μπλοκαρίσματα προόδου στις Fully Catered, Power Play και The Cartel Heist, καθώς και σφάλματα στην αυτόματη αποθήκευση, στο επίπεδο καταζήτησης και στα κείμενα. Είναι περίπου 0,6 GB στο PS5 και 1,8 GB στο Xbox."
+    },
+    "zh": {
+     "title": "第三個更新修正三個卡關的劇情任務",
+     "body": "Rockstar 於 12 月 8 日推出的更新（PS5 版本為 1.003.001）修正了 Fully Catered、Power Play 和 The Cartel Heist 的進度卡關問題，以及自動存檔、通緝等級和文字方面的錯誤。PS5 約 0.6 GB，Xbox 約 1.8 GB。"
+    },
+    "th": {
+     "title": "แพตช์ที่สามแก้ภารกิจเนื้อเรื่องที่ค้างสามภารกิจ",
+     "body": "อัปเดตของ Rockstar วันที่ 8 ธันวาคม (1.003.001 บน PS5) แก้บั๊กที่ทำให้เล่นต่อไม่ได้ใน Fully Catered, Power Play และ The Cartel Heist รวมถึงบั๊กการเซฟอัตโนมัติ ระดับดาวที่ถูกตามล่า และข้อความ ขนาดประมาณ 0.6 GB บน PS5 และ 1.8 GB บน Xbox"
+    },
+    "id": {
+     "title": "Patch ketiga memperbaiki tiga misi cerita yang macet",
+     "body": "Pembaruan Rockstar tanggal 8 Desember (1.003.001 di PS5) memperbaiki misi yang tidak bisa dilanjutkan di Fully Catered, Power Play, dan The Cartel Heist, serta bug simpan otomatis, tingkat buronan, dan teks. Ukurannya sekitar 0,6 GB di PS5 dan 1,8 GB di Xbox."
+    }
+   }
+  },
+  {
+   "id": "find_alien_bunker",
+   "date": "2026-12-07",
+   "kind": "find",
+   "title": "The UFO abduction leads to a secret bunker",
+   "body": "Spoiler. Late at night, drive the back roads of Kelly County with your partner until you find an abandoned car with its lights flickering. Follow the trail of clothes into the woods. After the abduction, a dream reveals a hidden bunker and its code. Inside, carry the alien out instead of shooting it: the reward is maxed-out stats.",
+   "source": "xGarbett, reported by ComingSoon",
+   "link": "https://www.comingsoon.net/games/news/2239633-gta-6-alien-easter-egg-secret-bunker",
+   "pin": "V18e5d2cb",
+   "tr": {
+    "de": {
+     "title": "Die UFO-Entführung führt zu einem geheimen Bunker",
+     "body": "Spoiler. Fahre spät in der Nacht mit deinem Partner über die Nebenstraßen von Kelly County, bis du ein verlassenes Auto mit flackernden Lichtern findest. Folge der Spur aus Kleidungsstücken in den Wald. Nach der Entführung verrät ein Traum einen versteckten Bunker und seinen Code. Trage das Alien dort hinaus, statt es zu erschießen: Als Belohnung gibt es maximale Werte."
+    },
+    "es": {
+     "title": "La abducción ovni lleva a un búnker secreto",
+     "body": "Spoiler. De madrugada, conduce con tu pareja por las carreteras secundarias de Kelly County hasta encontrar un coche abandonado con las luces parpadeando. Sigue el rastro de ropa hacia el bosque. Tras la abducción, un sueño revela un búnker oculto y su código. Dentro, saca al alienígena en brazos en vez de dispararle: la recompensa son las estadísticas al máximo."
+    },
+    "fr": {
+     "title": "L'enlèvement par un OVNI mène à un bunker secret",
+     "body": "Spoiler. Tard dans la nuit, roulez avec votre partenaire sur les petites routes de Kelly County jusqu'à trouver une voiture abandonnée aux phares qui clignotent. Suivez la piste de vêtements dans les bois. Après l'enlèvement, un rêve révèle un bunker caché et son code. À l'intérieur, portez l'alien dehors au lieu de lui tirer dessus : la récompense, ce sont des stats au maximum."
+    },
+    "it": {
+     "title": "Il rapimento UFO porta a un bunker segreto",
+     "body": "Spoiler. A notte fonda, guida con il tuo partner sulle strade secondarie di Kelly County finché trovi un'auto abbandonata con le luci che tremolano. Segui la scia di vestiti nel bosco. Dopo il rapimento, un sogno rivela un bunker nascosto e il suo codice. Dentro, porta fuori l'alieno invece di sparargli: la ricompensa sono le statistiche al massimo."
+    },
+    "pt": {
+     "title": "A abdução por OVNI leva a um bunker secreto",
+     "body": "Spoiler. Tarde da noite, dirija com seu parceiro pelas estradas secundárias de Kelly County até achar um carro abandonado com as luzes piscando. Siga a trilha de roupas até a mata. Depois da abdução, um sonho revela um bunker escondido e o código dele. Lá dentro, carregue o alienígena para fora em vez de atirar nele: a recompensa são os atributos no máximo."
+    },
+    "ru": {
+     "title": "Похищение НЛО ведёт в секретный бункер",
+     "body": "Спойлер. Поздно ночью езжайте с напарником по просёлочным дорогам Kelly County, пока не найдёте брошенную машину с мигающими фарами. Идите по следу из одежды в лес. После похищения сон покажет скрытый бункер и код от него. Внутри вынесите пришельца на руках, а не стреляйте в него: в награду все характеристики станут максимальными."
+    },
+    "uk": {
+     "title": "Викрадення НЛО веде до секретного бункера",
+     "body": "Спойлер. Пізно вночі їдьте з напарником путівцями Kelly County, доки не знайдете покинуту машину з миготливими фарами. Ідіть слідом з одягу в ліс. Після викрадення сон покаже прихований бункер і код від нього. Усередині винесіть прибульця на руках, а не стріляйте в нього: у нагороду всі характеристики стануть максимальними."
+    },
+    "pl": {
+     "title": "Porwanie przez UFO prowadzi do tajnego bunkra",
+     "body": "Spoiler. Późną nocą jedź z partnerem bocznymi drogami Kelly County, aż znajdziesz porzucony samochód z migającymi światłami. Idź śladem ubrań do lasu. Po porwaniu sen ujawni ukryty bunkier i kod do niego. W środku wynieś kosmitę, zamiast do niego strzelać: nagrodą są statystyki na maksimum."
+    },
+    "ja": {
+     "title": "UFOの誘拐イベントは秘密のバンカーにつながる",
+     "body": "ネタバレ注意。深夜にパートナーと一緒にKelly Countyの裏道を走り、ライトが点滅している乗り捨てられた車を探しましょう。服の跡をたどって森に入ります。誘拐のあと、夢の中で隠しバンカーの場所とコードがわかります。中ではエイリアンを撃たずに、抱えて外へ運び出しましょう。報酬としてステータスが最大になります。"
+    },
+    "ko": {
+     "title": "UFO 납치 이벤트는 비밀 벙커로 이어집니다",
+     "body": "스포일러 주의. 늦은 밤 파트너와 함께 Kelly County의 샛길을 달리다가 불빛이 깜빡이는 버려진 차를 찾으세요. 옷가지 흔적을 따라 숲으로 들어갑니다. 납치된 뒤 꿈에서 숨겨진 벙커와 코드가 드러납니다. 안에서는 외계인을 쏘지 말고 안아서 밖으로 데리고 나오세요. 보상으로 능력치가 최대가 됩니다."
+    },
+    "nl": {
+     "title": "De ufo-ontvoering leidt naar een geheime bunker",
+     "body": "Spoiler. Rijd laat in de nacht met je partner over de achterafwegen van Kelly County tot je een verlaten auto met flikkerende lichten vindt. Volg het spoor van kleren het bos in. Na de ontvoering onthult een droom een verborgen bunker en de code ervan. Draag de alien daar naar buiten in plaats van hem neer te schieten: de beloning is maximale stats."
+    },
+    "tr": {
+     "title": "UFO kaçırması gizli bir sığınağa çıkıyor",
+     "body": "Spoiler. Gece geç saatte partnerinle Kelly County'nin arka yollarında, ışıkları titreyen terk edilmiş bir araba bulana kadar sür. Kıyafet izini takip ederek ormana gir. Kaçırılmadan sonra bir rüya, gizli bir sığınağı ve kodunu gösterir. İçeride uzaylıyı vurmak yerine taşıyarak dışarı çıkar: ödülü, en üst seviyeye çıkan istatistikler."
+    },
+    "vi": {
+     "title": "Vụ UFO bắt cóc dẫn tới một boongke bí mật",
+     "body": "Tiết lộ nội dung. Đêm khuya, hãy cùng bạn đồng hành lái xe trên các con đường nhỏ ở Kelly County cho tới khi thấy một chiếc xe bị bỏ lại với đèn nhấp nháy. Đi theo vệt quần áo vào rừng. Sau vụ bắt cóc, một giấc mơ sẽ tiết lộ boongke ẩn và mật mã của nó. Ở bên trong, hãy bế người ngoài hành tinh ra ngoài thay vì bắn nó: phần thưởng là toàn bộ chỉ số đạt mức tối đa."
+    },
+    "el": {
+     "title": "Η απαγωγή από UFO οδηγεί σε ένα μυστικό καταφύγιο",
+     "body": "Spoiler. Αργά τη νύχτα, οδήγησε με τον σύντροφό σου στους επαρχιακούς δρόμους της Kelly County μέχρι να βρεις ένα παρατημένο αυτοκίνητο με φώτα που τρεμοπαίζουν. Ακολούθησε τα ρούχα μέσα στο δάσος. Μετά την απαγωγή, ένα όνειρο αποκαλύπτει ένα κρυφό καταφύγιο και τον κωδικό του. Μέσα, βγάλε τον εξωγήινο στα χέρια αντί να τον πυροβολήσεις: η ανταμοιβή είναι στατιστικά στο μέγιστο."
+    },
+    "zh": {
+     "title": "UFO 綁架事件通往一座秘密地堡",
+     "body": "有劇透。深夜和你的搭檔開車走 Kelly County 的鄉間小路，直到找到一輛車燈閃爍的棄置車輛。沿著地上的衣物走進樹林。被綁架之後，夢境會揭露一座隱藏地堡和它的密碼。進去後把外星人抱出來，不要開槍射它：獎勵是全部能力值升滿。"
+    },
+    "th": {
+     "title": "เหตุการณ์ UFO ลักพาตัวนำไปสู่บังเกอร์ลับ",
+     "body": "สปอยล์ ตอนดึก ขับรถกับคู่หูไปตามถนนสายรองใน Kelly County จนเจอรถที่ถูกทิ้งไว้และไฟกะพริบ ตามรอยเสื้อผ้าเข้าไปในป่า หลังถูกลักพาตัว ความฝันจะเผยบังเกอร์ลับพร้อมรหัส เมื่อเข้าไปแล้วให้อุ้มเอเลี่ยนออกมาแทนการยิง รางวัลคือค่าสถานะเต็มทุกอย่าง"
+    },
+    "id": {
+     "title": "Penculikan UFO mengarah ke bunker rahasia",
+     "body": "Spoiler. Larut malam, berkendaralah bersama pasanganmu di jalan-jalan kecil Kelly County sampai menemukan mobil terbengkalai dengan lampu berkedip. Ikuti jejak pakaian ke dalam hutan. Setelah penculikan, sebuah mimpi mengungkap bunker tersembunyi beserta kodenya. Di dalam, gendong alien itu keluar alih-alih menembaknya: hadiahnya semua stat menjadi maksimal."
     }
    }
   },
@@ -149,6 +605,34 @@
     "ko": {
      "title": "플레이어들이 네 마리 말 기념비 코드를 풀었습니다",
      "body": "Monument of Leonidan Supremacy의 말마다 다른 명소와 연결된 상징이 있습니다. 단서 이메일 두 통과 합치면 7304가 되고, Lake Tallaloko의 Evergreen Cabin 2층 키패드 코드입니다(챕터 2 이후). 안에는 하나뿐인 칼과 $60,000가 넘는 보석이 있어요."
+    },
+    "nl": {
+     "title": "Spelers hebben de code van het monument met de vier paarden gekraakt",
+     "body": "Elk paard bij het Monument of Leonidan Supremacy draagt een symbool dat bij een ander herkenningspunt hoort. Samen met twee e-mails met aanwijzingen geven ze 7304: de code voor het toetsenpaneel boven in Evergreen Cabin bij Lake Tallaloko (na hoofdstuk 2). Binnen liggen een uniek mes en sieraden ter waarde van meer dan $60.000."
+    },
+    "tr": {
+     "title": "Oyuncular dört atlı anıtın kodunu çözdü",
+     "body": "Monument of Leonidan Supremacy'deki her at, başka bir simge yapıya bağlı bir sembol taşıyor. İki ipucu e-postasıyla birleşince 7304 çıkıyor: Lake Tallaloko'daki Evergreen Cabin'in üst katındaki tuş takımının kodu (2. bölümden sonra). İçeride eşi olmayan bir bıçak ve 60.000 dolardan değerli mücevherler var."
+    },
+    "vi": {
+     "title": "Người chơi đã giải được mật mã tượng đài bốn con ngựa",
+     "body": "Mỗi con ngựa ở Monument of Leonidan Supremacy mang một biểu tượng gắn với một địa danh khác. Ghép với hai email gợi ý, chúng cho ra 7304: mật mã của bàn phím trên lầu ở Evergreen Cabin bên Lake Tallaloko (sau chương 2). Bên trong có một con dao độc nhất và trang sức trị giá hơn $60.000."
+    },
+    "el": {
+     "title": "Οι παίκτες έσπασαν τον κωδικό του μνημείου με τα τέσσερα άλογα",
+     "body": "Κάθε άλογο στο Monument of Leonidan Supremacy έχει ένα σύμβολο που συνδέεται με ένα άλλο αξιοθέατο. Μαζί με δύο email με στοιχεία, δίνουν το 7304: τον κωδικό για το πληκτρολόγιο στον πάνω όροφο του Evergreen Cabin στη Lake Tallaloko (μετά το κεφάλαιο 2). Μέσα υπάρχουν ένα μοναδικό μαχαίρι και κοσμήματα αξίας άνω των $60.000."
+    },
+    "zh": {
+     "title": "玩家破解了四馬紀念碑的密碼",
+     "body": "Monument of Leonidan Supremacy 的每匹馬身上都有一個符號，各自對應另一處地標。再配合兩封線索電子郵件，就能得出 7304：這是 Lake Tallaloko 旁 Evergreen Cabin 樓上鍵盤的密碼（第 2 章之後）。裡面有一把獨一無二的刀，以及價值超過 $60,000 的珠寶。"
+    },
+    "th": {
+     "title": "ผู้เล่นไขรหัสอนุสาวรีย์ม้าสี่ตัวได้แล้ว",
+     "body": "ม้าแต่ละตัวที่ Monument of Leonidan Supremacy มีสัญลักษณ์ที่โยงไปยังแลนด์มาร์กอีกแห่ง เมื่อรวมกับอีเมลเบาะแสสองฉบับจะได้ 7304 ซึ่งเป็นรหัสแป้นกดชั้นบนของ Evergreen Cabin ที่ Lake Tallaloko (หลังบทที่ 2) ข้างในมีมีดที่มีเล่มเดียวและเครื่องประดับมูลค่ากว่า $60,000"
+    },
+    "id": {
+     "title": "Pemain memecahkan kode monumen empat kuda",
+     "body": "Setiap kuda di Monument of Leonidan Supremacy membawa simbol yang terkait dengan landmark lain. Digabung dengan dua email petunjuk, hasilnya 7304: kode papan tombol di lantai atas Evergreen Cabin di Lake Tallaloko (setelah Bab 2). Di dalamnya ada pisau yang hanya ada satu dan perhiasan senilai lebih dari $60.000."
     }
    }
   }
