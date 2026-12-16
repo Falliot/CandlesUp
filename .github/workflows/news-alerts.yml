@@ -3,7 +3,9 @@
 # Lives in the hosted-content repo (Falliot/CandlesUp) as
 # .github/workflows/news-alerts.yml, next to a copy of send.py at
 # gta6-companion/push/send.py. After a merge that changes news.json it sends
-# one alert for the newest new item that has "push": true.
+# one alert for the newest new item that has "push": true. Every run first
+# checks the sign-in with Firebase without delivering anything; a change to
+# the script or this file (or "Run workflow") runs only that check.
 #
 # Secret FIREBASE_SERVICE_ACCOUNT: the JSON of a Firebase service account
 # key (Firebase console > Project settings > Service accounts). Set it in
@@ -13,7 +15,11 @@ name: News alerts
 on:
   push:
     branches: [main]
-    paths: [gta6-companion/news.json]
+    paths:
+      - gta6-companion/news.json
+      - gta6-companion/push/send.py
+      - .github/workflows/news-alerts.yml
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -31,13 +37,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install google-auth requests
+      - name: Check the sender (delivers nothing)
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python3 gta6-companion/push/send.py gta6-companion/news.json --check
       - name: Send the alert
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           BEFORE: ${{ github.event.before }}
         run: |
-          # The feed as it was before this push; no alert if it did not exist.
-          if git cat-file -e "$BEFORE:gta6-companion/news.json" 2>/dev/null; then
+          # The feed as it was before this push; no alert if it did not exist
+          # (or on a manual run). An unchanged feed has no new item to send.
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:gta6-companion/news.json" 2>/dev/null; then
             git show "$BEFORE:gta6-companion/news.json" > /tmp/old-news.json
             python3 gta6-companion/push/send.py gta6-companion/news.json /tmp/old-news.json
           else

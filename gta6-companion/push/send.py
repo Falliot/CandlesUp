@@ -2,6 +2,7 @@
 """Sends the news alert for a new What's New item (Firebase Cloud Messaging).
 
   python3 tool/push/send.py NEW_news.json [OLD_news.json] [--dry-run]
+  python3 tool/push/send.py NEW_news.json --check
 
 Run by the "News alerts" workflow on the hosted-content repo after a merge
 that changes gta6-companion/news.json (see tool/push/README.md). An item is
@@ -12,6 +13,10 @@ run: the newest such item. The rest only show in the app.
 Every language has its own topic (news_en, news_de, ...), so each phone
 gets the item's title in the app's language, English where a translation
 is missing. Tapping the alert opens What's New (data: {"news": id}).
+
+--check proves the sender works without alerting anyone: it signs in with
+the service account and asks Firebase to validate one message per topic
+("validate_only"), which Firebase checks but never delivers.
 
 The service account comes from the environment, never from a file in a
 repository: FIREBASE_SERVICE_ACCOUNT holds the key's JSON text.
@@ -70,12 +75,18 @@ def messages(item):
     return out
 
 
-def send(batch):
+def send(batch, validate_only=False):
+    """Posts the batch; returns how many failed. With validate_only Firebase
+    checks the sign-in and each message and delivers nothing."""
+    raw = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "").strip()
+    if not raw:
+        sys.exit("FIREBASE_SERVICE_ACCOUNT is not set")
+
     import google.auth.transport.requests
     import requests
     from google.oauth2 import service_account
 
-    info = json.loads(os.environ["FIREBASE_SERVICE_ACCOUNT"])
+    info = json.loads(raw)
     creds = service_account.Credentials.from_service_account_info(
         info, scopes=["https://www.googleapis.com/auth/firebase.messaging"]
     )
@@ -86,7 +97,7 @@ def send(batch):
         r = requests.post(
             url,
             headers={"Authorization": f"Bearer {creds.token}"},
-            json={"message": message},
+            json={"message": message, "validate_only": validate_only},
             timeout=20,
         )
         if r.status_code != 200:
@@ -99,6 +110,14 @@ def main(argv):
     dry = "--dry-run" in argv
     paths = [a for a in argv if not a.startswith("--")]
     new = json.loads(pathlib.Path(paths[0]).read_text())
+    if "--check" in argv:
+        # Any item will do: nothing is delivered.
+        marked = [i for i in new["items"] if i.get("push") is True] or new["items"]
+        batch = messages(max(marked, key=lambda i: i["date"]))
+        failed = send(batch, validate_only=True)
+        print(f"check: Firebase accepted {len(batch) - failed} of {len(batch)} "
+              "test messages; nothing was delivered")
+        return 1 if failed else 0
     old = json.loads(pathlib.Path(paths[1]).read_text()) if len(paths) > 1 else None
     item = to_announce(new, old)
     if item is None:
