@@ -1,0 +1,34 @@
+# Keeps my-apps-showcase.json in step with the one list of the maker's apps,
+# https://darumaalarm.com/apps.json (repo Falliot/daruma-landing). Edit that
+# file and deploy the site; this writes the older-format copy that CandlesUp,
+# Imposter and Spinewick builds read, and commits it only when it changed.
+name: Showcase from apps.json
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/showcase_from_apps.py
+      - .github/workflows/showcase-sync.yml
+
+permissions:
+  contents: write
+
+concurrency: showcase-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/showcase_from_apps.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet my-apps-showcase.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "my-apps-showcase.json from darumaalarm.com/apps.json" my-apps-showcase.json
+          git push
