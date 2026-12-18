@@ -1,6 +1,166 @@
 {
- "version": 2,
+ "version": 3,
  "items": [
+  {
+   "id": "find_christmas_house",
+   "date": "2026-12-18",
+   "kind": "find",
+   "title": "A Christmas house hides in Key Lento",
+   "body": "From the Fleeca bank in Key Lento, walk down the street toward the bay to find a stilt house covered in holiday lights. The lights only come on after dark. Scan the house with WAiNK for Curiosities, scan the Rudolph Tao boat in the driveway for Standout Vehicles, and study the Festive Poodle in the yard for Animals. Log the boat on your first visit: it may be gone later in the story.",
+   "source": "Players on r/GTAVI, reported by Insider Gaming and OutputLag",
+   "link": "https://insider-gaming.com/christmas-house-gta-6/",
+   "pin": "L3267",
+   "tr": {
+    "de": {
+     "title": "In Key Lento versteckt sich ein Weihnachtshaus",
+     "body": "Geh von der Fleeca-Bank in Key Lento die Straße hinunter Richtung Bucht: Dort steht ein Stelzenhaus voller Weihnachtslichter. Die Lichter gehen erst nach Einbruch der Dunkelheit an. Scanne das Haus mit WAiNK für die Kuriositäten, scanne das Boot Rudolph Tao in der Einfahrt für die besonderen Fahrzeuge und studiere den festlichen Pudel im Garten für die Tiere. Erfasse das Boot gleich beim ersten Besuch: Später in der Story ist es vielleicht weg."
+    },
+    "es": {
+     "title": "Una casa navideña se esconde en Key Lento",
+     "body": "Desde el banco Fleeca de Key Lento, baja por la calle hacia la bahía y verás una casa sobre pilotes cubierta de luces navideñas. Las luces solo se encienden de noche. Escanea la casa con WAiNK para las curiosidades, escanea el barco Rudolph Tao de la entrada para los vehículos destacados y estudia al caniche festivo del jardín para los animales. Registra el barco en tu primera visita: puede que más adelante en la historia ya no esté."
+    },
+    "fr": {
+     "title": "Une maison de Noël se cache à Key Lento",
+     "body": "Depuis la banque Fleeca de Key Lento, descendez la rue vers la baie : une maison sur pilotis couverte de guirlandes vous attend. Les lumières ne s'allument qu'à la nuit tombée. Scannez la maison avec WAiNK pour les curiosités, scannez le bateau Rudolph Tao dans l'allée pour les véhicules remarquables et étudiez le caniche festif dans le jardin pour les animaux. Enregistrez le bateau dès la première visite : il peut disparaître plus tard dans l'histoire."
+    },
+    "it": {
+     "title": "A Key Lento si nasconde una casa di Natale",
+     "body": "Dalla banca Fleeca di Key Lento, scendi lungo la strada verso la baia: troverai una casa su palafitte piena di luci natalizie. Le luci si accendono solo dopo il tramonto. Scansiona la casa con WAiNK per le curiosità, scansiona la barca Rudolph Tao nel vialetto per i veicoli speciali e studia il barboncino festivo in giardino per gli animali. Registra la barca alla prima visita: più avanti nella storia potrebbe sparire."
+    },
+    "pt": {
+     "title": "Uma casa de Natal se esconde em Key Lento",
+     "body": "Do banco Fleeca de Key Lento, desça a rua em direção à baía e você vai achar uma casa sobre palafitas coberta de luzes de Natal. As luzes só acendem depois que escurece. Escaneie a casa com o WAiNK para as curiosidades, escaneie o barco Rudolph Tao na garagem para os veículos especiais e estude o poodle natalino no quintal para os animais. Registre o barco na primeira visita: mais tarde na história ele pode sumir."
+    },
+    "ru": {
+     "title": "В Key Lento спрятан рождественский дом",
+     "body": "От банка Fleeca в Key Lento пройдите по улице к заливу: там стоит дом на сваях, увешанный праздничными гирляндами. Огни загораются только после заката. Отсканируйте дом через WAiNK для раздела диковинок, отсканируйте лодку Rudolph Tao у дома для особых машин и изучите праздничного пуделя во дворе для раздела животных. Отметьте лодку в первый же визит: позже по сюжету её может не быть."
+    },
+    "uk": {
+     "title": "У Key Lento схований різдвяний будинок",
+     "body": "Від банку Fleeca в Key Lento пройдіть вулицею до затоки: там стоїть будинок на палях у святкових гірляндах. Вогні вмикаються лише після заходу сонця. Відскануйте будинок через WAiNK для розділу дивовиж, відскануйте човен Rudolph Tao біля будинку для особливих машин і вивчіть святкового пуделя на подвір'ї для розділу тварин. Позначте човен під час першого візиту: пізніше за сюжетом його може не бути."
+    },
+    "pl": {
+     "title": "W Key Lento ukrywa się świąteczny dom",
+     "body": "Od banku Fleeca w Key Lento zejdź ulicą w stronę zatoki, a znajdziesz dom na palach obwieszony świątecznymi lampkami. Światła włączają się dopiero po zmroku. Zeskanuj dom przez WAiNK do ciekawostek, zeskanuj łódź Rudolph Tao na podjeździe do wyjątkowych pojazdów i zbadaj świątecznego pudla na podwórku do zwierząt. Zapisz łódź przy pierwszej wizycie: później w fabule może jej nie być."
+    },
+    "ja": {
+     "title": "Key Lentoにクリスマスハウスがある",
+     "body": "Key LentoのFleeca銀行から湾のほうへ通りを下ると、クリスマスのライトで飾られた高床式の家があります。ライトが点くのは日没後だけです。WAiNKで家をスキャンすると珍スポットに、私道のボート「Rudolph Tao」をスキャンすると注目の乗り物に、庭のフェスティブ・プードルを観察すると動物に記録されます。ボートは初回訪問時に記録しておきましょう。ストーリーが進むと消えることがあります。"
+    },
+    "ko": {
+     "title": "Key Lento에 크리스마스 하우스가 숨어 있어요",
+     "body": "Key Lento의 Fleeca 은행에서 만 쪽으로 길을 따라 내려가면 크리스마스 조명으로 뒤덮인 수상 가옥이 있습니다. 조명은 어두워진 뒤에만 켜집니다. WAiNK로 집을 스캔하면 진기한 장소에, 진입로의 보트 Rudolph Tao를 스캔하면 눈에 띄는 차량에, 마당의 축제 푸들을 관찰하면 동물에 기록됩니다. 보트는 첫 방문 때 기록하세요. 스토리 후반에는 사라질 수 있습니다."
+    },
+    "nl": {
+     "title": "In Key Lento staat een verstopt kersthuis",
+     "body": "Loop vanaf de Fleeca-bank in Key Lento de straat af richting de baai en je vindt een paalwoning vol kerstlichtjes. De lichtjes gaan pas aan als het donker is. Scan het huis met WAiNK voor de curiositeiten, scan de boot Rudolph Tao op de oprit voor de opvallende voertuigen en bestudeer de feestelijke poedel in de tuin voor de dieren. Leg de boot meteen bij je eerste bezoek vast: later in het verhaal kan hij weg zijn."
+    },
+    "tr": {
+     "title": "Key Lento'da gizli bir Noel evi var",
+     "body": "Key Lento'daki Fleeca bankasından körfeze doğru sokaktan aşağı in; Noel ışıklarıyla süslü, kazıklar üzerinde bir ev göreceksin. Işıklar yalnızca hava karardıktan sonra yanıyor. Merak edilenler için evi WAiNK ile tara, öne çıkan araçlar için garaj yolundaki Rudolph Tao teknesini tara ve hayvanlar için bahçedeki bayram kanişini incele. Tekneyi ilk ziyarette kaydet: hikâyenin ilerleyen kısımlarında gitmiş olabilir."
+    },
+    "vi": {
+     "title": "Một ngôi nhà Giáng sinh ẩn ở Key Lento",
+     "body": "Từ ngân hàng Fleeca ở Key Lento, đi theo con đường xuống phía vịnh, bạn sẽ thấy một ngôi nhà sàn phủ đầy đèn Giáng sinh. Đèn chỉ bật sau khi trời tối. Quét ngôi nhà bằng WAiNK cho mục điều kỳ lạ, quét chiếc thuyền Rudolph Tao trước nhà cho mục phương tiện nổi bật và quan sát chú chó poodle lễ hội trong sân cho mục động vật. Hãy ghi lại chiếc thuyền ngay lần đầu ghé: về sau trong cốt truyện nó có thể biến mất."
+    },
+    "el": {
+     "title": "Ένα χριστουγεννιάτικο σπίτι κρύβεται στο Key Lento",
+     "body": "Από την τράπεζα Fleeca στο Key Lento, κατέβα τον δρόμο προς τον κόλπο και θα βρεις ένα σπίτι σε πασσάλους γεμάτο γιορτινά λαμπάκια. Τα φώτα ανάβουν μόνο όταν σκοτεινιάσει. Σκάναρε το σπίτι με το WAiNK για τα αξιοπερίεργα, σκάναρε το σκάφος Rudolph Tao στην είσοδο για τα ξεχωριστά οχήματα και μελέτησε το γιορτινό κανίς στην αυλή για τα ζώα. Κατέγραψε το σκάφος από την πρώτη επίσκεψη: αργότερα στην ιστορία μπορεί να έχει χαθεί."
+    },
+    "zh": {
+     "title": "Key Lento 藏著一棟聖誕屋",
+     "body": "從 Key Lento 的 Fleeca 銀行沿街往海灣方向走，就會看到一棟掛滿節慶燈飾的高腳屋。燈飾只在天黑後才會亮起。用 WAiNK 掃描房子可記錄到奇聞景點，掃描車道上的 Rudolph Tao 遊艇可記錄到特色載具，再觀察院子裡的節慶貴賓狗可記錄到動物。第一次去就先記錄遊艇：劇情後期它可能會消失。"
+    },
+    "th": {
+     "title": "บ้านคริสต์มาสซ่อนอยู่ใน Key Lento",
+     "body": "จากธนาคาร Fleeca ใน Key Lento เดินตามถนนลงไปทางอ่าว จะเจอบ้านใต้ถุนสูงที่ประดับไฟคริสต์มาสเต็มหลัง ไฟจะเปิดหลังมืดค่ำเท่านั้น สแกนบ้านด้วย WAiNK เพื่อบันทึกในหมวดสิ่งน่าสนใจ สแกนเรือ Rudolph Tao หน้าบ้านเพื่อบันทึกในหมวดยานพาหนะเด่น และศึกษาพุดเดิ้ลชุดเทศกาลในสนามเพื่อบันทึกในหมวดสัตว์ บันทึกเรือตั้งแต่ไปครั้งแรก เพราะช่วงหลังของเนื้อเรื่องเรืออาจหายไป"
+    },
+    "id": {
+     "title": "Ada rumah Natal tersembunyi di Key Lento",
+     "body": "Dari bank Fleeca di Key Lento, jalan menyusuri jalan ke arah teluk dan kamu akan menemukan rumah panggung penuh lampu Natal. Lampunya hanya menyala setelah gelap. Pindai rumah itu dengan WAiNK untuk Keanehan, pindai kapal Rudolph Tao di halaman depan untuk Kendaraan Istimewa, dan pelajari pudel meriah di halaman untuk Hewan. Catat kapalnya di kunjungan pertama: nanti di cerita kapal itu bisa hilang."
+    }
+   }
+  },
+  {
+   "id": "find_dolos_garage",
+   "date": "2026-12-17",
+   "kind": "find",
+   "push": true,
+   "title": "Raid a hidden car garage worth about $51,000",
+   "body": "Dolos Exotic Car Rental in Vice City, across the road from the Vice-Dale police station, hides a gang garage that is not on the map. Climb the ladder next to the shutter, drop down to the lit side door on the left and take out the guards inside. Three sports cars and the office safe add up to about $51,000; the safe code is on a green note in the garage and differs for each player. Driving the cars needs Randy's Key Cloner (Chapter 3), and only Randy buys them.",
+   "source": "r/GTA6 players, reported by GAMINGbible",
+   "link": "https://www.gamingbible.com/news/gta-6-hidden-luxury-car-garage-location-safe-code-056459-20261217",
+   "tr": {
+    "de": {
+     "title": "Überfalle eine versteckte Autogarage für rund 51.000 $",
+     "body": "Dolos Exotic Car Rental in Vice City, gegenüber der Polizeiwache von Vice-Dale, versteckt eine Gang-Garage, die nicht auf der Karte steht. Steig die Leiter neben dem Rolltor hoch, lass dich links zur beleuchteten Seitentür fallen und schalte die Wachen drinnen aus. Drei Sportwagen und der Safe im Büro bringen zusammen rund 51.000 $; der Safe-Code steht auf einem grünen Zettel in der Garage und ist bei jedem Spieler anders. Zum Fahren der Autos brauchst du Randys Key Cloner (Kapitel 3), und nur Randy kauft sie an."
+    },
+    "es": {
+     "title": "Asalta un garaje oculto con unos 51.000 $ en coches",
+     "body": "Dolos Exotic Car Rental, en Vice City, frente a la comisaría de Vice-Dale, esconde un garaje de una banda que no aparece en el mapa. Sube por la escalera junto a la persiana, déjate caer hasta la puerta lateral iluminada de la izquierda y acaba con los guardias de dentro. Tres deportivos y la caja fuerte de la oficina suman unos 51.000 $; el código está en una nota verde del garaje y cambia para cada jugador. Para conducir los coches necesitas el Key Cloner de Randy (capítulo 3), y solo Randy los compra."
+    },
+    "fr": {
+     "title": "Pillez un garage caché qui vaut environ 51 000 $",
+     "body": "Dolos Exotic Car Rental, à Vice City, en face du poste de police de Vice-Dale, cache un garage de gang absent de la carte. Montez à l'échelle à côté du rideau métallique, laissez-vous tomber vers la porte latérale éclairée à gauche et neutralisez les gardes à l'intérieur. Trois voitures de sport et le coffre du bureau rapportent environ 51 000 $ ; le code du coffre est sur un post-it vert dans le garage et change pour chaque joueur. Pour conduire les voitures, il faut le Key Cloner de Randy (chapitre 3), et seul Randy les rachète."
+    },
+    "it": {
+     "title": "Svaligia un garage nascosto da circa 51.000 $",
+     "body": "Il Dolos Exotic Car Rental di Vice City, di fronte alla stazione di polizia di Vice-Dale, nasconde il garage di una gang che non compare sulla mappa. Sali la scala accanto alla saracinesca, lasciati cadere verso la porta laterale illuminata a sinistra e metti fuori gioco le guardie all'interno. Tre auto sportive e la cassaforte dell'ufficio valgono circa 51.000 $; il codice è su un foglietto verde nel garage e cambia per ogni giocatore. Per guidare le auto serve il Key Cloner di Randy (capitolo 3), e solo Randy le compra."
+    },
+    "pt": {
+     "title": "Assalte uma garagem escondida de uns US$ 51.000",
+     "body": "A Dolos Exotic Car Rental, em Vice City, em frente à delegacia de Vice-Dale, esconde uma garagem de gangue que não aparece no mapa. Suba a escada ao lado da porta de enrolar, desça até a porta lateral iluminada à esquerda e derrube os guardas lá dentro. Três carros esportivos e o cofre do escritório somam cerca de US$ 51.000; o código do cofre está num bilhete verde na garagem e muda para cada jogador. Para dirigir os carros é preciso o Key Cloner do Randy (capítulo 3), e só o Randy compra esses carros."
+    },
+    "ru": {
+     "title": "Ограбьте скрытый гараж машин примерно на $51 000",
+     "body": "В Dolos Exotic Car Rental в Vice City, через дорогу от полицейского участка Vice-Dale, спрятан гараж банды, которого нет на карте. Поднимитесь по лестнице у рольставней, спрыгните к освещённой боковой двери слева и обезвредьте охрану внутри. Три спорткара и сейф в офисе дают примерно $51 000; код сейфа написан на зелёной записке в гараже и у каждого игрока свой. Чтобы ездить на этих машинах, нужен Key Cloner от Рэнди (глава 3), и покупает их только Рэнди."
+    },
+    "uk": {
+     "title": "Пограбуйте прихований гараж авто приблизно на $51 000",
+     "body": "У Dolos Exotic Car Rental у Vice City, через дорогу від поліцейської дільниці Vice-Dale, схований гараж банди, якого немає на карті. Підніміться драбиною біля ролет, зістрибніть до освітлених бічних дверей ліворуч і знешкодьте охорону всередині. Три спорткари та сейф в офісі дають приблизно $51 000; код сейфа на зеленій записці в гаражі, і в кожного гравця він свій. Щоб їздити цими авто, потрібен Key Cloner від Ренді (розділ 3), і купує їх лише Ренді."
+    },
+    "pl": {
+     "title": "Obrabuj ukryty garaż z autami za ok. 51 000 $",
+     "body": "Dolos Exotic Car Rental w Vice City, naprzeciwko posterunku policji Vice-Dale, skrywa garaż gangu, którego nie ma na mapie. Wejdź po drabinie obok rolety, zeskocz w lewo do oświetlonych bocznych drzwi i unieszkodliw strażników w środku. Trzy sportowe auta i sejf w biurze dają razem ok. 51 000 $; kod do sejfu jest na zielonej karteczce w garażu i u każdego gracza jest inny. Do jazdy tymi autami potrzebny jest Key Cloner od Randy'ego (rozdział 3) i tylko Randy je kupuje."
+    },
+    "ja": {
+     "title": "約5万1000ドルの隠しガレージを襲撃しよう",
+     "body": "Vice-Dale警察署の向かいにあるVice CityのDolos Exotic Car Rentalには、マップに載っていないギャングのガレージがあります。シャッター横のはしごで屋上に上がり、左側の明かりがついた通用口へ降りて、中の見張りを倒しましょう。スポーツカー3台とオフィスの金庫で合計約5万1000ドル。金庫の番号はガレージ内の緑のメモに書かれていて、プレイヤーごとに違います。車を運転するにはランディのKey Cloner（チャプター3）が必要で、買い取ってくれるのはランディだけです。"
+    },
+    "ko": {
+     "title": "약 51,000달러짜리 숨겨진 차고를 털어 보세요",
+     "body": "Vice-Dale 경찰서 맞은편, Vice City의 Dolos Exotic Car Rental에는 지도에 나오지 않는 갱단 차고가 있습니다. 셔터 옆 사다리로 올라가 왼쪽의 불 켜진 옆문으로 내려간 뒤 안에 있는 경비를 처리하세요. 스포츠카 3대와 사무실 금고를 합치면 약 51,000달러입니다. 금고 비밀번호는 차고 안 초록색 메모에 있고 플레이어마다 다릅니다. 차를 몰려면 랜디의 Key Cloner(챕터 3)가 필요하고, 랜디만 차를 사 줍니다."
+    },
+    "nl": {
+     "title": "Overval een verborgen autogarage van zo'n $ 51.000",
+     "body": "Dolos Exotic Car Rental in Vice City, tegenover het politiebureau van Vice-Dale, verbergt een bendegarage die niet op de kaart staat. Klim de ladder naast het rolluik op, laat je links zakken naar de verlichte zijdeur en schakel de bewakers binnen uit. Drie sportauto's en de kluis in het kantoor leveren samen zo'n $ 51.000 op; de kluiscode staat op een groen briefje in de garage en is voor elke speler anders. Om de auto's te rijden heb je Randy's Key Cloner nodig (hoofdstuk 3), en alleen Randy koopt ze."
+    },
+    "tr": {
+     "title": "Yaklaşık 51.000 $ değerinde gizli bir garajı soy",
+     "body": "Vice City'de, Vice-Dale polis karakolunun karşısındaki Dolos Exotic Car Rental, haritada görünmeyen bir çete garajı saklıyor. Kepengin yanındaki merdivenden çık, soldaki ışıklı yan kapıya in ve içerideki korumaları etkisiz hale getir. Üç spor araba ve ofisteki kasa toplamda yaklaşık 51.000 $ ediyor; kasa şifresi garajdaki yeşil bir notta yazıyor ve her oyuncu için farklı. Arabaları sürmek için Randy'nin Key Cloner'ı (3. bölüm) gerekiyor ve onları yalnızca Randy satın alıyor."
+    },
+    "vi": {
+     "title": "Đột kích gara ẩn trị giá khoảng 51.000 $",
+     "body": "Dolos Exotic Car Rental ở Vice City, đối diện đồn cảnh sát Vice-Dale, giấu một gara của băng đảng không có trên bản đồ. Leo thang cạnh cửa cuốn, nhảy xuống cửa hông có đèn bên trái và hạ gục lính gác bên trong. Ba xe thể thao và két sắt trong văn phòng đáng khoảng 51.000 $; mã két ghi trên tờ giấy xanh trong gara và mỗi người chơi một mã khác. Muốn lái các xe này cần Key Cloner của Randy (chương 3), và chỉ Randy mua lại chúng."
+    },
+    "el": {
+     "title": "Λήστεψε ένα κρυφό γκαράζ αξίας περίπου 51.000 $",
+     "body": "Το Dolos Exotic Car Rental στη Vice City, απέναντι από το αστυνομικό τμήμα του Vice-Dale, κρύβει ένα γκαράζ συμμορίας που δεν φαίνεται στον χάρτη. Ανέβα τη σκάλα δίπλα στο ρολό, πέσε στη φωτισμένη πλαϊνή πόρτα αριστερά και βγάλε εκτός μάχης τους φρουρούς μέσα. Τρία σπορ αυτοκίνητα και το χρηματοκιβώτιο του γραφείου φτάνουν περίπου τα 51.000 $· ο κωδικός είναι σε ένα πράσινο χαρτάκι στο γκαράζ και διαφέρει για κάθε παίκτη. Για να οδηγήσεις τα αυτοκίνητα χρειάζεσαι το Key Cloner του Randy (κεφάλαιο 3), και μόνο ο Randy τα αγοράζει."
+    },
+    "zh": {
+     "title": "搶劫一座價值約 51,000 美元的隱藏車庫",
+     "body": "Vice City 的 Dolos Exotic Car Rental 位於 Vice-Dale 警察局對面，裡面藏著一座地圖上沒有標示的幫派車庫。爬上鐵捲門旁的梯子，往左跳到亮著燈的側門，解決裡面的守衛。三輛跑車加上辦公室保險箱，總值約 51,000 美元；保險箱密碼寫在車庫裡的綠色便條上，每位玩家都不同。開這些車需要 Randy 的 Key Cloner（第 3 章），而且只有 Randy 會收購。"
+    },
+    "th": {
+     "title": "บุกโรงรถลับมูลค่าราว 51,000 ดอลลาร์",
+     "body": "Dolos Exotic Car Rental ใน Vice City ฝั่งตรงข้ามสถานีตำรวจ Vice-Dale ซ่อนโรงรถของแก๊งที่ไม่มีบนแผนที่ ปีนบันไดข้างประตูม้วน กระโดดลงไปที่ประตูข้างซึ่งมีไฟเปิดอยู่ทางซ้าย แล้วจัดการยามข้างใน รถสปอร์ตสามคันกับตู้เซฟในออฟฟิศรวมกันได้ราว 51,000 ดอลลาร์ รหัสตู้เซฟอยู่บนโน้ตสีเขียวในโรงรถและแต่ละคนได้รหัสไม่เหมือนกัน การขับรถพวกนี้ต้องมี Key Cloner ของ Randy (บทที่ 3) และมีแค่ Randy ที่รับซื้อ"
+    },
+    "id": {
+     "title": "Rampok garasi tersembunyi senilai sekitar $51.000",
+     "body": "Dolos Exotic Car Rental di Vice City, di seberang kantor polisi Vice-Dale, menyembunyikan garasi geng yang tidak ada di peta. Naiki tangga di samping rolling door, turun ke pintu samping yang menyala di kiri, lalu lumpuhkan penjaga di dalam. Tiga mobil sport dan brankas di kantor bernilai sekitar $51.000; kode brankas ada di catatan hijau di garasi dan berbeda untuk tiap pemain. Untuk mengendarai mobilnya perlu Key Cloner dari Randy (Bab 3), dan hanya Randy yang mau membelinya."
+    }
+   }
+  },
   {
    "id": "find_electric_fang",
    "date": "2026-12-15",
