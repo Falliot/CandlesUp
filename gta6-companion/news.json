@@ -1,6 +1,86 @@
 {
- "version": 5,
+ "version": 6,
  "items": [
+  {
+   "id": "find_stranger_things_cave",
+   "date": "2026-12-20",
+   "kind": "find",
+   "title": "A Stranger Things cave hides in Manifest Canyon",
+   "body": "A hidden cave in Manifest Canyon is a nod to Max's cave from Stranger Things season 5. Climb the rocks to the right of the railway tunnel entrance and squeeze through the narrow crack in the hillside. Inside are chalk tally marks on the wall, an old campfire, a bike and a glowing crack in the floor that looks like a tiny Upside Down rift. Grab the Chrissie Purple card (NINE1NINE set) beside the crate near the campfire, plus a bag of shrooms you can sell.",
+   "source": "Players, reported by Journal du Geek and Gfinity",
+   "link": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-stranger-things-cave",
+   "pin": "G2381",
+   "tr": {
+    "de": {
+     "title": "In Manifest Canyon versteckt sich eine Stranger-Things-Höhle",
+     "body": "Eine versteckte Höhle in Manifest Canyon ist eine Anspielung auf Max' Höhle aus der fünften Staffel von Stranger Things. Klettere rechts vom Eingang des Eisenbahntunnels die Felsen hoch und zwäng dich durch den schmalen Spalt im Hang. Drinnen findest du Strichlisten aus Kreide an der Wand, ein altes Lagerfeuer, ein Fahrrad und einen leuchtenden Riss im Boden, der wie ein kleines Tor zur Upside Down aussieht. Schnapp dir die Karte Chrissie Purple (NINE1NINE-Set) neben der Kiste beim Lagerfeuer und dazu eine Tüte Pilze zum Verkaufen."
+    },
+    "es": {
+     "title": "Una cueva de Stranger Things se esconde en Manifest Canyon",
+     "body": "Una cueva oculta en Manifest Canyon es un guiño a la cueva de Max de la quinta temporada de Stranger Things. Trepa por las rocas a la derecha de la entrada del túnel ferroviario y cuélate por la grieta estrecha de la ladera. Dentro hay marcas de tiza en la pared, una vieja fogata, una bici y una grieta brillante en el suelo que parece una pequeña brecha al Mundo del Revés. Coge la carta Chrissie Purple (colección NINE1NINE) junto a la caja cerca de la fogata, y también una bolsa de setas que puedes vender."
+    },
+    "fr": {
+     "title": "Une grotte Stranger Things se cache dans Manifest Canyon",
+     "body": "Une grotte cachée dans Manifest Canyon fait référence à la grotte de Max dans la saison 5 de Stranger Things. Grimpe sur les rochers à droite de l'entrée du tunnel ferroviaire, puis faufile-toi dans l'étroite fissure de la colline. À l'intérieur : des traits à la craie sur le mur, un vieux feu de camp, un vélo et une fissure lumineuse dans le sol, comme une petite brèche vers le Monde à l'envers. Récupère la carte Chrissie Purple (série NINE1NINE) à côté de la caisse près du feu de camp, ainsi qu'un sac de champignons à revendre."
+    },
+    "it": {
+     "title": "Una grotta di Stranger Things si nasconde a Manifest Canyon",
+     "body": "Una grotta nascosta a Manifest Canyon è un omaggio alla grotta di Max della quinta stagione di Stranger Things. Arrampicati sulle rocce a destra dell'ingresso della galleria ferroviaria e infilati nella stretta fessura del pendio. Dentro ci sono tacche di gesso sul muro, un vecchio falò, una bici e una crepa luminosa nel pavimento che sembra un piccolo varco verso il Sottosopra. Prendi la carta Chrissie Purple (serie NINE1NINE) accanto alla cassa vicino al falò, più un sacchetto di funghi da vendere."
+    },
+    "pt": {
+     "title": "Uma caverna de Stranger Things se esconde em Manifest Canyon",
+     "body": "Uma caverna escondida em Manifest Canyon é uma referência à caverna da Max da 5ª temporada de Stranger Things. Escale as rochas à direita da entrada do túnel ferroviário e passe pela fenda estreita na encosta. Lá dentro há marcas de giz na parede, uma fogueira antiga, uma bicicleta e uma rachadura brilhante no chão que parece uma pequena fenda para o Mundo Invertido. Pegue a carta Chrissie Purple (coleção NINE1NINE) ao lado da caixa perto da fogueira, e também um saco de cogumelos para vender."
+    },
+    "ru": {
+     "title": "В Manifest Canyon спрятана пещера из «Очень странных дел»",
+     "body": "Тайная пещера в Manifest Canyon — отсылка к пещере Макс из пятого сезона Stranger Things. Заберись по скалам справа от входа в железнодорожный тоннель и протиснись в узкую расщелину в склоне. Внутри — меловые черточки на стене, старое кострище, велосипед и светящаяся трещина в полу, похожая на маленький разлом в Изнанку. Забери карту Chrissie Purple (набор NINE1NINE) возле ящика у костра, а заодно пакет грибов на продажу."
+    },
+    "uk": {
+     "title": "У Manifest Canyon схована печера з «Дивних див»",
+     "body": "Таємна печера в Manifest Canyon — відсилка до печери Макс із п'ятого сезону Stranger Things. Видерися скелями праворуч від входу до залізничного тунелю й протиснися у вузьку щілину в схилі. Усередині — крейдяні рисочки на стіні, старе вогнище, велосипед і тріщина в підлозі, що світиться, наче маленький розлом в Іншу сторону. Забери картку Chrissie Purple (набір NINE1NINE) біля ящика коло вогнища, а також пакет грибів на продаж."
+    },
+    "pl": {
+     "title": "W Manifest Canyon kryje się jaskinia ze Stranger Things",
+     "body": "Ukryta jaskinia w Manifest Canyon to nawiązanie do jaskini Max z 5. sezonu Stranger Things. Wespnij się po skałach na prawo od wjazdu do tunelu kolejowego i przeciśnij się przez wąską szczelinę w zboczu. W środku są kreskowe znaki kredą na ścianie, stare ognisko, rower i świecąca szczelina w podłodze, wyglądająca jak małe przejście do Drugiej Strony. Zabierz kartę Chrissie Purple (zestaw NINE1NINE) obok skrzyni przy ognisku, a do tego torebkę grzybków na sprzedaż."
+    },
+    "ja": {
+     "title": "Manifest Canyonにストレンジャー・シングスの洞窟が隠されている",
+     "body": "Manifest Canyonの隠し洞窟は、Stranger Thingsシーズン5に登場するマックスの洞窟へのオマージュです。鉄道トンネルの入口の右側にある岩をよじ登り、斜面の細い割れ目に体を押し込んで中へ入りましょう。中には壁にチョークで書かれた日数のカウント、古いたき火の跡、自転車、そして裏側の世界への小さな裂け目のように光る床のひびがあります。たき火近くの木箱の横にあるChrissie Purpleカード（NINE1NINEセット）と、売却できるキノコの袋も忘れずに回収しましょう。"
+    },
+    "ko": {
+     "title": "Manifest Canyon에 기묘한 이야기 동굴이 숨어 있다",
+     "body": "Manifest Canyon의 숨겨진 동굴은 Stranger Things 시즌 5에 나온 맥스의 동굴을 패러디한 곳입니다. 철도 터널 입구 오른쪽 바위를 타고 올라가 언덕의 좁은 틈으로 비집고 들어가세요. 안에는 벽에 분필로 그은 날짜 표시, 오래된 모닥불 자리, 자전거, 그리고 뒤집힌 세계로 통하는 작은 균열처럼 빛나는 바닥 틈이 있습니다. 모닥불 근처 상자 옆의 Chrissie Purple 카드(NINE1NINE 세트)와 팔 수 있는 버섯 한 봉지를 챙기세요."
+    },
+    "nl": {
+     "title": "In Manifest Canyon verstopt zich een Stranger Things-grot",
+     "body": "Een verborgen grot in Manifest Canyon verwijst naar de grot van Max uit seizoen 5 van Stranger Things. Klim over de rotsen rechts van de ingang van de spoortunnel en wurm je door de smalle spleet in de heuvel. Binnen zie je krijtstreepjes op de muur, een oud kampvuur, een fiets en een gloeiende scheur in de vloer die lijkt op een kleine doorgang naar de Upside Down. Pak de Chrissie Purple-kaart (NINE1NINE-set) naast de kist bij het kampvuur, plus een zakje paddenstoelen dat je kunt verkopen."
+    },
+    "tr": {
+     "title": "Manifest Canyon'da bir Stranger Things mağarası saklı",
+     "body": "Manifest Canyon'daki gizli bir mağara, Stranger Things 5. sezondaki Max'in mağarasına gönderme yapıyor. Demiryolu tünelinin girişinin sağındaki kayalara tırman ve yamaçtaki dar yarıktan içeri sıkış. İçeride duvarda tebeşirle çizilmiş çentikler, eski bir kamp ateşi, bir bisiklet ve küçük bir Baş Aşağı Dünya yarığı gibi parlayan bir zemin çatlağı var. Kamp ateşinin yanındaki sandığın yanında duran Chrissie Purple kartını (NINE1NINE seti) ve satabileceğin bir torba mantarı al."
+    },
+    "vi": {
+     "title": "Hang động Stranger Things ẩn trong Manifest Canyon",
+     "body": "Một hang động bí mật ở Manifest Canyon là chi tiết tri ân hang động của Max trong mùa 5 của Stranger Things. Hãy leo lên những tảng đá bên phải lối vào đường hầm xe lửa rồi lách qua khe nứt hẹp trên sườn đồi. Bên trong có các vạch đếm ngày bằng phấn trên tường, một đống lửa trại cũ, một chiếc xe đạp và một vết nứt phát sáng dưới sàn trông như khe hở nhỏ dẫn tới Thế giới Ngược. Hãy nhặt thẻ Chrissie Purple (bộ NINE1NINE) cạnh thùng gỗ gần đống lửa, cùng một túi nấm có thể bán lấy tiền."
+    },
+    "el": {
+     "title": "Μια σπηλιά του Stranger Things κρύβεται στο Manifest Canyon",
+     "body": "Μια κρυφή σπηλιά στο Manifest Canyon είναι αναφορά στη σπηλιά της Max από την 5η σεζόν του Stranger Things. Σκαρφάλωσε στα βράχια δεξιά από την είσοδο του σιδηροδρομικού τούνελ και στριμώξου μέσα από τη στενή σχισμή στην πλαγιά. Μέσα θα δεις γραμμές με κιμωλία στον τοίχο, μια παλιά φωτιά κατασκήνωσης, ένα ποδήλατο και μια φωτεινή ρωγμή στο πάτωμα που μοιάζει με μικρό πέρασμα προς τον Ανάποδο Κόσμο. Πάρε την κάρτα Chrissie Purple (σετ NINE1NINE) δίπλα στο κιβώτιο κοντά στη φωτιά, καθώς και ένα σακουλάκι μανιτάρια για να το πουλήσεις."
+    },
+    "zh": {
+     "title": "Manifest Canyon 藏著一座《怪奇物語》洞穴",
+     "body": "Manifest Canyon 有一座隱藏洞穴，致敬《Stranger Things》第 5 季裡 Max 的洞穴。爬上鐵路隧道入口右側的岩石，再從山坡上的狹窄裂縫擠進去。洞裡有牆上用粉筆畫的計日記號、一堆舊營火、一台腳踏車，還有地上一道發光的裂縫，看起來就像通往顛倒世界的小裂口。記得拿走營火旁木箱邊的 Chrissie Purple 卡片（NINE1NINE 系列），還有一袋可以拿去賣的蘑菇。"
+    },
+    "th": {
+     "title": "ถ้ำ Stranger Things ซ่อนอยู่ใน Manifest Canyon",
+     "body": "ถ้ำลับใน Manifest Canyon เป็นการคารวะถ้ำของแม็กซ์จาก Stranger Things ซีซัน 5 ให้ปีนหินทางขวาของทางเข้าอุโมงค์รถไฟ แล้วเบียดตัวผ่านรอยแยกแคบๆ บนเนินเขาเข้าไป ข้างในมีขีดนับวันด้วยชอล์กบนผนัง กองไฟเก่า จักรยาน และรอยแตกเรืองแสงบนพื้นที่ดูเหมือนช่องเล็กๆ สู่โลกกลับหัว อย่าลืมเก็บการ์ด Chrissie Purple (ชุด NINE1NINE) ข้างลังใกล้กองไฟ และถุงเห็ดที่นำไปขายได้"
+    },
+    "id": {
+     "title": "Gua Stranger Things tersembunyi di Manifest Canyon",
+     "body": "Sebuah gua tersembunyi di Manifest Canyon adalah penghormatan untuk gua Max dari Stranger Things musim 5. Panjat bebatuan di sebelah kanan pintu masuk terowongan kereta, lalu selip masuk lewat celah sempit di lereng bukit. Di dalamnya ada coretan kapur penghitung hari di dinding, bekas api unggun, sepeda, dan retakan bercahaya di lantai yang mirip celah kecil ke Upside Down. Ambil kartu Chrissie Purple (set NINE1NINE) di samping peti dekat api unggun, plus sekantong jamur yang bisa kamu jual."
+    }
+   }
+  },
   {
    "id": "find_cuban_hermes",
    "date": "2026-12-19",
