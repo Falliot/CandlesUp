@@ -1,8 +1,8 @@
 {
- "version": 8,
+ "version": 9,
  "items": [
   {
-   "id": "find_pet_cemetery",
+   "id": "find_pet_cemetery_cat",
    "date": "2026-12-21",
    "kind": "find",
    "title": "A ghost cat leads to a hidden pet cemetery",
@@ -10,6 +10,7 @@
    "source": "Players, reported by VICE and Mobalytics",
    "link": "https://www.vice.com/en/article/pet-cemetery-gta-6-location-how-to-start-the-secret-black-cat-easter-egg/",
    "pin": "G2041",
+   "push": true,
    "tr": {
     "de": {
      "title": "Eine Geisterkatze führt zu einem versteckten Tierfriedhof",
