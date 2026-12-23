@@ -1,6 +1,167 @@
 {
- "version": 10,
+ "version": 11,
  "items": [
+  {
+   "id": "find_scarface_motel",
+   "date": "2026-12-23",
+   "kind": "find",
+   "title": "Scarface's Little Friend hides in an Ocean Beach motel",
+   "body": "Go alone to the Sunlite Motel in Ocean Beach between noon and 1 PM in-game. Upstairs, try the first door on the right, 3C: it is locked. Walk to the far end of the balcony, take the stairs down and go round to the street, where gunshots break out. Then go back up: 3C is open, with the unique Little Friend W-10 SMG, cash and cocaine inside. Police are on the way, so be quick. Tony's red Albany Cereza Manana is parked by the docks behind The Savannah restaurant on Waxman Island, with a tiger-print shirt in the trunk.",
+   "source": "Players, reported by Video Games Chronicle and Gfinity",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+   "pin": "L46",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Scarface' Little Friend steckt in einem Motel in Ocean Beach",
+     "body": "Geh allein zum Sunlite Motel in Ocean Beach, zwischen 12 und 13 Uhr Spielzeit. Probier oben die erste Tür rechts, 3C: Sie ist verschlossen. Geh ans andere Ende des Balkons, nimm die Treppe nach unten und lauf herum zur Straße, wo Schüsse fallen. Geh dann wieder hoch: 3C ist offen, drinnen liegen die einzigartige MP Little Friend W-10, Bargeld und Kokain. Die Polizei ist unterwegs, also beeil dich. Tonys roter Albany Cereza Manana steht am Wasser hinter dem Restaurant The Savannah auf Waxman Island, im Kofferraum liegt ein Hemd mit Tigermuster."
+    },
+    "es": {
+     "title": "La Little Friend de Scarface se esconde en un motel de Ocean Beach",
+     "body": "Ve sin compañía al Sunlite Motel de Ocean Beach entre las 12:00 y las 13:00 del juego. Arriba, prueba la primera puerta a la derecha, la 3C: está cerrada. Camina hasta el otro extremo del balcón, baja por la escalera y rodea el edificio hasta la calle, donde empieza un tiroteo. Luego vuelve a subir: la 3C está abierta, con el subfusil único Little Friend W-10, dinero y cocaína. La policía está en camino, así que date prisa. El Albany Cereza Manana rojo de Tony está junto al muelle, detrás del restaurante The Savannah en Waxman Island, con una camisa de estampado de tigre en el maletero."
+    },
+    "fr": {
+     "title": "La Little Friend de Scarface se cache dans un motel d'Ocean Beach",
+     "body": "Va sans partenaire au Sunlite Motel d'Ocean Beach entre 12 h et 13 h, heure du jeu. À l'étage, essaie la première porte à droite, la 3C : elle est verrouillée. Va au bout du balcon, descends l'escalier et fais le tour jusqu'à la rue, où des coups de feu éclatent. Remonte ensuite : la 3C est ouverte, avec le pistolet-mitrailleur unique Little Friend W-10, de l'argent et de la cocaïne. La police arrive, alors fais vite. L'Albany Cereza Manana rouge de Tony est garée près des quais, derrière le restaurant The Savannah à Waxman Island, avec une chemise à motif tigre dans le coffre."
+    },
+    "it": {
+     "title": "La Little Friend di Scarface è nascosta in un motel di Ocean Beach",
+     "body": "Vai senza partner al Sunlite Motel di Ocean Beach tra le 12 e le 13, ora di gioco. Al piano di sopra prova la prima porta a destra, la 3C: è chiusa. Raggiungi l'altro capo del balcone, scendi le scale e gira intorno fino alla strada, dove scoppia una sparatoria. Poi torna su: la 3C è aperta, con la mitraglietta unica Little Friend W-10, contanti e cocaina. La polizia sta arrivando, quindi fai in fretta. L'Albany Cereza Manana rossa di Tony è parcheggiata vicino al molo, dietro il ristorante The Savannah a Waxman Island, con una camicia tigrata nel bagagliaio."
+    },
+    "pt": {
+     "title": "A Little Friend de Scarface está escondida em um motel de Ocean Beach",
+     "body": "Vá sem parceiro ao Sunlite Motel, em Ocean Beach, entre 12h e 13h no horário do jogo. No andar de cima, tente a primeira porta à direita, a 3C: está trancada. Ande até a outra ponta da varanda, desça a escada e dê a volta até a rua, onde começa um tiroteio. Depois suba de novo: a 3C está aberta, com a submetralhadora única Little Friend W-10, dinheiro e cocaína. A polícia está a caminho, então seja rápido. O Albany Cereza Manana vermelho de Tony fica perto do cais, atrás do restaurante The Savannah em Waxman Island, com uma camisa de estampa de tigre no porta-malas."
+    },
+    "ru": {
+     "title": "Little Friend из «Лица со шрамом» спрятан в мотеле Ocean Beach",
+     "body": "Приходите без напарника в Sunlite Motel в Ocean Beach между 12:00 и 13:00 по игровому времени. Наверху попробуйте открыть первую дверь справа, 3C: она заперта. Дойдите до дальнего конца балкона, спуститесь по лестнице и обойдите здание к улице, где начнётся стрельба. Затем поднимитесь снова: 3C открыта, внутри уникальный пистолет-пулемёт Little Friend W-10, деньги и кокаин. Полиция уже едет, так что поспешите. Красный Albany Cereza Manana Тони стоит у причала за рестораном The Savannah на Waxman Island, а в багажнике лежит рубашка с тигровым узором."
+    },
+    "uk": {
+     "title": "Little Friend з «Обличчя зі шрамом» сховано в мотелі Ocean Beach",
+     "body": "Приходьте без напарника до Sunlite Motel в Ocean Beach між 12:00 і 13:00 за ігровим часом. Нагорі спробуйте відчинити перші двері праворуч, 3C: вони замкнені. Дійдіть до дальнього кінця балкона, спустіться сходами й обійдіть будівлю до вулиці, де почнеться стрілянина. Потім підніміться знову: 3C відчинено, усередині унікальний пістолет-кулемет Little Friend W-10, гроші й кокаїн. Поліція вже їде, тож поспішайте. Червоний Albany Cereza Manana Тоні стоїть біля причалу за рестораном The Savannah на Waxman Island, а в багажнику лежить сорочка з тигровим візерунком."
+    },
+    "pl": {
+     "title": "Little Friend ze „Scarface” czeka w motelu w Ocean Beach",
+     "body": "Idź bez partnera do Sunlite Motel w Ocean Beach między 12:00 a 13:00 czasu gry. Na piętrze spróbuj otworzyć pierwsze drzwi po prawej, 3C: są zamknięte. Przejdź na drugi koniec balkonu, zejdź schodami i obejdź budynek do ulicy, gdzie wybucha strzelanina. Potem wróć na górę: 3C jest otwarte, a w środku leżą unikalny pistolet maszynowy Little Friend W-10, gotówka i kokaina. Policja już jedzie, więc się pospiesz. Czerwony Albany Cereza Manana Tony'ego stoi przy nabrzeżu za restauracją The Savannah na Waxman Island, a w bagażniku jest koszula w tygrysi wzór."
+    },
+    "ja": {
+     "title": "スカーフェイスのLittle FriendがOcean Beachのモーテルに",
+     "body": "ゲーム内の12時から13時の間に、相棒を連れずにOcean BeachのSunlite Motelへ行きましょう。2階の右側最初のドア「3C」を開けようとすると、鍵がかかっています。バルコニーの反対側まで歩いて階段を下り、通り側へ回ると銃撃が始まります。その後2階へ戻ると3Cが開いていて、中に固有のサブマシンガンLittle Friend W-10、現金、コカインがあります。警察が向かってくるので急ぎましょう。トニーの赤いAlbany Cereza MananaはWaxman Islandのレストラン「The Savannah」裏の船着き場近くにあり、トランクにはタイガー柄のシャツが入っています。"
+    },
+    "ko": {
+     "title": "스카페이스의 Little Friend가 Ocean Beach 모텔에 숨어 있다",
+     "body": "게임 시간으로 낮 12시에서 1시 사이에 동료 없이 Ocean Beach의 Sunlite Motel로 가세요. 위층 오른쪽 첫 번째 문인 3C를 열어 보면 잠겨 있습니다. 발코니 반대쪽 끝까지 걸어가 계단으로 내려간 뒤 거리 쪽으로 돌아가면 총격이 벌어집니다. 다시 올라가면 3C가 열려 있고, 안에 고유 기관단총 Little Friend W-10과 현금, 코카인이 있습니다. 경찰이 오고 있으니 서두르세요. 토니의 빨간색 Albany Cereza Manana는 Waxman Island의 The Savannah 레스토랑 뒤 선착장 옆에 있고, 트렁크에는 호랑이 무늬 셔츠가 들어 있습니다."
+    },
+    "nl": {
+     "title": "De Little Friend van Scarface ligt in een motel in Ocean Beach",
+     "body": "Ga zonder partner naar het Sunlite Motel in Ocean Beach, tussen 12.00 en 13.00 uur in het spel. Probeer boven de eerste deur rechts, 3C: die zit op slot. Loop naar het andere eind van het balkon, neem de trap naar beneden en loop om naar de straat, waar schoten vallen. Ga dan weer naar boven: 3C is open, met de unieke SMG Little Friend W-10, geld en cocaïne. De politie is onderweg, dus wees snel. Tony's rode Albany Cereza Manana staat bij de steiger achter restaurant The Savannah op Waxman Island, met een shirt met tijgerprint in de kofferbak."
+    },
+    "tr": {
+     "title": "Scarface'in Little Friend'i Ocean Beach'te bir motelde saklı",
+     "body": "Oyun saatiyle 12.00 ile 13.00 arasında Ocean Beach'teki Sunlite Motel'e yanında ortağın olmadan git. Üst katta sağdaki ilk kapıyı, 3C'yi dene: kilitli. Balkonun öbür ucuna yürü, merdivenden in ve sokağa dolan; orada silahlar patlar. Sonra tekrar yukarı çık: 3C açıktır, içeride eşsiz hafif makineli Little Friend W-10, nakit ve kokain var. Polis yolda, o yüzden acele et. Tony'nin kırmızı Albany Cereza Manana'sı Waxman Island'daki The Savannah restoranının arkasında, iskelenin yanında duruyor; bagajında kaplan desenli bir gömlek var."
+    },
+    "vi": {
+     "title": "Little Friend của Scarface nằm trong một nhà nghỉ ở Ocean Beach",
+     "body": "Hãy đến Sunlite Motel ở Ocean Beach một mình, trong khoảng 12 giờ đến 13 giờ theo giờ trong game. Lên tầng trên, thử cánh cửa đầu tiên bên phải, phòng 3C: cửa đang khóa. Đi tới đầu kia của ban công, xuống cầu thang rồi vòng ra phố, nơi tiếng súng nổ lên. Sau đó quay lại tầng trên: phòng 3C đã mở, bên trong có khẩu tiểu liên độc nhất Little Friend W-10, tiền mặt và cocaine. Cảnh sát đang tới nên hãy nhanh tay. Chiếc Albany Cereza Manana đỏ của Tony đỗ cạnh bến tàu phía sau nhà hàng The Savannah trên Waxman Island, trong cốp có áo sơ mi họa tiết da hổ."
+    },
+    "el": {
+     "title": "Το Little Friend του Scarface κρύβεται σε μοτέλ στο Ocean Beach",
+     "body": "Πήγαινε χωρίς συνεργό στο Sunlite Motel στο Ocean Beach, από τις 12 έως τη 1 το μεσημέρι στην ώρα του παιχνιδιού. Στον πάνω όροφο δοκίμασε την πρώτη πόρτα δεξιά, την 3C: είναι κλειδωμένη. Περπάτησε ως την άλλη άκρη του μπαλκονιού, κατέβα τη σκάλα και κάνε τον γύρο ως τον δρόμο, όπου πέφτουν πυροβολισμοί. Μετά ξανανέβα: η 3C είναι ανοιχτή και μέσα έχει το μοναδικό υποπολυβόλο Little Friend W-10, μετρητά και κοκαΐνη. Η αστυνομία έρχεται, οπότε κάνε γρήγορα. Το κόκκινο Albany Cereza Manana του Tony είναι δίπλα στην αποβάθρα, πίσω από το εστιατόριο The Savannah στο Waxman Island, με ένα πουκάμισο με σχέδιο τίγρης στο πορτμπαγκάζ."
+    },
+    "zh": {
+     "title": "《疤面煞星》的 Little Friend 藏在 Ocean Beach 的汽車旅館",
+     "body": "在遊戲時間中午 12 點到下午 1 點之間，不帶搭檔前往 Ocean Beach 的 Sunlite Motel。上樓後試著打開右邊第一扇門 3C：門是鎖著的。走到陽台另一端，下樓梯後繞到街上，那裡會爆發槍戰。接著再上樓：3C 已經打開，裡面有獨特的衝鋒槍 Little Friend W-10、現金和古柯鹼。警察正在趕來，動作要快。Tony 的紅色 Albany Cereza Manana 停在 Waxman Island 的 The Savannah 餐廳後方碼頭旁，後車廂裡有一件虎紋襯衫。"
+    },
+    "th": {
+     "title": "Little Friend ของ Scarface ซ่อนอยู่ในโมเทลที่ Ocean Beach",
+     "body": "ไปที่ Sunlite Motel ใน Ocean Beach โดยไม่พาคู่หูไปด้วย ช่วงเที่ยงถึงบ่ายโมงตามเวลาในเกม ขึ้นชั้นบนแล้วลองเปิดประตูแรกทางขวา ห้อง 3C ซึ่งล็อกอยู่ เดินไปสุดระเบียงอีกฝั่ง ลงบันได แล้วอ้อมออกไปที่ถนน จะมีเสียงปืนดังขึ้น จากนั้นกลับขึ้นไป ห้อง 3C จะเปิดอยู่ ข้างในมีปืนกลมือ Little Friend W-10 ที่มีกระบอกเดียว เงินสด และโคเคน ตำรวจกำลังมา ต้องรีบหน่อย รถ Albany Cereza Manana สีแดงของ Tony จอดอยู่ข้างท่าเรือหลังร้านอาหาร The Savannah บน Waxman Island และมีเสื้อเชิ้ตลายเสืออยู่ในท้ายรถ"
+    },
+    "id": {
+     "title": "Little Friend milik Scarface tersembunyi di motel Ocean Beach",
+     "body": "Pergilah tanpa partner ke Sunlite Motel di Ocean Beach antara pukul 12.00 dan 13.00 waktu game. Di lantai atas, coba pintu pertama di kanan, 3C: pintunya terkunci. Berjalanlah ke ujung balkon yang lain, turuni tangga, lalu memutar ke jalan, tempat baku tembak pecah. Setelah itu naik lagi: 3C sudah terbuka, di dalamnya ada SMG unik Little Friend W-10, uang tunai, dan kokain. Polisi sedang menuju ke sana, jadi cepatlah. Albany Cereza Manana merah milik Tony terparkir di dekat dermaga di belakang restoran The Savannah di Waxman Island, dengan kemeja motif harimau di bagasinya."
+    }
+   }
+  },
+  {
+   "id": "find_node_thrax",
+   "date": "2026-12-23",
+   "kind": "find",
+   "title": "A trail of toilet tags leads to the game's fastest car",
+   "body": "Scan ten of the blue No Flusher toilet tags around Vice Beach with WAiNK. A message then invites you to a lock-up off Portside Lane in Ocean Beach; the door code is on the back of the note beside it (players report 8554013). Check the evidence inside, then take a boat to the south side of Starfish Island and walk around the left of Andrew Node's house to the white garage. His blue and black Truffade Thrax has no tracker. Registering it costs $70,000, selling it pays about $21,000. You may need to reach Chapter 3 first.",
+   "source": "Players, reported by PC Gamer and GAMINGbible",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+   "pin": "G2251",
+   "tr": {
+    "de": {
+     "title": "Eine Spur aus Toiletten-Tags führt zum schnellsten Auto im Spiel",
+     "body": "Scanne mit WAiNK zehn der blauen No-Flusher-Toiletten-Tags rund um Vice Beach. Danach lädt dich eine Nachricht zu einer Garage an der Portside Lane in Ocean Beach ein; der Türcode steht auf der Rückseite des Zettels daneben (Spieler melden 8554013). Sieh dir drinnen die Hinweise an, fahr dann mit einem Boot zur Südseite von Starfish Island und geh links um Andrew Nodes Haus herum zur weißen Garage. Sein blau-schwarzer Truffade Thrax hat keinen Tracker. Die Anmeldung kostet 70.000 $, der Verkauf bringt etwa 21.000 $. Eventuell musst du erst Kapitel 3 erreichen."
+    },
+    "es": {
+     "title": "Un rastro de pintadas de váteres lleva al coche más rápido del juego",
+     "body": "Escanea con WAiNK diez de las pintadas azules de váteres No Flusher por Vice Beach. Después, un mensaje te invita a un local junto a Portside Lane, en Ocean Beach; el código de la puerta está al dorso de la nota que hay al lado (los jugadores indican 8554013). Revisa las pruebas del interior, ve en barco al lado sur de Starfish Island y rodea por la izquierda la casa de Andrew Node hasta el garaje blanco. Su Truffade Thrax azul y negro no lleva rastreador. Registrarlo cuesta 70.000 $ y venderlo da unos 21.000 $. Puede que antes tengas que llegar al capítulo 3."
+    },
+    "fr": {
+     "title": "Une piste de tags de toilettes mène à la voiture la plus rapide du jeu",
+     "body": "Scanne avec WAiNK dix des tags bleus de toilettes No Flusher autour de Vice Beach. Un message t'invite ensuite dans un box près de Portside Lane, à Ocean Beach ; le code de la porte est au dos du mot posé à côté (des joueurs indiquent 8554013). Examine les indices à l'intérieur, puis va en bateau au sud de Starfish Island et contourne par la gauche la maison d'Andrew Node jusqu'au garage blanc. Sa Truffade Thrax bleu et noir n'a pas de traceur. L'immatriculer coûte 70 000 $, la vendre rapporte environ 21 000 $. Il faut peut-être d'abord atteindre le chapitre 3."
+    },
+    "it": {
+     "title": "Una scia di graffiti di water porta all'auto più veloce del gioco",
+     "body": "Scansiona con WAiNK dieci dei graffiti blu dei water No Flusher in giro per Vice Beach. Poi un messaggio ti invita in un box vicino a Portside Lane, a Ocean Beach; il codice della porta è sul retro del biglietto lì accanto (i giocatori riportano 8554013). Esamina gli indizi all'interno, poi vai in barca sul lato sud di Starfish Island e gira a sinistra intorno alla casa di Andrew Node fino al garage bianco. La sua Truffade Thrax blu e nera non ha localizzatore. Registrarla costa 70.000 $, venderla frutta circa 21.000 $. Forse devi prima arrivare al capitolo 3."
+    },
+    "pt": {
+     "title": "Uma trilha de pichações de privada leva ao carro mais rápido do jogo",
+     "body": "Escaneie com o WAiNK dez das pichações azuis de privada No Flusher em Vice Beach. Depois, uma mensagem convida você para um depósito perto da Portside Lane, em Ocean Beach; o código da porta está no verso do bilhete ao lado (jogadores relatam 8554013). Veja as pistas lá dentro, vá de barco até o lado sul de Starfish Island e contorne a casa de Andrew Node pela esquerda até a garagem branca. O Truffade Thrax azul e preto dele não tem rastreador. Registrar custa US$ 70.000, e vender rende cerca de US$ 21.000. Talvez seja preciso chegar ao Capítulo 3 antes."
+    },
+    "ru": {
+     "title": "След из граффити с унитазами ведёт к самой быстрой машине игры",
+     "body": "Отсканируйте через WAiNK десять синих граффити с унитазами No Flusher в Vice Beach. После этого придёт приглашение в гараж у Portside Lane в Ocean Beach; код двери написан на обороте записки рядом (игроки сообщают 8554013). Осмотрите улики внутри, затем плывите на лодке к южной стороне Starfish Island и обойдите дом Andrew Node слева до белого гаража. На его сине-чёрном Truffade Thrax нет трекера. Регистрация стоит $70 000, продажа приносит около $21 000. Возможно, сначала нужно дойти до главы 3."
+    },
+    "uk": {
+     "title": "Слід із графіті з унітазами веде до найшвидшої машини гри",
+     "body": "Відскануйте через WAiNK десять синіх графіті з унітазами No Flusher у Vice Beach. Після цього надійде запрошення до гаража біля Portside Lane в Ocean Beach; код дверей написано на звороті записки поруч (гравці повідомляють 8554013). Огляньте докази всередині, потім пливіть човном до південного боку Starfish Island і обійдіть будинок Andrew Node ліворуч до білого гаража. Його синьо-чорний Truffade Thrax не має трекера. Реєстрація коштує $70 000, продаж дає близько $21 000. Можливо, спершу треба дійти до розділу 3."
+    },
+    "pl": {
+     "title": "Ślad z graffiti z toaletami prowadzi do najszybszego auta w grze",
+     "body": "Zeskanuj w WAiNK dziesięć niebieskich graffiti z toaletami No Flusher w Vice Beach. Potem wiadomość zaprosi cię do garażu przy Portside Lane w Ocean Beach; kod do drzwi jest na odwrocie kartki obok (gracze podają 8554013). Obejrzyj dowody w środku, popłyń łodzią na południową stronę Starfish Island i obejdź dom Andrew Node'a z lewej strony do białego garażu. Jego niebiesko-czarny Truffade Thrax nie ma lokalizatora. Rejestracja kosztuje 70 000 $, a sprzedaż daje około 21 000 $. Możliwe, że najpierw trzeba dojść do rozdziału 3."
+    },
+    "ja": {
+     "title": "トイレの落書きをたどるとゲーム最速の車が手に入る",
+     "body": "Vice Beach周辺にある青いトイレの落書き「No Flusher」を、WAiNKで10か所スキャンしましょう。するとOcean BeachのPortside Lane近くにあるガレージへ招待するメッセージが届きます。ドアの暗証番号は横にあるメモの裏に書かれています(プレイヤーの報告では8554013)。中の証拠を調べたら、ボートでStarfish Islandの南側へ行き、Andrew Nodeの家の左側を回って白いガレージへ向かいましょう。青と黒のTruffade Thraxには追跡装置がありません。登録には$70,000かかり、売ると約$21,000になります。先にチャプター3まで進める必要があるかもしれません。"
+    },
+    "ko": {
+     "title": "변기 낙서를 따라가면 게임에서 가장 빠른 차가 나온다",
+     "body": "Vice Beach 곳곳에 있는 파란색 변기 낙서 No Flusher 10개를 WAiNK로 스캔하세요. 그러면 Ocean Beach의 Portside Lane 근처 창고로 오라는 메시지가 옵니다. 문 코드는 옆에 있는 쪽지 뒷면에 적혀 있습니다(플레이어 제보: 8554013). 안에서 단서를 살펴본 뒤 보트를 타고 Starfish Island 남쪽으로 가서 Andrew Node의 집 왼쪽을 돌아 흰색 차고로 가세요. 파란색과 검은색의 Truffade Thrax에는 추적기가 없습니다. 등록비는 $70,000이고 팔면 약 $21,000를 받습니다. 먼저 챕터 3까지 진행해야 할 수도 있습니다."
+    },
+    "nl": {
+     "title": "Een spoor van wc-tags leidt naar de snelste auto van het spel",
+     "body": "Scan met WAiNK tien van de blauwe No Flusher-wc-tags rond Vice Beach. Daarna nodigt een bericht je uit in een garagebox bij Portside Lane in Ocean Beach; de deurcode staat achter op het briefje ernaast (spelers melden 8554013). Bekijk het bewijs binnen, vaar dan met een boot naar de zuidkant van Starfish Island en loop links om het huis van Andrew Node heen naar de witte garage. Zijn blauw-zwarte Truffade Thrax heeft geen tracker. Registreren kost $70.000, verkopen levert ongeveer $21.000 op. Mogelijk moet je eerst hoofdstuk 3 bereiken."
+    },
+    "tr": {
+     "title": "Tuvalet çizimlerinin izi oyunun en hızlı arabasına çıkıyor",
+     "body": "Vice Beach çevresindeki mavi No Flusher tuvalet çizimlerinden onunu WAiNK ile tara. Ardından bir mesaj seni Ocean Beach'te Portside Lane yakınındaki bir depoya davet eder; kapı kodu yanındaki notun arkasında yazar (oyuncular 8554013 diyor). İçerideki kanıtlara bak, sonra tekneyle Starfish Island'ın güney yakasına git ve Andrew Node'un evinin solundan dolanıp beyaz garaja ulaş. Mavi siyah Truffade Thrax'ında takip cihazı yok. Kaydettirmek 70.000 $ tutuyor, satınca yaklaşık 21.000 $ kazandırıyor. Önce 3. Bölüm'e ulaşman gerekebilir."
+    },
+    "vi": {
+     "title": "Dấu vết hình vẽ bồn cầu dẫn tới chiếc xe nhanh nhất game",
+     "body": "Dùng WAiNK quét mười hình vẽ bồn cầu màu xanh No Flusher quanh Vice Beach. Sau đó một tin nhắn mời bạn tới nhà kho gần Portside Lane ở Ocean Beach; mã cửa nằm ở mặt sau tờ giấy bên cạnh (người chơi cho biết là 8554013). Xem các manh mối bên trong, rồi đi thuyền tới phía nam Starfish Island và vòng bên trái nhà của Andrew Node để tới gara màu trắng. Chiếc Truffade Thrax xanh đen của anh ta không có thiết bị theo dõi. Đăng ký xe tốn 70.000 $, còn bán được khoảng 21.000 $. Có thể bạn phải tới Chương 3 trước."
+    },
+    "el": {
+     "title": "Ίχνη από γκράφιτι με τουαλέτες οδηγούν στο πιο γρήγορο αμάξι",
+     "body": "Σκάναρε με το WAiNK δέκα από τα μπλε γκράφιτι με τουαλέτες No Flusher στο Vice Beach. Μετά ένα μήνυμα σε καλεί σε μια αποθήκη κοντά στην Portside Lane στο Ocean Beach· ο κωδικός της πόρτας είναι πίσω από το σημείωμα δίπλα της (παίκτες αναφέρουν 8554013). Δες τα στοιχεία μέσα, πήγαινε με βάρκα στη νότια πλευρά του Starfish Island και κάνε τον γύρο από τα αριστερά του σπιτιού του Andrew Node ως το λευκό γκαράζ. Η μπλε και μαύρη Truffade Thrax του δεν έχει εντοπιστή. Η εγγραφή κοστίζει 70.000 $, ενώ η πώληση αποφέρει περίπου 21.000 $. Ίσως χρειαστεί να φτάσεις πρώτα στο Κεφάλαιο 3."
+    },
+    "zh": {
+     "title": "跟著馬桶塗鴉走，找到遊戲中最快的車",
+     "body": "用 WAiNK 掃描 Vice Beach 一帶的十個藍色馬桶塗鴉 No Flusher。之後會有訊息邀你前往 Ocean Beach 的 Portside Lane 附近一間車庫；門鎖密碼寫在旁邊字條的背面（玩家回報為 8554013）。查看裡面的線索，再搭船到 Starfish Island 南側，從左邊繞過 Andrew Node 的房子，走到白色車庫。他的藍黑色 Truffade Thrax 沒有追蹤器。登記要花 $70,000，賣掉約可得 $21,000。你可能需要先進行到第 3 章。"
+    },
+    "th": {
+     "title": "ตามรอยภาพพ่นรูปโถส้วมไปเจอรถที่เร็วที่สุดในเกม",
+     "body": "ใช้ WAiNK สแกนภาพพ่นรูปโถส้วมสีฟ้า No Flusher สิบจุดรอบ Vice Beach จากนั้นจะมีข้อความเชิญคุณไปที่โกดังใกล้ Portside Lane ใน Ocean Beach รหัสประตูอยู่ด้านหลังกระดาษโน้ตข้างประตู (ผู้เล่นรายงานว่าเป็น 8554013) ดูหลักฐานข้างใน แล้วนั่งเรือไปทางฝั่งใต้ของ Starfish Island เดินอ้อมด้านซ้ายของบ้าน Andrew Node ไปยังโรงรถสีขาว รถ Truffade Thrax สีน้ำเงินดำของเขาไม่มีเครื่องติดตาม ค่าจดทะเบียน $70,000 ส่วนถ้าขายจะได้ราว $21,000 คุณอาจต้องเล่นถึงบทที่ 3 ก่อน"
+    },
+    "id": {
+     "title": "Jejak grafiti toilet menuntun ke mobil tercepat di game",
+     "body": "Pindai sepuluh grafiti toilet biru No Flusher di sekitar Vice Beach dengan WAiNK. Setelah itu sebuah pesan mengundangmu ke gudang di dekat Portside Lane, Ocean Beach; kode pintunya ada di balik catatan di sebelahnya (menurut pemain 8554013). Periksa petunjuk di dalam, lalu naik perahu ke sisi selatan Starfish Island dan memutar lewat kiri rumah Andrew Node ke garasi putih. Truffade Thrax biru hitam miliknya tidak punya pelacak. Mendaftarkannya butuh $70.000, sedangkan menjualnya menghasilkan sekitar $21.000. Kamu mungkin harus mencapai Bab 3 dulu."
+    }
+   }
+  },
   {
    "id": "find_nancy_crawler",
    "date": "2026-12-22",
