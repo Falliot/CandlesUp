@@ -1,6 +1,167 @@
 {
- "version": 11,
+ "version": 12,
  "items": [
+  {
+   "id": "find_selkie_hole_knife",
+   "date": "2026-12-24",
+   "kind": "find",
+   "title": "A flooded cave hides the unique Explorer's Knife",
+   "body": "Selkie Hole is a dive spot on the west side of Emerald Springs (Kelly County), open from Chapter 1. Take the free scuba gear and flashlight from the shack, go down to the water and dive. Follow the yellow rope past the STOP sign and keep left where the tunnel widens: the Explorer's Knife lies on the cave floor. Further along the rope, a meteorite fragment glows red. The cave is pitch black and your air is limited, so turn back in time.",
+   "source": "Players, reported by GameRant and TechWiser",
+   "link": "https://gamerant.com/gta-6-underwater-diving-cave-location-explorer-knife-meteorite/",
+   "pin": "G2044",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "In einer gefluteten Höhle liegt das einzigartige Explorer's Knife",
+     "body": "Selkie Hole ist ein Tauchplatz am Westrand von Emerald Springs (Kelly County), offen ab Kapitel 1. Nimm die kostenlose Tauchausrüstung und die Taschenlampe aus der Hütte, geh hinunter zum Wasser und tauch ab. Folge dem gelben Seil am STOP-Schild vorbei und halte dich links, wo der Tunnel breiter wird: Das Explorer's Knife liegt auf dem Höhlenboden. Weiter am Seil entlang leuchtet ein Meteoritenstück rot. In der Höhle ist es stockdunkel und deine Luft ist begrenzt, also kehr rechtzeitig um."
+    },
+    "es": {
+     "title": "Una cueva inundada esconde el Explorer's Knife, un cuchillo único",
+     "body": "Selkie Hole es una zona de buceo al oeste de Emerald Springs (Kelly County), abierta desde el capítulo 1. Coge gratis el equipo de buceo y la linterna de la caseta, baja hasta el agua y sumérgete. Sigue la cuerda amarilla más allá de la señal de STOP y ve por la izquierda donde el túnel se ensancha: el Explorer's Knife está en el suelo de la cueva. Más adelante, junto a la cuerda, brilla en rojo un fragmento de meteorito. La cueva está totalmente a oscuras y el aire es limitado, así que da la vuelta a tiempo."
+    },
+    "fr": {
+     "title": "Une grotte inondée cache l'Explorer's Knife, un couteau unique",
+     "body": "Selkie Hole est un site de plongée à l'ouest d'Emerald Springs (Kelly County), accessible dès le chapitre 1. Prends l'équipement de plongée et la lampe torche gratuits dans la cabane, descends jusqu'à l'eau et plonge. Suis la corde jaune au-delà du panneau STOP et reste à gauche là où le tunnel s'élargit : l'Explorer's Knife est posé sur le sol de la grotte. Plus loin le long de la corde, un fragment de météorite brille en rouge. La grotte est plongée dans le noir et ton air est limité, alors fais demi-tour à temps."
+    },
+    "it": {
+     "title": "Una grotta allagata nasconde l'Explorer's Knife, un coltello unico",
+     "body": "Selkie Hole è un punto di immersione sul lato ovest di Emerald Springs (Kelly County), aperto dal capitolo 1. Prendi gratis l'attrezzatura da sub e la torcia nel capanno, scendi fino all'acqua e immergiti. Segui la corda gialla oltre il cartello STOP e tieni la sinistra dove il tunnel si allarga: l'Explorer's Knife è sul fondo della grotta. Più avanti lungo la corda, un frammento di meteorite brilla di rosso. La grotta è completamente buia e l'aria è limitata, quindi torna indietro in tempo."
+    },
+    "pt": {
+     "title": "Uma caverna inundada esconde a Explorer's Knife, uma faca única",
+     "body": "Selkie Hole é um ponto de mergulho no lado oeste de Emerald Springs (Kelly County), aberto desde o Capítulo 1. Pegue de graça o equipamento de mergulho e a lanterna na cabana, desça até a água e mergulhe. Siga a corda amarela além da placa de STOP e fique à esquerda onde o túnel se alarga: a Explorer's Knife está no chão da caverna. Mais adiante, junto à corda, um fragmento de meteorito brilha em vermelho. A caverna é totalmente escura e o ar é limitado, então volte a tempo."
+    },
+    "ru": {
+     "title": "В затопленной пещере спрятан уникальный Explorer's Knife",
+     "body": "Selkie Hole — место для дайвинга на западной окраине Emerald Springs (Kelly County), открытое с главы 1. Возьмите бесплатный акваланг и фонарик в хижине, спуститесь к воде и ныряйте. Плывите вдоль жёлтого троса мимо знака STOP и держитесь левее там, где туннель расширяется: Explorer's Knife лежит на дне пещеры. Дальше вдоль троса красным светится осколок метеорита. В пещере кромешная тьма, а запас воздуха ограничен, так что возвращайтесь вовремя."
+    },
+    "uk": {
+     "title": "У затопленій печері сховано унікальний Explorer's Knife",
+     "body": "Selkie Hole — місце для дайвінгу на західній околиці Emerald Springs (Kelly County), відкрите з розділу 1. Візьміть безкоштовний акваланг і ліхтарик у хатині, спустіться до води й пірнайте. Пливіть уздовж жовтого троса повз знак STOP і тримайтеся лівіше там, де тунель ширшає: Explorer's Knife лежить на дні печери. Далі вздовж троса червоним світиться уламок метеорита. У печері цілковита темрява, а запас повітря обмежений, тож повертайтеся вчасно."
+    },
+    "pl": {
+     "title": "Zalana jaskinia kryje unikalny Explorer's Knife",
+     "body": "Selkie Hole to miejsce do nurkowania po zachodniej stronie Emerald Springs (Kelly County), dostępne od rozdziału 1. Weź z chatki darmowy sprzęt do nurkowania i latarkę, zejdź do wody i zanurkuj. Płyń wzdłuż żółtej liny za znak STOP i trzymaj się lewej strony tam, gdzie tunel się rozszerza: Explorer's Knife leży na dnie jaskini. Dalej wzdłuż liny świeci na czerwono odłamek meteorytu. W jaskini jest zupełnie ciemno, a zapas powietrza jest ograniczony, więc zawróć w porę."
+    },
+    "ja": {
+     "title": "水没した洞窟に固有武器Explorer's Knifeが眠る",
+     "body": "Selkie HoleはEmerald Springs（Kelly County）の西側にあるダイビングスポットで、チャプター1から行けます。小屋にある無料のスキューバ装備と懐中電灯を取り、水辺まで下りて潜りましょう。黄色いロープをたどってSTOPの標識を越え、トンネルが広がる所で左側を進むと、洞窟の底にExplorer's Knifeがあります。ロープ沿いにさらに進むと、隕石のかけらが赤く光っています。洞窟は真っ暗で空気にも限りがあるので、早めに引き返しましょう。"
+    },
+    "ko": {
+     "title": "물에 잠긴 동굴에 고유 무기 Explorer's Knife가 숨어 있다",
+     "body": "Selkie Hole은 Emerald Springs(Kelly County) 서쪽에 있는 다이빙 장소로, 챕터 1부터 갈 수 있습니다. 오두막에서 무료 스쿠버 장비와 손전등을 챙기고 물가로 내려가 잠수하세요. 노란 밧줄을 따라 STOP 표지판을 지나고, 터널이 넓어지는 곳에서 왼쪽으로 붙으면 동굴 바닥에 Explorer's Knife가 있습니다. 밧줄을 따라 더 가면 운석 조각이 붉게 빛납니다. 동굴은 칠흑같이 어둡고 공기가 제한되어 있으니 늦지 않게 돌아오세요."
+    },
+    "nl": {
+     "title": "Een ondergelopen grot verbergt het unieke Explorer's Knife",
+     "body": "Selkie Hole is een duikplek aan de westkant van Emerald Springs (Kelly County), open vanaf hoofdstuk 1. Pak de gratis duikuitrusting en zaklamp uit het hutje, ga naar het water en duik. Volg het gele touw voorbij het STOP-bord en houd links aan waar de tunnel breder wordt: het Explorer's Knife ligt op de bodem van de grot. Verderop langs het touw gloeit een stuk meteoriet rood op. De grot is pikdonker en je lucht is beperkt, dus keer op tijd om."
+    },
+    "tr": {
+     "title": "Su basmış bir mağarada eşsiz Explorer's Knife saklı",
+     "body": "Selkie Hole, Emerald Springs'in (Kelly County) batı yakasında, 1. Bölümden itibaren açık bir dalış noktası. Kulübedeki ücretsiz dalış takımını ve el fenerini al, suya in ve dal. Sarı ipi STOP tabelasının ötesine kadar takip et, tünelin genişlediği yerde soldan git: Explorer's Knife mağaranın zemininde duruyor. İp boyunca daha ileride bir göktaşı parçası kırmızı parlıyor. Mağara zifiri karanlık ve havan sınırlı, bu yüzden zamanında geri dön."
+    },
+    "vi": {
+     "title": "Hang động ngập nước giấu con dao độc nhất Explorer's Knife",
+     "body": "Selkie Hole là điểm lặn ở phía tây Emerald Springs (Kelly County), mở từ Chương 1. Lấy bộ đồ lặn và đèn pin miễn phí trong căn lều, đi xuống mép nước rồi lặn. Bơi theo sợi dây vàng qua biển STOP và bám bên trái ở chỗ đường hầm rộng ra: Explorer's Knife nằm trên nền hang. Đi tiếp theo sợi dây, một mảnh thiên thạch phát sáng màu đỏ. Hang tối đen như mực và lượng khí có hạn, nên hãy quay lại kịp lúc."
+    },
+    "el": {
+     "title": "Μια πλημμυρισμένη σπηλιά κρύβει το μοναδικό Explorer's Knife",
+     "body": "Το Selkie Hole είναι σημείο κατάδυσης στη δυτική πλευρά του Emerald Springs (Kelly County), ανοιχτό από το Κεφάλαιο 1. Πάρε δωρεάν τον εξοπλισμό κατάδυσης και τον φακό από την καλύβα, κατέβα στο νερό και βούτα. Ακολούθησε το κίτρινο σχοινί πέρα από την πινακίδα STOP και μείνε αριστερά εκεί που φαρδαίνει η σήραγγα: το Explorer's Knife είναι στον πυθμένα της σπηλιάς. Πιο πέρα στο σχοινί, ένα κομμάτι μετεωρίτη λάμπει κόκκινο. Η σπηλιά είναι κατασκότεινη και ο αέρας σου περιορισμένος, οπότε γύρνα πίσω εγκαίρως."
+    },
+    "zh": {
+     "title": "水下洞穴藏著獨特的 Explorer's Knife",
+     "body": "Selkie Hole 是 Emerald Springs（Kelly County）西側的潛水點，第 1 章起就能前往。到小屋拿免費的潛水裝備和手電筒，往下走到水邊後潛入水中。沿著黃色繩索游過 STOP 標誌，在隧道變寬處靠左前進：Explorer's Knife 就在洞穴底部。沿繩索再往前，有一塊隕石碎片發出紅光。洞穴一片漆黑，空氣也有限，記得及時折返。"
+    },
+    "th": {
+     "title": "ถ้ำใต้น้ำซ่อนมีดพิเศษ Explorer's Knife",
+     "body": "Selkie Hole คือจุดดำน้ำทางฝั่งตะวันตกของ Emerald Springs (Kelly County) ไปได้ตั้งแต่บทที่ 1 หยิบชุดดำน้ำและไฟฉายฟรีจากกระท่อม ลงไปที่น้ำแล้วดำลงไป ตามเชือกสีเหลืองผ่านป้าย STOP แล้วชิดซ้ายตรงที่อุโมงค์กว้างขึ้น Explorer's Knife วางอยู่บนพื้นถ้ำ ตามเชือกต่อไปจะพบชิ้นส่วนอุกกาบาตเรืองแสงสีแดง ในถ้ำมืดสนิทและอากาศมีจำกัด จึงควรย้อนกลับให้ทันเวลา"
+    },
+    "id": {
+     "title": "Gua terendam menyembunyikan Explorer's Knife yang unik",
+     "body": "Selkie Hole adalah lokasi menyelam di sisi barat Emerald Springs (Kelly County), terbuka sejak Bab 1. Ambil perlengkapan selam dan senter gratis dari pondok, turun ke air, lalu menyelam. Ikuti tali kuning melewati tanda STOP dan tetap di kiri saat terowongan melebar: Explorer's Knife tergeletak di dasar gua. Lebih jauh di sepanjang tali, pecahan meteorit menyala merah. Gua ini gelap gulita dan udaramu terbatas, jadi kembalilah tepat waktu."
+    }
+   }
+  },
+  {
+   "id": "find_hollow_earth_sinkhole",
+   "date": "2026-12-24",
+   "kind": "find",
+   "title": "The Hollow Earth camp ends up in a giant sinkhole",
+   "body": "West of Emerald Springs (Kelly County), follow the \"The Earth Is Hollow!\" signs to Andrew, who is digging to prove his theory. Buy his I Dig The Truth T-shirt on your first visit, because the stall will not last. Steal the excavator parked nearby and give it to him, then come back several in-game days later (players report about five): the whole camp has dropped into a sinkhole. Stay out of his trailer while he is around, or he attacks. A second Hollow Earth stall is in the lobby of Hotel Sapphire on Oldby Island.",
+   "source": "Players (clip by xGarbett), reported by GAMINGbible and Screen Rant",
+   "link": "https://www.gamingbible.com/news/gta-6-hidden-secrets-easter-eggs-missed-discoveries-936296-20261223",
+   "pin": "V4ce6f23f",
+   "tr": {
+    "de": {
+     "title": "Das Hollow-Earth-Camp verschwindet in einem riesigen Erdloch",
+     "body": "Folge westlich von Emerald Springs (Kelly County) den Schildern \"The Earth Is Hollow!\" zu Andrew, der gräbt, um seine Theorie zu beweisen. Kauf sein T-Shirt I Dig The Truth gleich beim ersten Besuch, denn den Stand gibt es nicht ewig. Klau den Bagger, der in der Nähe steht, und gib ihn Andrew. Komm dann mehrere Spieltage später wieder (Spieler berichten von etwa fünf): Das ganze Camp ist in einem Erdloch versunken. Bleib aus seinem Wohnwagen, solange er da ist, sonst greift er an. Ein zweiter Hollow-Earth-Stand steht in der Lobby des Hotel Sapphire auf Oldby Island."
+    },
+    "es": {
+     "title": "El campamento de Hollow Earth acaba en un socavón gigante",
+     "body": "Al oeste de Emerald Springs (Kelly County), sigue los carteles \"The Earth Is Hollow!\" hasta Andrew, que cava para demostrar su teoría. Compra su camiseta I Dig The Truth en la primera visita, porque el puesto no durará. Roba la excavadora aparcada cerca y dásela, y vuelve varios días de juego después (los jugadores hablan de unos cinco): todo el campamento se ha hundido en un socavón. No entres en su caravana mientras esté cerca o te atacará. Hay un segundo puesto de Hollow Earth en el vestíbulo del Hotel Sapphire, en Oldby Island."
+    },
+    "fr": {
+     "title": "Le camp Hollow Earth finit dans un gouffre géant",
+     "body": "À l'ouest d'Emerald Springs (Kelly County), suis les panneaux « The Earth Is Hollow! » jusqu'à Andrew, qui creuse pour prouver sa théorie. Achète son T-shirt I Dig The Truth dès la première visite, car le stand ne durera pas. Vole la pelleteuse garée à côté et donne-la-lui, puis reviens plusieurs jours de jeu plus tard (environ cinq selon les joueurs) : tout le camp s'est effondré dans un gouffre. N'entre pas dans sa caravane tant qu'il est là, sinon il attaque. Un second stand Hollow Earth se trouve dans le hall de l'Hotel Sapphire, sur Oldby Island."
+    },
+    "it": {
+     "title": "Il campo Hollow Earth finisce in una voragine gigante",
+     "body": "A ovest di Emerald Springs (Kelly County), segui i cartelli \"The Earth Is Hollow!\" fino ad Andrew, che scava per dimostrare la sua teoria. Compra la sua maglietta I Dig The Truth alla prima visita, perché il banco non durerà. Ruba l'escavatore parcheggiato lì vicino e daglielo, poi torna diversi giorni di gioco dopo (i giocatori parlano di circa cinque): l'intero campo è sprofondato in una voragine. Non entrare nella sua roulotte finché c'è lui, o ti attacca. Un secondo banco Hollow Earth è nella hall dell'Hotel Sapphire a Oldby Island."
+    },
+    "pt": {
+     "title": "O acampamento Hollow Earth acaba em uma cratera gigante",
+     "body": "A oeste de Emerald Springs (Kelly County), siga as placas \"The Earth Is Hollow!\" até Andrew, que cava para provar sua teoria. Compre a camiseta I Dig The Truth na primeira visita, porque a barraca não vai durar. Roube a escavadeira estacionada por perto e entregue a ele, depois volte vários dias de jogo mais tarde (jogadores falam em cerca de cinco): o acampamento inteiro afundou em uma cratera. Não entre no trailer enquanto ele estiver por perto, ou ele ataca. Há uma segunda barraca Hollow Earth no saguão do Hotel Sapphire, em Oldby Island."
+    },
+    "ru": {
+     "title": "Лагерь Hollow Earth проваливается в гигантскую воронку",
+     "body": "К западу от Emerald Springs (Kelly County) идите по указателям \"The Earth Is Hollow!\" к Эндрю (Andrew), который копает, чтобы доказать свою теорию. Купите у него футболку I Dig The Truth в первый же визит: прилавок простоит недолго. Угоните стоящий рядом экскаватор и отдайте ему, а затем вернитесь через несколько игровых дней (игроки называют около пяти): весь лагерь провалился в воронку. Не заходите в его трейлер, пока он рядом, иначе он нападёт. Второй прилавок Hollow Earth стоит в холле Hotel Sapphire на Oldby Island."
+    },
+    "uk": {
+     "title": "Табір Hollow Earth провалюється у велетенське провалля",
+     "body": "На захід від Emerald Springs (Kelly County) ідіть за вказівниками \"The Earth Is Hollow!\" до Ендрю (Andrew), який копає, щоб довести свою теорію. Купіть у нього футболку I Dig The Truth під час першого візиту, бо прилавок простоїть недовго. Викрадіть екскаватор, що стоїть поруч, і віддайте йому, а потім поверніться за кілька ігрових днів (гравці кажуть про приблизно п'ять): увесь табір провалився під землю. Не заходьте в його трейлер, поки він поруч, інакше він нападе. Другий прилавок Hollow Earth стоїть у холі Hotel Sapphire на Oldby Island."
+    },
+    "pl": {
+     "title": "Obóz Hollow Earth kończy w ogromnym zapadlisku",
+     "body": "Na zachód od Emerald Springs (Kelly County) idź za znakami \"The Earth Is Hollow!\" do Andrew, który kopie, żeby udowodnić swoją teorię. Kup jego koszulkę I Dig The Truth przy pierwszej wizycie, bo stoisko długo nie postoi. Ukradnij zaparkowaną w pobliżu koparkę i daj mu ją, a potem wróć po kilku dniach w grze (gracze mówią o około pięciu): cały obóz zapadł się pod ziemię. Nie wchodź do jego przyczepy, gdy jest w pobliżu, bo zaatakuje. Drugie stoisko Hollow Earth jest w lobby Hotel Sapphire na Oldby Island."
+    },
+    "ja": {
+     "title": "Hollow Earthのキャンプが巨大な陥没穴に飲み込まれる",
+     "body": "Emerald Springs（Kelly County）の西で「The Earth Is Hollow!」の看板をたどると、自説を証明しようと穴を掘るAndrewに会えます。屋台はいずれなくなるので、TシャツI Dig The Truthは最初に訪れた時に買っておきましょう。近くに停まっているショベルカーを盗んで渡し、ゲーム内で数日後（プレイヤーの報告では約5日）に戻ると、キャンプ全体が陥没穴に落ちています。彼が近くにいる間はトレーラーに入らないこと。襲ってきます。Oldby IslandのHotel Sapphireのロビーにも、もう1つのHollow Earthの屋台があります。"
+    },
+    "ko": {
+     "title": "Hollow Earth 캠프가 거대한 싱크홀로 사라진다",
+     "body": "Emerald Springs(Kelly County) 서쪽에서 \"The Earth Is Hollow!\" 표지판을 따라가면 자기 이론을 증명하려고 땅을 파는 Andrew를 만납니다. 노점은 오래가지 않으니 I Dig The Truth 티셔츠는 첫 방문 때 사 두세요. 근처에 세워진 굴착기를 훔쳐 그에게 준 다음 게임 시간으로 며칠 뒤(플레이어들 말로는 약 5일) 다시 가면 캠프 전체가 싱크홀에 꺼져 있습니다. 그가 근처에 있을 때는 트레일러에 들어가지 마세요. 공격합니다. 두 번째 Hollow Earth 노점은 Oldby Island의 Hotel Sapphire 로비에 있습니다."
+    },
+    "nl": {
+     "title": "Het Hollow Earth-kamp verdwijnt in een gigantisch zinkgat",
+     "body": "Volg ten westen van Emerald Springs (Kelly County) de borden \"The Earth Is Hollow!\" naar Andrew, die graaft om zijn theorie te bewijzen. Koop zijn T-shirt I Dig The Truth bij je eerste bezoek, want het kraampje blijft niet staan. Steel de graafmachine die in de buurt staat, geef die aan hem en kom een aantal speldagen later terug (spelers noemen ongeveer vijf): het hele kamp is in een zinkgat verdwenen. Blijf uit zijn caravan zolang hij in de buurt is, anders valt hij aan. Een tweede Hollow Earth-kraam staat in de lobby van Hotel Sapphire op Oldby Island."
+    },
+    "tr": {
+     "title": "Hollow Earth kampı dev bir obruğa gömülüyor",
+     "body": "Emerald Springs'in (Kelly County) batısında \"The Earth Is Hollow!\" tabelalarını izleyip teorisini kanıtlamak için kazı yapan Andrew'a ulaş. I Dig The Truth tişörtünü ilk ziyaretinde al, çünkü tezgâh uzun süre kalmayacak. Yakındaki ekskavatörü çalıp ona ver, sonra birkaç oyun günü sonra geri dön (oyunculara göre yaklaşık beş): bütün kamp bir obruğa çökmüş olacak. O yakındayken karavanına girme, yoksa saldırır. İkinci Hollow Earth tezgâhı Oldby Island'daki Hotel Sapphire'ın lobisinde."
+    },
+    "vi": {
+     "title": "Trại Hollow Earth rơi xuống một hố sụt khổng lồ",
+     "body": "Ở phía tây Emerald Springs (Kelly County), đi theo các biển \"The Earth Is Hollow!\" để gặp Andrew, người đang đào đất để chứng minh giả thuyết của mình. Hãy mua áo thun I Dig The Truth ngay lần đầu ghé, vì quầy hàng sẽ không còn lâu. Trộm chiếc máy xúc đỗ gần đó và đưa cho Andrew, rồi quay lại sau vài ngày trong game (người chơi nói khoảng năm ngày): cả khu trại đã rơi xuống hố sụt. Đừng vào xe moóc khi Andrew còn ở gần, nếu không sẽ bị tấn công. Quầy Hollow Earth thứ hai nằm ở sảnh Hotel Sapphire trên Oldby Island."
+    },
+    "el": {
+     "title": "Ο καταυλισμός Hollow Earth καταλήγει σε τεράστια καταβόθρα",
+     "body": "Δυτικά του Emerald Springs (Kelly County), ακολούθησε τις πινακίδες \"The Earth Is Hollow!\" ως τον Andrew, που σκάβει για να αποδείξει τη θεωρία του. Αγόρασε το μπλουζάκι I Dig The Truth στην πρώτη επίσκεψη, γιατί ο πάγκος δεν θα κρατήσει. Κλέψε τον εκσκαφέα που είναι παρκαρισμένος εκεί κοντά και δώσ' του τον, και γύρνα αρκετές μέρες παιχνιδιού αργότερα (οι παίκτες λένε περίπου πέντε): όλος ο καταυλισμός έχει πέσει σε καταβόθρα. Μην μπεις στο τροχόσπιτό του όσο είναι κοντά, γιατί θα σου επιτεθεί. Δεύτερος πάγκος Hollow Earth υπάρχει στο λόμπι του Hotel Sapphire στο Oldby Island."
+    },
+    "zh": {
+     "title": "Hollow Earth 營地最後陷入巨大天坑",
+     "body": "在 Emerald Springs（Kelly County）西邊，跟著「The Earth Is Hollow!」的牌子就能找到 Andrew，他正在挖洞證明自己的理論。第一次去就先買下 I Dig The Truth T 恤，因為攤位不會一直都在。偷走停在附近的挖土機交給他，過幾個遊戲日再回來（玩家回報約五天）：整個營地已經陷進天坑。他在附近時別進他的拖車，否則他會攻擊你。第二個 Hollow Earth 攤位在 Oldby Island 的 Hotel Sapphire 大廳。"
+    },
+    "th": {
+     "title": "แคมป์ Hollow Earth จมหายลงในหลุมยุบยักษ์",
+     "body": "ทางตะวันตกของ Emerald Springs (Kelly County) ให้ตามป้าย \"The Earth Is Hollow!\" ไปหา Andrew ที่กำลังขุดดินเพื่อพิสูจน์ทฤษฎีของตัวเอง ซื้อเสื้อยืด I Dig The Truth ตั้งแต่ครั้งแรกที่ไป เพราะแผงขายจะอยู่ไม่นาน ขโมยรถขุดที่จอดอยู่ใกล้ ๆ มาให้เขา แล้วกลับมาอีกครั้งหลังผ่านไปหลายวันในเกม (ผู้เล่นบอกว่าราวห้าวัน) ทั้งแคมป์จะยุบลงไปในหลุม อย่าเข้ารถพ่วงของเขาตอนที่เขายังอยู่ใกล้ ๆ ไม่อย่างนั้นเขาจะโจมตี แผง Hollow Earth แห่งที่สองอยู่ในล็อบบี้ของ Hotel Sapphire บน Oldby Island"
+    },
+    "id": {
+     "title": "Kamp Hollow Earth berakhir di lubang runtuhan raksasa",
+     "body": "Di sebelah barat Emerald Springs (Kelly County), ikuti papan \"The Earth Is Hollow!\" menuju Andrew, yang menggali untuk membuktikan teorinya. Beli kaus I Dig The Truth saat kunjungan pertama, karena kiosnya tidak akan bertahan lama. Curi ekskavator yang diparkir di dekat situ dan berikan kepadanya, lalu kembali beberapa hari dalam game kemudian (kata pemain sekitar lima hari): seluruh kamp sudah amblas ke dalam lubang. Jangan masuk ke trailernya selama dia ada di dekat situ, atau dia akan menyerang. Kios Hollow Earth kedua ada di lobi Hotel Sapphire di Oldby Island."
+    }
+   }
+  },
   {
    "id": "find_scarface_motel",
    "date": "2026-12-23",
