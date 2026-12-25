@@ -1,6 +1,246 @@
 {
- "version": 12,
+ "version": 13,
  "items": [
+  {
+   "id": "find_candy_cane_lure",
+   "date": "2026-12-25",
+   "kind": "find",
+   "title": "A Candy Cane Lure catches the rare Candy Fish",
+   "body": "Go to the Anti Sugar Residence, a lone house southwest of Ambrosia (Kelly County), and break into the white garage next to it. The Candy Cane Lure is on the workbench, with a gold Georgie Macklerath card and a red '61 Sungrazer nearby. Take a boat to the open middle of Lake Leonida, select the lure on your fishing rod and cast: no other lure attracts the Candy Fish. Catching it unlocks the Candy Fish Tattoo at tattoo parlors and counts toward the 35 species for Pro Angler.",
+   "source": "Players, reported by GameRant and GamesRadar",
+   "link": "https://gamerant.com/gta-6-christmas-item-locations/",
+   "pin": "G2016",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Mit dem Candy Cane Lure fängst du den seltenen Candy Fish",
+     "body": "Geh zur Anti Sugar Residence, einem einzelnen Haus südwestlich von Ambrosia (Kelly County), und brich in die weiße Garage daneben ein. Der Candy Cane Lure liegt auf der Werkbank, in der Nähe sind eine goldene Karte von Georgie Macklerath und ein roter '61 Sungrazer. Fahr mit einem Boot in die offene Mitte des Lake Leonida, wähl den Köder an der Angel aus und wirf sie aus: Kein anderer Köder lockt den Candy Fish an. Der Fang schaltet das Candy Fish Tattoo in Tattoostudios frei und zählt zu den 35 Arten für Pro Angler."
+    },
+    "es": {
+     "title": "El Candy Cane Lure atrae al raro Candy Fish",
+     "body": "Ve a la Anti Sugar Residence, una casa solitaria al suroeste de Ambrosia (Kelly County), y cuélate en el garaje blanco de al lado. El Candy Cane Lure está en el banco de trabajo, cerca de una carta dorada de Georgie Macklerath y un '61 Sungrazer rojo. Ve en barco hasta el centro del Lake Leonida, elige el señuelo en la caña y lánzala: ningún otro atrae al Candy Fish. Pescarlo desbloquea el Candy Fish Tattoo en los estudios de tatuajes y cuenta para las 35 especies de Pro Angler."
+    },
+    "fr": {
+     "title": "Le Candy Cane Lure attire le rare Candy Fish",
+     "body": "Va à l'Anti Sugar Residence, une maison isolée au sud-ouest d'Ambrosia (Kelly County), et entre par effraction dans le garage blanc à côté. Le Candy Cane Lure est sur l'établi, près d'une carte dorée de Georgie Macklerath et d'une '61 Sungrazer rouge. Va en bateau jusqu'au milieu du Lake Leonida, choisis le leurre sur ta canne et lance : aucun autre n'attire le Candy Fish. L'attraper débloque le Candy Fish Tattoo chez les tatoueurs et compte pour les 35 espèces de Pro Angler."
+    },
+    "it": {
+     "title": "Con il Candy Cane Lure si pesca il raro Candy Fish",
+     "body": "Vai alla Anti Sugar Residence, una casa isolata a sud-ovest di Ambrosia (Kelly County), e forza il garage bianco accanto. Il Candy Cane Lure è sul banco da lavoro, vicino a una carta d'oro di Georgie Macklerath e a una '61 Sungrazer rossa. Vai in barca fino al centro del Lake Leonida, scegli l'esca sulla canna e lancia: nessun'altra attira il Candy Fish. Pescarlo sblocca il Candy Fish Tattoo negli studi di tatuaggi e conta per le 35 specie di Pro Angler."
+    },
+    "pt": {
+     "title": "O Candy Cane Lure atrai o raro Candy Fish",
+     "body": "Vá até a Anti Sugar Residence, uma casa isolada a sudoeste de Ambrosia (Kelly County), e arrombe a garagem branca ao lado. O Candy Cane Lure está na bancada, perto de uma carta dourada de Georgie Macklerath e de um '61 Sungrazer vermelho. Vá de barco até o meio do Lake Leonida, escolha a isca na vara e lance: nenhuma outra atrai o Candy Fish. Pescá-lo libera a Candy Fish Tattoo nos estúdios de tatuagem e conta para as 35 espécies do Pro Angler."
+    },
+    "ru": {
+     "title": "На Candy Cane Lure ловится редкая Candy Fish",
+     "body": "Отправляйтесь к Anti Sugar Residence, одинокому дому к юго-западу от Ambrosia (Kelly County), и проникните в белый гараж рядом. Candy Cane Lure лежит на верстаке, неподалёку — золотая карточка Georgie Macklerath и красный '61 Sungrazer. Выйдите на лодке на середину Lake Leonida, выберите приманку на удочке и забросьте её: на другие приманки Candy Fish не клюёт. Улов открывает Candy Fish Tattoo в тату-салонах и идёт в зачёт 35 видов для Pro Angler."
+    },
+    "uk": {
+     "title": "На Candy Cane Lure ловиться рідкісна Candy Fish",
+     "body": "Вирушайте до Anti Sugar Residence, самотнього будинку на південний захід від Ambrosia (Kelly County), і проникніть у білий гараж поруч. Candy Cane Lure лежить на верстаку, неподалік — золота картка Georgie Macklerath і червоний '61 Sungrazer. Вийдіть човном на середину Lake Leonida, виберіть приманку на вудці й закиньте її: на інші приманки Candy Fish не клює. Улов відкриває Candy Fish Tattoo в тату-салонах і зараховується до 35 видів для Pro Angler."
+    },
+    "pl": {
+     "title": "Na Candy Cane Lure złowisz rzadką Candy Fish",
+     "body": "Jedź do Anti Sugar Residence, samotnego domu na południowy zachód od Ambrosii (Kelly County), i włam się do białego garażu obok. Candy Cane Lure leży na stole warsztatowym, a w pobliżu są złota karta Georgie Macklerath i czerwony '61 Sungrazer. Wypłyń łodzią na środek Lake Leonida, wybierz przynętę na wędce i zarzuć: żadna inna nie zwabi Candy Fish. Złowienie jej odblokowuje Candy Fish Tattoo w salonach tatuażu i liczy się do 35 gatunków w Pro Angler."
+    },
+    "ja": {
+     "title": "Candy Cane Lureで珍しいCandy Fishが釣れる",
+     "body": "Ambrosia（Kelly County）の南西にぽつんと建つAnti Sugar Residenceへ行き、隣の白いガレージに忍び込みましょう。Candy Cane Lureは作業台の上にあり、近くにはGeorgie Macklerathのゴールドカードと赤い'61 Sungrazerもあります。ボートでLake Leonidaの真ん中まで出たら、釣り竿でこのルアーを選んでキャスト。Candy Fishが食いつくのはこのルアーだけです。釣り上げるとタトゥーショップでCandy Fish Tattooが解放され、Pro Anglerの35種にも数えられます。"
+    },
+    "ko": {
+     "title": "Candy Cane Lure로 희귀한 Candy Fish를 낚을 수 있다",
+     "body": "Ambrosia(Kelly County) 남서쪽에 외따로 있는 Anti Sugar Residence로 가서 옆에 있는 흰색 차고에 침입하세요. Candy Cane Lure는 작업대 위에 있고, 근처에 Georgie Macklerath 골드 카드와 빨간색 '61 Sungrazer도 있습니다. 보트를 타고 Lake Leonida 한가운데로 나가 낚싯대에서 이 루어를 고르고 던지세요. Candy Fish는 다른 루어에는 반응하지 않습니다. 잡으면 타투 숍에서 Candy Fish Tattoo가 해제되고 Pro Angler의 35종에도 포함됩니다."
+    },
+    "nl": {
+     "title": "Met de Candy Cane Lure vang je de zeldzame Candy Fish",
+     "body": "Ga naar de Anti Sugar Residence, een afgelegen huis ten zuidwesten van Ambrosia (Kelly County), en breek in bij de witte garage ernaast. De Candy Cane Lure ligt op de werkbank, met een gouden kaart van Georgie Macklerath en een rode '61 Sungrazer in de buurt. Vaar met een boot naar het open midden van Lake Leonida, kies het kunstaas op je hengel en werp uit: niets anders lokt de Candy Fish. De vangst ontgrendelt de Candy Fish Tattoo bij tattooshops en telt mee voor de 35 soorten van Pro Angler."
+    },
+    "tr": {
+     "title": "Candy Cane Lure ile nadir Candy Fish yakalanıyor",
+     "body": "Ambrosia'nın (Kelly County) güneybatısındaki tek başına duran Anti Sugar Residence evine git ve yanındaki beyaz garaja gir. Candy Cane Lure tezgâhın üstünde; yakınında altın bir Georgie Macklerath kartı ve kırmızı bir '61 Sungrazer var. Tekneyle Lake Leonida'nın ortasına açıl, oltanda bu yemi seç ve at: Candy Fish başka hiçbir yeme gelmiyor. Onu yakalamak dövme salonlarında Candy Fish Tattoo'yu açar ve Pro Angler için gereken 35 türe sayılır."
+    },
+    "vi": {
+     "title": "Mồi Candy Cane Lure câu được loài cá hiếm Candy Fish",
+     "body": "Đến Anti Sugar Residence, ngôi nhà đơn độc ở phía tây nam Ambrosia (Kelly County), rồi đột nhập vào gara màu trắng bên cạnh. Candy Cane Lure nằm trên bàn thợ, gần đó có thẻ vàng Georgie Macklerath và chiếc '61 Sungrazer màu đỏ. Lái thuyền ra giữa Lake Leonida, chọn mồi này trên cần câu rồi quăng: không loại mồi nào khác dụ được Candy Fish. Câu được nó sẽ mở khóa Candy Fish Tattoo ở các tiệm xăm và được tính vào 35 loài của Pro Angler."
+    },
+    "el": {
+     "title": "Με το Candy Cane Lure πιάνεις το σπάνιο Candy Fish",
+     "body": "Πήγαινε στο Anti Sugar Residence, ένα μοναχικό σπίτι νοτιοδυτικά της Ambrosia (Kelly County), και κάνε διάρρηξη στο λευκό γκαράζ δίπλα του. Το Candy Cane Lure είναι στον πάγκο εργασίας, κοντά σε μια χρυσή κάρτα Georgie Macklerath και ένα κόκκινο '61 Sungrazer. Βγες με σκάφος στη μέση της Lake Leonida, διάλεξε το δόλωμα στο καλάμι και ρίξε: κανένα άλλο δεν προσελκύει το Candy Fish. Αν το πιάσεις, ξεκλειδώνει το Candy Fish Tattoo στα στούντιο τατουάζ και μετράει στα 35 είδη για το Pro Angler."
+    },
+    "zh": {
+     "title": "用 Candy Cane Lure 釣起稀有的 Candy Fish",
+     "body": "前往 Ambrosia（Kelly County）西南方的獨棟房屋 Anti Sugar Residence，闖入旁邊的白色車庫。Candy Cane Lure 就在工作台上，附近還有一張 Georgie Macklerath 金卡和一輛紅色 '61 Sungrazer。開船到 Lake Leonida 湖中央，在釣竿上選用這個擬餌後拋竿：其他擬餌都引不來 Candy Fish。釣到後可在刺青店解鎖 Candy Fish Tattoo，並計入 Pro Angler 所需的 35 種魚。"
+    },
+    "th": {
+     "title": "เหยื่อ Candy Cane Lure ใช้ตกปลาหายาก Candy Fish",
+     "body": "ไปที่ Anti Sugar Residence บ้านหลังเดี่ยวทางตะวันตกเฉียงใต้ของ Ambrosia (Kelly County) แล้วงัดเข้าโรงรถสีขาวข้างบ้าน Candy Cane Lure อยู่บนโต๊ะช่าง ใกล้กันมีการ์ดทอง Georgie Macklerath และรถ '61 Sungrazer สีแดง ขับเรือออกไปกลาง Lake Leonida เลือกเหยื่อนี้ที่คันเบ็ดแล้วเหวี่ยงเบ็ด เหยื่ออื่นล่อ Candy Fish ไม่ได้ เมื่อตกได้จะปลดล็อก Candy Fish Tattoo ที่ร้านสัก และนับรวมใน 35 ชนิดของ Pro Angler"
+    },
+    "id": {
+     "title": "Candy Cane Lure memancing Candy Fish yang langka",
+     "body": "Pergilah ke Anti Sugar Residence, rumah terpencil di barat daya Ambrosia (Kelly County), lalu bobol garasi putih di sebelahnya. Candy Cane Lure ada di meja kerja, dekat kartu emas Georgie Macklerath dan '61 Sungrazer merah. Naik perahu ke tengah Lake Leonida, pilih umpan itu di joran, lalu lempar: umpan lain tidak menarik Candy Fish. Menangkapnya membuka Candy Fish Tattoo di studio tato dan dihitung dalam 35 spesies untuk Pro Angler."
+    }
+   }
+  },
+  {
+   "id": "find_buckskin_sign",
+   "date": "2026-12-25",
+   "kind": "find",
+   "title": "Players solved the Buckskin Swamp sign puzzle",
+   "body": "Take an airboat or a small boat to the north end of Buckskin Swamp (Kelly County), where a red wooden sign with four numbers and arrows stands in shallow water. The trick is to read its reflection, from the bottom number up. Starting at the sign, walk 8 steps west, 18 south, 13 southwest and 11 southeast, and look for crosses carved into the tree trunks along the way. By the last trunk is a stash with a Duke Mustang revolver and drugs worth about $1,200. Watch out for alligators. It does not count toward 100%.",
+   "source": "TERROR Gaming and other players, reported by GameRant",
+   "link": "https://gamerant.com/gta-6-buckskin-swamp-puzzle-rewards/",
+   "tr": {
+    "de": {
+     "title": "Das Schilderrätsel im Buckskin Swamp ist gelöst",
+     "body": "Fahr mit einem Airboat oder kleinen Boot ans Nordende des Buckskin Swamp (Kelly County), wo ein rotes Holzschild mit vier Zahlen und Pfeilen im flachen Wasser steht. Der Trick: Lies die Spiegelung, von der untersten Zahl nach oben. Geh vom Schild aus 8 Schritte nach Westen, 18 nach Süden, 13 nach Südwesten und 11 nach Südosten und achte auf Kreuze, die in Baumstämme geritzt sind. Am letzten Stamm liegt ein Versteck mit einem Duke-Mustang-Revolver und Drogen im Wert von etwa 1.200 $. Vorsicht vor Alligatoren. Für die 100 % zählt es nicht."
+    },
+    "es": {
+     "title": "Resuelto el enigma del cartel de Buckskin Swamp",
+     "body": "Ve en hidrodeslizador o en una barca pequeña al extremo norte de Buckskin Swamp (Kelly County), donde un cartel rojo de madera con cuatro números y flechas se alza en aguas poco profundas. El truco es leer su reflejo, empezando por el número de abajo. Desde el cartel, da 8 pasos al oeste, 18 al sur, 13 al suroeste y 11 al sureste, y busca cruces talladas en los troncos. Junto al último hay un alijo con un revólver Duke Mustang y drogas por unos 1.200 $. Cuidado con los caimanes. No cuenta para el 100 %."
+    },
+    "fr": {
+     "title": "L'énigme du panneau de Buckskin Swamp est résolue",
+     "body": "Va en hydroglisseur ou en petit bateau à l'extrémité nord de Buckskin Swamp (Kelly County), où un panneau en bois rouge avec quatre nombres et des flèches se dresse en eau peu profonde. L'astuce : lis son reflet, en partant du nombre du bas. Depuis le panneau, fais 8 pas vers l'ouest, 18 vers le sud, 13 vers le sud-ouest et 11 vers le sud-est, en repérant les croix gravées sur les troncs. Au dernier tronc, une cache contient un revolver Duke Mustang et de la drogue valant environ 1 200 $. Attention aux alligators. Cela ne compte pas pour les 100 %."
+    },
+    "it": {
+     "title": "Risolto l'enigma del cartello di Buckskin Swamp",
+     "body": "Raggiungi in idroscivolante o con una piccola barca l'estremità nord di Buckskin Swamp (Kelly County), dove un cartello di legno rosso con quattro numeri e frecce spunta dall'acqua bassa. Il trucco è leggere il riflesso, partendo dal numero in basso. Dal cartello fai 8 passi a ovest, 18 a sud, 13 a sud-ovest e 11 a sud-est, cercando le croci incise sui tronchi. All'ultimo tronco c'è un nascondiglio con un revolver Duke Mustang e droga per circa 1.200 $. Attento agli alligatori. Non conta per il 100%."
+    },
+    "pt": {
+     "title": "Resolvido o enigma da placa de Buckskin Swamp",
+     "body": "Vá de aerobarco ou barco pequeno até o extremo norte de Buckskin Swamp (Kelly County), onde uma placa de madeira vermelha com quatro números e setas fica na água rasa. O truque é ler o reflexo, começando pelo número de baixo. A partir da placa, ande 8 passos para oeste, 18 para o sul, 13 para sudoeste e 11 para sudeste, procurando cruzes entalhadas nos troncos. No último tronco há um esconderijo com um revólver Duke Mustang e drogas no valor de cerca de US$ 1.200. Cuidado com os jacarés. Não conta para os 100%."
+    },
+    "ru": {
+     "title": "Игроки разгадали загадку таблички в Buckskin Swamp",
+     "body": "Доберитесь на аэролодке или небольшой лодке до северного края Buckskin Swamp (Kelly County), где на мелководье стоит красная деревянная табличка с четырьмя числами и стрелками. Секрет в том, чтобы читать её отражение, начиная с нижнего числа. От таблички пройдите 8 шагов на запад, 18 на юг, 13 на юго-запад и 11 на юго-восток, высматривая кресты, вырезанные на стволах. У последнего ствола — тайник с револьвером Duke Mustang и наркотиками примерно на 1200 $. Берегитесь аллигаторов. В 100 % это не засчитывается."
+    },
+    "uk": {
+     "title": "Гравці розгадали загадку таблички в Buckskin Swamp",
+     "body": "Дістаньтеся аерочовном або невеликим човном до північного краю Buckskin Swamp (Kelly County), де на мілководді стоїть червона дерев'яна табличка з чотирма числами та стрілками. Секрет у тому, щоб читати її відображення, починаючи з нижнього числа. Від таблички пройдіть 8 кроків на захід, 18 на південь, 13 на південний захід і 11 на південний схід, шукаючи хрести, вирізані на стовбурах. Біля останнього стовбура — схованка з револьвером Duke Mustang і наркотиками приблизно на 1200 $. Стережіться алігаторів. До 100 % це не зараховується."
+    },
+    "pl": {
+     "title": "Gracze rozwiązali zagadkę znaku w Buckskin Swamp",
+     "body": "Popłyń ślizgaczem lub małą łodzią na północny kraniec Buckskin Swamp (Kelly County), gdzie w płytkiej wodzie stoi czerwony drewniany znak z czterema liczbami i strzałkami. Sztuczka polega na odczytaniu jego odbicia, od dolnej liczby w górę. Od znaku przejdź 8 kroków na zachód, 18 na południe, 13 na południowy zachód i 11 na południowy wschód, wypatrując krzyży wyrytych na pniach. Przy ostatnim pniu jest skrytka z rewolwerem Duke Mustang i narkotykami wartymi około 1200 $. Uważaj na aligatory. Nie liczy się to do 100%."
+    },
+    "ja": {
+     "title": "Buckskin Swampの看板の謎が解けた",
+     "body": "エアボートか小型ボートでBuckskin Swamp（Kelly County）の北端へ行くと、4つの数字と矢印が書かれた赤い木の看板が浅瀬に立っています。コツは水面に映った看板を、一番下の数字から順に読むこと。看板から西へ8歩、南へ18歩、南西へ13歩、南東へ11歩進み、途中の木の幹に刻まれた十字を目印にしましょう。最後の幹のそばに、Duke Mustangリボルバーと約1,200ドル相当のドラッグが隠されています。ワニに注意。100%達成には含まれません。"
+    },
+    "ko": {
+     "title": "Buckskin Swamp 표지판 수수께끼가 풀렸다",
+     "body": "에어보트나 작은 보트를 타고 Buckskin Swamp(Kelly County) 북쪽 끝으로 가면 숫자 네 개와 화살표가 적힌 빨간 나무 표지판이 얕은 물에 서 있습니다. 요령은 물에 비친 모습을 맨 아래 숫자부터 읽는 것입니다. 표지판에서 서쪽으로 8걸음, 남쪽으로 18걸음, 남서쪽으로 13걸음, 남동쪽으로 11걸음 가면서 나무줄기에 새겨진 십자 표시를 찾으세요. 마지막 나무줄기 옆에 Duke Mustang 리볼버와 약 1,200달러어치의 마약이 숨겨져 있습니다. 악어를 조심하세요. 100% 달성에는 포함되지 않습니다."
+    },
+    "nl": {
+     "title": "Spelers losten de bordpuzzel in Buckskin Swamp op",
+     "body": "Vaar met een airboat of een kleine boot naar de noordkant van Buckskin Swamp (Kelly County), waar een rood houten bord met vier getallen en pijlen in ondiep water staat. De truc is om de weerspiegeling te lezen, van het onderste getal omhoog. Loop vanaf het bord 8 stappen naar het westen, 18 naar het zuiden, 13 naar het zuidwesten en 11 naar het zuidoosten en let op kruisen die in boomstammen zijn gekerfd. Bij de laatste stam ligt een Duke Mustang-revolver met drugs ter waarde van ongeveer $ 1.200. Pas op voor alligators. Het telt niet mee voor 100%."
+    },
+    "tr": {
+     "title": "Oyuncular Buckskin Swamp tabela bulmacasını çözdü",
+     "body": "Hava teknesi ya da küçük bir tekneyle Buckskin Swamp'ın (Kelly County) kuzey ucuna git; sığ suda dört sayı ve ok bulunan kırmızı ahşap bir tabela duruyor. İşin sırrı, sudaki yansımasını en alttaki sayıdan yukarı doğru okumak. Tabeladan 8 adım batıya, 18 güneye, 13 güneybatıya ve 11 güneydoğuya yürü, yol boyunca ağaç gövdelerine kazınmış haçları ara. Son gövdenin yanındaki zulada bir Duke Mustang tabanca ve yaklaşık 1.200 $ değerinde uyuşturucu var. Timsahlara dikkat et. %100 tamamlamaya sayılmıyor."
+    },
+    "vi": {
+     "title": "Người chơi đã giải câu đố tấm biển ở Buckskin Swamp",
+     "body": "Đi thuyền cánh quạt hoặc thuyền nhỏ đến đầu phía bắc của Buckskin Swamp (Kelly County), nơi có tấm biển gỗ đỏ ghi bốn con số và mũi tên đứng giữa vùng nước nông. Mẹo là đọc hình phản chiếu của nó, từ con số dưới cùng lên. Từ tấm biển, đi 8 bước về phía tây, 18 về phía nam, 13 về phía tây nam và 11 về phía đông nam, để ý các dấu thập khắc trên thân cây. Ở thân cây cuối cùng có khẩu súng lục Duke Mustang và số ma túy trị giá khoảng 1.200 $. Coi chừng cá sấu. Câu đố này không tính vào 100%."
+    },
+    "el": {
+     "title": "Λύθηκε ο γρίφος της πινακίδας στο Buckskin Swamp",
+     "body": "Πήγαινε με αερόβαρκα ή μικρή βάρκα στη βόρεια άκρη του Buckskin Swamp (Kelly County), όπου μια κόκκινη ξύλινη πινακίδα με τέσσερις αριθμούς και βέλη στέκεται στα ρηχά. Το κόλπο είναι να διαβάσεις την αντανάκλασή της, από τον κάτω αριθμό προς τα πάνω. Από την πινακίδα κάνε 8 βήματα δυτικά, 18 νότια, 13 νοτιοδυτικά και 11 νοτιοανατολικά, ψάχνοντας για σταυρούς χαραγμένους στους κορμούς. Στον τελευταίο κορμό υπάρχει κρυψώνα με ένα περίστροφο Duke Mustang και ναρκωτικά αξίας περίπου 1.200 $. Πρόσεχε τους αλιγάτορες. Δεν μετράει για το 100%."
+    },
+    "zh": {
+     "title": "玩家破解了 Buckskin Swamp 告示牌之謎",
+     "body": "搭風扇艇或小船前往 Buckskin Swamp（Kelly County）北端，淺水中立著一塊紅色木牌，上面有四個數字和箭頭。訣竅是看它在水中的倒影，從最下面的數字往上讀。從木牌出發，往西走 8 步、往南 18 步、往西南 13 步、往東南 11 步，沿途留意刻在樹幹上的十字。最後一棵樹幹旁藏著一把 Duke Mustang 左輪手槍，以及價值約 1,200 美元的毒品。小心短吻鱷。這個謎題不計入 100% 完成度。"
+    },
+    "th": {
+     "title": "ผู้เล่นไขปริศนาป้ายใน Buckskin Swamp ได้แล้ว",
+     "body": "นั่งแอร์โบ๊ตหรือเรือเล็กไปทางเหนือสุดของ Buckskin Swamp (Kelly County) จะเห็นป้ายไม้สีแดงที่มีตัวเลขสี่ตัวพร้อมลูกศรตั้งอยู่ในน้ำตื้น เคล็ดลับคืออ่านเงาสะท้อนในน้ำ เริ่มจากตัวเลขล่างสุดขึ้นไป จากป้ายให้เดินไปทางตะวันตก 8 ก้าว ใต้ 18 ก้าว ตะวันตกเฉียงใต้ 13 ก้าว และตะวันออกเฉียงใต้ 11 ก้าว พร้อมมองหารอยกากบาทที่สลักบนลำต้นไม้ ที่ต้นสุดท้ายมีปืนลูกโม่ Duke Mustang และยาเสพติดมูลค่าราว 1,200 ดอลลาร์ ระวังจระเข้ด้วย ปริศนานี้ไม่นับรวมใน 100%"
+    },
+    "id": {
+     "title": "Pemain memecahkan teka-teki papan di Buckskin Swamp",
+     "body": "Naik airboat atau perahu kecil ke ujung utara Buckskin Swamp (Kelly County), tempat papan kayu merah dengan empat angka dan panah berdiri di air dangkal. Triknya adalah membaca pantulannya, dari angka paling bawah ke atas. Dari papan itu, berjalanlah 8 langkah ke barat, 18 ke selatan, 13 ke barat daya, dan 11 ke tenggara, sambil mencari tanda silang yang diukir di batang pohon. Di batang terakhir ada simpanan berisi revolver Duke Mustang dan narkoba senilai sekitar $1.200. Awas aligator. Teka-teki ini tidak dihitung untuk 100%."
+    }
+   }
+  },
+  {
+   "id": "find_christmas_scoop",
+   "date": "2026-12-25",
+   "kind": "find",
+   "title": "A SCOOP container is packed with Christmas decorations",
+   "body": "Behind the Evergreen Mall in Waning Sands (Leonard County) stands a locked SCOOP container full of Christmas decorations, as if the mall is about to put them up. To open it you need the Cut-Off Tool from the Chapter 3 mission Meet the Heders. There are a few stacks of cash inside too.",
+   "source": "Brent Koepp, VICE",
+   "link": "https://www.vice.com/en/article/gta-6-christmas-easter-eggs-locations/",
+   "pin": "V5157b30f",
+   "tr": {
+    "de": {
+     "title": "Ein SCOOP-Container steckt voller Weihnachtsdeko",
+     "body": "Hinter der Evergreen Mall in Waning Sands (Leonard County) steht ein verschlossener SCOOP-Container voller Weihnachtsdeko, als wollte das Einkaufszentrum sie gerade aufhängen. Zum Öffnen brauchst du das Cut-Off Tool aus der Mission Meet the Heders in Kapitel 3. Drinnen liegen auch ein paar Bündel Bargeld."
+    },
+    "es": {
+     "title": "Un contenedor SCOOP repleto de adornos navideños",
+     "body": "Detrás del Evergreen Mall, en Waning Sands (Leonard County), hay un contenedor SCOOP cerrado y lleno de adornos navideños, como si el centro comercial estuviera a punto de colocarlos. Para abrirlo necesitas el Cut-Off Tool de la misión Meet the Heders, del capítulo 3. Dentro también hay unos fajos de billetes."
+    },
+    "fr": {
+     "title": "Un conteneur SCOOP rempli de décorations de Noël",
+     "body": "Derrière l'Evergreen Mall, à Waning Sands (Leonard County), se trouve un conteneur SCOOP verrouillé et plein de décorations de Noël, comme si le centre commercial allait les installer. Pour l'ouvrir, il te faut le Cut-Off Tool de la mission Meet the Heders, au chapitre 3. Il y a aussi quelques liasses de billets à l'intérieur."
+    },
+    "it": {
+     "title": "Un container SCOOP pieno di decorazioni natalizie",
+     "body": "Dietro l'Evergreen Mall di Waning Sands (Leonard County) c'è un container SCOOP chiuso, pieno di decorazioni natalizie, come se il centro commerciale stesse per montarle. Per aprirlo serve il Cut-Off Tool della missione Meet the Heders, nel capitolo 3. Dentro ci sono anche alcune mazzette di contanti."
+    },
+    "pt": {
+     "title": "Um contêiner SCOOP cheio de enfeites de Natal",
+     "body": "Atrás do Evergreen Mall, em Waning Sands (Leonard County), há um contêiner SCOOP trancado e cheio de enfeites de Natal, como se o shopping estivesse prestes a montá-los. Para abrir, você precisa da Cut-Off Tool da missão Meet the Heders, do Capítulo 3. Lá dentro também há alguns maços de dinheiro."
+    },
+    "ru": {
+     "title": "Контейнер SCOOP набит рождественскими украшениями",
+     "body": "За Evergreen Mall в Waning Sands (Leonard County) стоит запертый контейнер SCOOP с рождественскими украшениями, будто торговый центр вот-вот начнёт их развешивать. Чтобы открыть его, нужен Cut-Off Tool из миссии Meet the Heders в главе 3. Внутри есть и несколько пачек наличных."
+    },
+    "uk": {
+     "title": "Контейнер SCOOP напханий різдвяними прикрасами",
+     "body": "За Evergreen Mall у Waning Sands (Leonard County) стоїть замкнений контейнер SCOOP із різдвяними прикрасами, ніби торговий центр от-от почне їх розвішувати. Щоб відкрити його, потрібен Cut-Off Tool із місії Meet the Heders у розділі 3. Усередині є й кілька пачок готівки."
+    },
+    "pl": {
+     "title": "Kontener SCOOP pełen świątecznych ozdób",
+     "body": "Za Evergreen Mall w Waning Sands (Leonard County) stoi zamknięty kontener SCOOP pełen świątecznych ozdób, jakby galeria miała je zaraz rozwiesić. Aby go otworzyć, potrzebujesz Cut-Off Tool z misji Meet the Heders w rozdziale 3. W środku jest też kilka plików gotówki."
+    },
+    "ja": {
+     "title": "SCOOPコンテナにクリスマス飾りがぎっしり",
+     "body": "Waning Sands（Leonard County）のEvergreen Mallの裏に、クリスマス飾りが詰まった施錠済みのSCOOPコンテナがあります。まるでモールがこれから飾り付けをするかのようです。開けるには、チャプター3のミッションMeet the Hedersで手に入るCut-Off Toolが必要です。中には札束もいくつかあります。"
+    },
+    "ko": {
+     "title": "SCOOP 컨테이너에 크리스마스 장식이 가득",
+     "body": "Waning Sands(Leonard County)의 Evergreen Mall 뒤편에 크리스마스 장식으로 가득 찬 잠긴 SCOOP 컨테이너가 있습니다. 마치 쇼핑몰이 곧 장식을 달 것 같은 모습입니다. 열려면 챕터 3 미션 Meet the Heders에서 얻는 Cut-Off Tool이 필요합니다. 안에는 현금 다발도 몇 개 있습니다."
+    },
+    "nl": {
+     "title": "Een SCOOP-container vol kerstversiering",
+     "body": "Achter de Evergreen Mall in Waning Sands (Leonard County) staat een afgesloten SCOOP-container vol kerstversiering, alsof het winkelcentrum die net wil ophangen. Om hem te openen heb je de Cut-Off Tool uit de missie Meet the Heders in hoofdstuk 3 nodig. Er liggen ook een paar stapels geld in."
+    },
+    "tr": {
+     "title": "Bir SCOOP konteyneri Noel süsleriyle dolu",
+     "body": "Waning Sands'teki (Leonard County) Evergreen Mall'un arkasında, Noel süsleriyle dolu kilitli bir SCOOP konteyneri duruyor; sanki alışveriş merkezi onları asmak üzere. Açmak için 3. Bölümdeki Meet the Heders görevinden gelen Cut-Off Tool gerekiyor. İçinde birkaç deste nakit de var."
+    },
+    "vi": {
+     "title": "Một container SCOOP chất đầy đồ trang trí Giáng sinh",
+     "body": "Phía sau Evergreen Mall ở Waning Sands (Leonard County) có một container SCOOP bị khóa, chứa đầy đồ trang trí Giáng sinh như thể trung tâm mua sắm sắp treo chúng lên. Để mở, bạn cần Cut-Off Tool từ nhiệm vụ Meet the Heders ở Chương 3. Bên trong còn có vài cọc tiền mặt."
+    },
+    "el": {
+     "title": "Ένα κοντέινερ SCOOP γεμάτο χριστουγεννιάτικα στολίδια",
+     "body": "Πίσω από το Evergreen Mall στο Waning Sands (Leonard County) υπάρχει ένα κλειδωμένο κοντέινερ SCOOP γεμάτο χριστουγεννιάτικα στολίδια, λες και το εμπορικό ετοιμάζεται να τα κρεμάσει. Για να το ανοίξεις χρειάζεσαι το Cut-Off Tool από την αποστολή Meet the Heders του Κεφαλαίου 3. Μέσα υπάρχουν και μερικές δεσμίδες μετρητά."
+    },
+    "zh": {
+     "title": "SCOOP 貨櫃裡塞滿聖誕裝飾",
+     "body": "Waning Sands（Leonard County）的 Evergreen Mall 後方，停著一個上鎖的 SCOOP 貨櫃，裡面裝滿聖誕裝飾，彷彿商場正準備布置。要打開它，需要第 3 章任務 Meet the Heders 取得的 Cut-Off Tool。裡面還有幾疊現金。"
+    },
+    "th": {
+     "title": "ตู้คอนเทนเนอร์ SCOOP อัดแน่นด้วยของตกแต่งคริสต์มาส",
+     "body": "ด้านหลัง Evergreen Mall ใน Waning Sands (Leonard County) มีตู้คอนเทนเนอร์ SCOOP ที่ล็อกอยู่ ข้างในเต็มไปด้วยของตกแต่งคริสต์มาส ราวกับห้างกำลังจะนำออกมาติดตั้ง ต้องใช้ Cut-Off Tool จากภารกิจ Meet the Heders ในบทที่ 3 จึงจะเปิดได้ ข้างในยังมีเงินสดอีกสองสามปึก"
+    },
+    "id": {
+     "title": "Kontainer SCOOP penuh hiasan Natal",
+     "body": "Di belakang Evergreen Mall di Waning Sands (Leonard County) ada kontainer SCOOP terkunci yang penuh hiasan Natal, seolah mal itu akan segera memasangnya. Untuk membukanya, kamu perlu Cut-Off Tool dari misi Meet the Heders di Bab 3. Di dalamnya juga ada beberapa tumpuk uang tunai."
+    }
+   }
+  },
   {
    "id": "find_selkie_hole_knife",
    "date": "2026-12-24",
