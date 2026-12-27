@@ -1,6 +1,246 @@
 {
- "version": 14,
+ "version": 15,
  "items": [
+  {
+   "id": "find_consume_signs",
+   "date": "2026-12-27",
+   "kind": "find",
+   "title": "Flickering neon signs near Panos Plaza spell a secret word",
+   "body": "Go to Panos Plaza in Bayside, Vice City, after dark and look at the neon signs around it. On seven of them one letter flickers, and together the letters spell CONSUME. The signs carry fake brands such as Corporate Machine, We Sell Lies and Fat Berg. Fans see a nod to the 1988 film They Live. There is no reward, and by day the signs look normal.",
+   "source": "xGarbett, reported by Game Rant",
+   "link": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs/",
+   "pin": "L486",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Flackernde Neonschilder am Panos Plaza ergeben ein geheimes Wort",
+     "body": "Geh nach Einbruch der Dunkelheit zum Panos Plaza in Bayside, Vice City, und schau dir die Neonschilder ringsum an. Auf sieben davon flackert ein Buchstabe, zusammen ergeben sie CONSUME. Auf den Schildern stehen erfundene Marken wie Corporate Machine, We Sell Lies und Fat Berg. Fans sehen darin eine Anspielung auf den Film They Live von 1988. Eine Belohnung gibt es nicht, und tagsüber sehen die Schilder normal aus."
+    },
+    "es": {
+     "title": "Los neones que parpadean junto a Panos Plaza forman una palabra secreta",
+     "body": "Ve a Panos Plaza, en Bayside, Vice City, cuando sea de noche y mira los letreros de neón de alrededor. En siete de ellos parpadea una letra y juntas forman CONSUME. Los letreros llevan marcas falsas como Corporate Machine, We Sell Lies y Fat Berg. Los fans lo ven como un guiño a la película They Live, de 1988. No hay recompensa, y de día los letreros parecen normales."
+    },
+    "fr": {
+     "title": "Des néons qui clignotent près de Panos Plaza forment un mot secret",
+     "body": "Va à Panos Plaza, à Bayside, Vice City, une fois la nuit tombée et regarde les enseignes au néon autour. Sur sept d'entre elles, une lettre clignote ; ensemble, elles forment CONSUME. Les enseignes portent de fausses marques comme Corporate Machine, We Sell Lies et Fat Berg. Les fans y voient un clin d'œil au film They Live de 1988. Il n'y a pas de récompense, et de jour les enseignes ont l'air normales."
+    },
+    "it": {
+     "title": "Le insegne al neon vicino a Panos Plaza formano una parola segreta",
+     "body": "Vai a Panos Plaza, a Bayside, Vice City, quando fa buio e guarda le insegne al neon intorno. Su sette di esse una lettera lampeggia e insieme formano CONSUME. Le insegne portano marchi finti come Corporate Machine, We Sell Lies e Fat Berg. I fan ci vedono un omaggio al film They Live del 1988. Non c'è nessuna ricompensa, e di giorno le insegne sembrano normali."
+    },
+    "pt": {
+     "title": "Letreiros de neon piscando perto da Panos Plaza formam uma palavra secreta",
+     "body": "Vá à Panos Plaza, em Bayside, Vice City, depois que escurecer e olhe os letreiros de neon ao redor. Em sete deles uma letra pisca e, juntas, elas formam CONSUME. Os letreiros têm marcas falsas como Corporate Machine, We Sell Lies e Fat Berg. Os fãs veem uma referência ao filme They Live, de 1988. Não há recompensa, e de dia os letreiros parecem normais."
+    },
+    "ru": {
+     "title": "Мигающие неоновые вывески у Panos Plaza складываются в тайное слово",
+     "body": "Приходите на Panos Plaza в районе Bayside, Vice City, после наступления темноты и посмотрите на неоновые вывески вокруг. На семи из них мигает по одной букве, а вместе они складываются в слово CONSUME. На вывесках вымышленные бренды вроде Corporate Machine, We Sell Lies и Fat Berg. Фанаты видят в этом отсылку к фильму They Live 1988 года. Награды нет, а днём вывески выглядят обычно."
+    },
+    "uk": {
+     "title": "Миготливі неонові вивіски біля Panos Plaza складаються в таємне слово",
+     "body": "Приходьте на Panos Plaza в районі Bayside, Vice City, коли стемніє, і подивіться на неонові вивіски довкола. На семи з них миготить по одній літері, а разом вони складаються в слово CONSUME. На вивісках вигадані бренди на кшталт Corporate Machine, We Sell Lies і Fat Berg. Фанати бачать у цьому відсилання до фільму They Live 1988 року. Нагороди немає, а вдень вивіски мають звичайний вигляд."
+    },
+    "pl": {
+     "title": "Migające neony przy Panos Plaza układają się w tajne słowo",
+     "body": "Idź po zmroku na Panos Plaza w Bayside, Vice City, i spójrz na neony dookoła. Na siedmiu z nich miga jedna litera, a razem tworzą słowo CONSUME. Na szyldach są zmyślone marki, takie jak Corporate Machine, We Sell Lies i Fat Berg. Fani widzą w tym nawiązanie do filmu They Live z 1988 roku. Nagrody nie ma, a za dnia szyldy wyglądają zwyczajnie."
+    },
+    "ja": {
+     "title": "Panos Plaza近くの点滅するネオンに隠された言葉",
+     "body": "暗くなってからVice CityのBaysideにあるPanos Plazaへ行き、周りのネオンサインを見てみましょう。7つの看板でそれぞれ1文字だけが点滅し、つなげるとCONSUMEになります。看板にはCorporate Machine、We Sell Lies、Fat Bergなど架空のブランド名が並びます。ファンは1988年の映画They Liveへのオマージュと見ています。報酬はなく、昼間は普通の看板に見えます。"
+    },
+    "ko": {
+     "title": "Panos Plaza 근처의 깜빡이는 네온사인에 숨은 단어",
+     "body": "어두워진 뒤 Vice City Bayside의 Panos Plaza로 가서 주변 네온사인을 살펴보세요. 간판 7개에서 글자가 하나씩 깜빡이고, 이를 합치면 CONSUME이 됩니다. 간판에는 Corporate Machine, We Sell Lies, Fat Berg 같은 가짜 브랜드가 적혀 있습니다. 팬들은 1988년 영화 They Live의 오마주로 보고 있습니다. 보상은 없으며 낮에는 평범한 간판으로 보입니다."
+    },
+    "nl": {
+     "title": "Knipperende neonborden bij Panos Plaza vormen een geheim woord",
+     "body": "Ga na zonsondergang naar Panos Plaza in Bayside, Vice City, en bekijk de neonborden eromheen. Op zeven borden knippert één letter en samen vormen ze CONSUME. Op de borden staan nepmerken zoals Corporate Machine, We Sell Lies en Fat Berg. Fans zien er een knipoog in naar de film They Live uit 1988. Er is geen beloning, en overdag zien de borden er gewoon uit."
+    },
+    "tr": {
+     "title": "Panos Plaza yakınındaki titreyen neonlar gizli bir kelime oluşturuyor",
+     "body": "Hava karardıktan sonra Vice City, Bayside'daki Panos Plaza'ya git ve çevredeki neon tabelalara bak. Yedi tabelada birer harf yanıp sönüyor ve birlikte CONSUME kelimesini oluşturuyor. Tabelalarda Corporate Machine, We Sell Lies ve Fat Berg gibi uydurma markalar var. Hayranlar bunu 1988 yapımı They Live filmine bir gönderme olarak görüyor. Ödül yok ve tabelalar gündüz normal görünüyor."
+    },
+    "vi": {
+     "title": "Biển neon nhấp nháy gần Panos Plaza ghép thành một từ bí mật",
+     "body": "Đến Panos Plaza ở Bayside, Vice City sau khi trời tối và nhìn các biển neon xung quanh. Trên bảy biển có một chữ cái nhấp nháy, ghép lại thành CONSUME. Các biển mang thương hiệu giả như Corporate Machine, We Sell Lies và Fat Berg. Người hâm mộ cho rằng đây là lời nhắc tới bộ phim They Live năm 1988. Không có phần thưởng, và ban ngày các biển trông bình thường."
+    },
+    "el": {
+     "title": "Φωτεινές επιγραφές κοντά στο Panos Plaza σχηματίζουν μια κρυφή λέξη",
+     "body": "Πήγαινε στο Panos Plaza στο Bayside, Vice City, αφού νυχτώσει και κοίτα τις επιγραφές νέον γύρω του. Σε επτά από αυτές τρεμοπαίζει ένα γράμμα και όλα μαζί σχηματίζουν τη λέξη CONSUME. Οι επιγραφές έχουν ψεύτικες μάρκες, όπως Corporate Machine, We Sell Lies και Fat Berg. Οι φαν βλέπουν αναφορά στην ταινία They Live του 1988. Δεν υπάρχει ανταμοιβή, και την ημέρα οι επιγραφές μοιάζουν κανονικές."
+    },
+    "zh": {
+     "title": "Panos Plaza 附近閃爍的霓虹招牌拼出一個祕密單字",
+     "body": "天黑後前往 Vice City 的 Bayside，到 Panos Plaza 看看周圍的霓虹招牌。其中七塊招牌各有一個字母在閃爍，合起來就是 CONSUME。招牌上都是虛構品牌，例如 Corporate Machine、We Sell Lies 和 Fat Berg。玩家認為這是在致敬 1988 年的電影 They Live。這個彩蛋沒有獎勵，白天招牌看起來也很正常。"
+    },
+    "th": {
+     "title": "ป้ายนีออนกะพริบใกล้ Panos Plaza เรียงเป็นคำลับ",
+     "body": "ไปที่ Panos Plaza ในย่าน Bayside เมือง Vice City หลังฟ้ามืด แล้วมองป้ายนีออนรอบๆ มีป้ายเจ็ดป้ายที่ตัวอักษรกะพริบป้ายละหนึ่งตัว รวมกันได้คำว่า CONSUME บนป้ายเป็นแบรนด์สมมติ เช่น Corporate Machine, We Sell Lies และ Fat Berg แฟนๆ มองว่าเป็นการคารวะหนัง They Live ปี 1988 ไม่มีรางวัล และตอนกลางวันป้ายจะดูปกติ"
+    },
+    "id": {
+     "title": "Papan neon berkedip di dekat Panos Plaza membentuk kata rahasia",
+     "body": "Pergilah ke Panos Plaza di Bayside, Vice City, setelah gelap dan lihat papan neon di sekitarnya. Di tujuh papan ada satu huruf yang berkedip, dan jika digabung menjadi CONSUME. Papan-papan itu memuat merek palsu seperti Corporate Machine, We Sell Lies, dan Fat Berg. Penggemar menganggapnya sebagai rujukan ke film They Live tahun 1988. Tidak ada hadiah, dan pada siang hari papannya terlihat biasa."
+    }
+   }
+  },
+  {
+   "id": "find_liv_as1_car",
+   "date": "2026-12-27",
+   "kind": "find",
+   "title": "A pink Blista in the woods looks like an Olivia Rodrigo nod",
+   "body": "A pink Dinka Blista with the plate LIV AS1 and two butterflies is parked next to a green shed in the woods of Kelly County. Open the trunk to find a white guitar, purple headphones, a CD and a pistol you can take. You can drive the car away too. Fans link it to Olivia Rodrigo's \"drivers license\" video, but Rockstar has not confirmed that. We will add a map pin once the exact spot is known.",
+   "source": "xGarbett, reported by Khel Now and Radio Rock",
+   "link": "https://khelnow.com/gaming/gta-6-olivia-rodrigo-easter-egg-location-202612",
+   "tr": {
+    "de": {
+     "title": "Ein pinker Blista im Wald wirkt wie ein Gruß an Olivia Rodrigo",
+     "body": "Ein pinker Dinka Blista mit dem Kennzeichen LIV AS1 und zwei Schmetterlingen steht neben einem grünen Schuppen in den Wäldern von Kelly County. Im Kofferraum liegen eine weiße Gitarre, lila Kopfhörer, eine CD und eine Pistole, die du mitnehmen kannst. Auch das Auto kannst du wegfahren. Fans denken an Olivia Rodrigos Video zu \"drivers license\", Rockstar hat das aber nicht bestätigt. Einen Kartenpin ergänzen wir, sobald die genaue Stelle bekannt ist."
+    },
+    "es": {
+     "title": "Un Blista rosa en el bosque parece un guiño a Olivia Rodrigo",
+     "body": "Un Dinka Blista rosa con la matrícula LIV AS1 y dos mariposas está aparcado junto a un cobertizo verde en los bosques de Kelly County. Abre el maletero: hay una guitarra blanca, unos auriculares morados, un CD y una pistola que puedes llevarte. También puedes conducir el coche. Los fans lo relacionan con el vídeo \"drivers license\" de Olivia Rodrigo, pero Rockstar no lo ha confirmado. Añadiremos un pin cuando se sepa el lugar exacto."
+    },
+    "fr": {
+     "title": "Une Blista rose dans les bois évoque Olivia Rodrigo",
+     "body": "Une Dinka Blista rose avec la plaque LIV AS1 et deux papillons est garée près d'un abri vert dans les bois de Kelly County. Ouvre le coffre : il contient une guitare blanche, un casque violet, un CD et un pistolet que tu peux prendre. Tu peux aussi repartir avec la voiture. Les fans font le lien avec le clip \"drivers license\" d'Olivia Rodrigo, mais Rockstar ne l'a pas confirmé. Nous ajouterons un repère sur la carte dès que l'endroit exact sera connu."
+    },
+    "it": {
+     "title": "Una Blista rosa nel bosco sembra un omaggio a Olivia Rodrigo",
+     "body": "Una Dinka Blista rosa con la targa LIV AS1 e due farfalle è parcheggiata accanto a un capanno verde nei boschi di Kelly County. Apri il bagagliaio: ci sono una chitarra bianca, cuffie viola, un CD e una pistola che puoi prendere. Puoi anche portare via l'auto. I fan la collegano al video \"drivers license\" di Olivia Rodrigo, ma Rockstar non l'ha confermato. Aggiungeremo un segnaposto quando si conoscerà il punto esatto."
+    },
+    "pt": {
+     "title": "Um Blista rosa na mata parece uma homenagem a Olivia Rodrigo",
+     "body": "Um Dinka Blista rosa com a placa LIV AS1 e duas borboletas está parado ao lado de um galpão verde nas matas de Kelly County. Abra o porta-malas: há um violão branco, fones roxos, um CD e uma pistola que você pode pegar. Também dá para levar o carro. Os fãs ligam o achado ao clipe \"drivers license\", de Olivia Rodrigo, mas a Rockstar não confirmou. Vamos adicionar um pino no mapa quando o local exato for conhecido."
+    },
+    "ru": {
+     "title": "Розовая Blista в лесу похожа на отсылку к Olivia Rodrigo",
+     "body": "Розовая Dinka Blista с номером LIV AS1 и двумя бабочками стоит у зелёного сарая в лесах Kelly County. Откройте багажник: там белая гитара, фиолетовые наушники, компакт-диск и пистолет, который можно забрать. На машине можно и уехать. Фанаты связывают находку с клипом Olivia Rodrigo \"drivers license\", но Rockstar это не подтвердила. Метку на карте мы добавим, когда станет известно точное место."
+    },
+    "uk": {
+     "title": "Рожева Blista в лісі схожа на відсилання до Olivia Rodrigo",
+     "body": "Рожева Dinka Blista з номером LIV AS1 і двома метеликами стоїть біля зеленого сараю в лісах Kelly County. Відкрийте багажник: там біла гітара, фіолетові навушники, компакт-диск і пістолет, який можна забрати. На машині можна й поїхати. Фанати пов'язують знахідку з кліпом Olivia Rodrigo \"drivers license\", але Rockstar цього не підтвердила. Мітку на мапі ми додамо, коли стане відоме точне місце."
+    },
+    "pl": {
+     "title": "Różowa Blista w lesie wygląda na ukłon w stronę Olivii Rodrigo",
+     "body": "Różowa Dinka Blista z tablicą LIV AS1 i dwoma motylami stoi obok zielonej szopy w lasach Kelly County. Otwórz bagażnik: jest tam biała gitara, fioletowe słuchawki, płyta CD i pistolet, który możesz zabrać. Autem można też odjechać. Fani łączą je z teledyskiem Olivii Rodrigo \"drivers license\", ale Rockstar tego nie potwierdził. Pinezkę na mapie dodamy, gdy poznamy dokładne miejsce."
+    },
+    "ja": {
+     "title": "森にあるピンクのBlistaはOlivia Rodrigoへのオマージュ？",
+     "body": "ナンバーLIV AS1と2匹の蝶が付いたピンクのDinka Blistaが、Kelly Countyの森にある緑の小屋のそばに停まっています。トランクを開けると、白いギター、紫のヘッドホン、CD、そして入手できるピストルが入っています。車に乗って行くこともできます。ファンはOlivia Rodrigoの「drivers license」のMVと結び付けていますが、Rockstarは認めていません。正確な場所が分かり次第、マップにピンを追加します。"
+    },
+    "ko": {
+     "title": "숲속 분홍색 Blista, Olivia Rodrigo 오마주로 보여",
+     "body": "번호판 LIV AS1과 나비 두 마리가 있는 분홍색 Dinka Blista가 Kelly County 숲속 초록색 창고 옆에 서 있습니다. 트렁크를 열면 흰색 기타, 보라색 헤드폰, CD, 그리고 가져갈 수 있는 권총이 있습니다. 차를 몰고 갈 수도 있습니다. 팬들은 Olivia Rodrigo의 \"drivers license\" 뮤직비디오와 연결 짓지만 Rockstar가 확인한 것은 아닙니다. 정확한 위치가 알려지면 지도에 핀을 추가하겠습니다."
+    },
+    "nl": {
+     "title": "Een roze Blista in het bos lijkt een knipoog naar Olivia Rodrigo",
+     "body": "Een roze Dinka Blista met kenteken LIV AS1 en twee vlinders staat naast een groene schuur in de bossen van Kelly County. Open de kofferbak: er liggen een witte gitaar, een paarse koptelefoon, een cd en een pistool dat je kunt meenemen. Je kunt ook met de auto wegrijden. Fans denken aan de clip \"drivers license\" van Olivia Rodrigo, maar Rockstar heeft dat niet bevestigd. We voegen een kaartpin toe zodra de exacte plek bekend is."
+    },
+    "tr": {
+     "title": "Ormandaki pembe Blista, Olivia Rodrigo'ya bir selam gibi",
+     "body": "LIV AS1 plakalı ve iki kelebekli pembe bir Dinka Blista, Kelly County ormanında yeşil bir kulübenin yanında duruyor. Bagajını aç: içinde beyaz bir gitar, mor kulaklık, bir CD ve alabileceğin bir tabanca var. Arabayı da sürüp götürebilirsin. Hayranlar bunu Olivia Rodrigo'nun \"drivers license\" klibine bağlıyor, ama Rockstar doğrulamadı. Tam yeri belli olunca haritaya bir pin ekleyeceğiz."
+    },
+    "vi": {
+     "title": "Chiếc Blista hồng trong rừng giống lời nhắc tới Olivia Rodrigo",
+     "body": "Một chiếc Dinka Blista màu hồng mang biển số LIV AS1 cùng hai con bướm đỗ cạnh nhà kho màu xanh lá trong rừng ở Kelly County. Mở cốp xe để thấy cây guitar trắng, tai nghe tím, một đĩa CD và khẩu súng ngắn bạn có thể lấy. Bạn cũng có thể lái xe đi. Người hâm mộ liên hệ nó với video \"drivers license\" của Olivia Rodrigo, nhưng Rockstar chưa xác nhận. Chúng tôi sẽ thêm ghim bản đồ khi biết vị trí chính xác."
+    },
+    "el": {
+     "title": "Ένα ροζ Blista στο δάσος μοιάζει με αναφορά στην Olivia Rodrigo",
+     "body": "Ένα ροζ Dinka Blista με πινακίδα LIV AS1 και δύο πεταλούδες είναι παρκαρισμένο δίπλα σε μια πράσινη αποθήκη στα δάση του Kelly County. Άνοιξε το πορτμπαγκάζ: έχει μια λευκή κιθάρα, μωβ ακουστικά, ένα CD και ένα πιστόλι που μπορείς να πάρεις. Μπορείς να πάρεις και το αυτοκίνητο. Οι φαν το συνδέουν με το βίντεο \"drivers license\" της Olivia Rodrigo, αλλά η Rockstar δεν το έχει επιβεβαιώσει. Θα προσθέσουμε πινέζα στον χάρτη μόλις γίνει γνωστό το ακριβές σημείο."
+    },
+    "zh": {
+     "title": "森林裡的粉紅 Blista 疑似致敬 Olivia Rodrigo",
+     "body": "一輛車牌為 LIV AS1、帶有兩隻蝴蝶的粉紅色 Dinka Blista，停在 Kelly County 森林裡的一間綠色棚屋旁。打開後車廂可看到一把白色吉他、紫色耳機、一張 CD，以及一把可以拿走的手槍。車子也能直接開走。玩家認為它與 Olivia Rodrigo 的「drivers license」MV 有關，但 Rockstar 尚未證實。確認確切位置後，我們會加上地圖圖釘。"
+    },
+    "th": {
+     "title": "Blista สีชมพูในป่าดูเหมือนจะอ้างอิงถึง Olivia Rodrigo",
+     "body": "Dinka Blista สีชมพูป้ายทะเบียน LIV AS1 พร้อมผีเสื้อสองตัวจอดอยู่ข้างโรงเก็บของสีเขียวในป่าของ Kelly County เปิดท้ายรถจะพบกีตาร์สีขาว หูฟังสีม่วง แผ่นซีดี และปืนพกที่หยิบไปได้ จะขับรถคันนี้ออกไปก็ได้ แฟนๆ เชื่อมโยงกับมิวสิกวิดีโอ \"drivers license\" ของ Olivia Rodrigo แต่ Rockstar ยังไม่ยืนยัน เราจะเพิ่มหมุดบนแผนที่เมื่อรู้ตำแหน่งที่แน่นอน"
+    },
+    "id": {
+     "title": "Blista merah muda di hutan tampak merujuk ke Olivia Rodrigo",
+     "body": "Sebuah Dinka Blista merah muda berpelat LIV AS1 dengan dua kupu-kupu terparkir di samping gudang hijau di hutan Kelly County. Buka bagasinya: ada gitar putih, headphone ungu, CD, dan pistol yang bisa kamu ambil. Mobilnya juga bisa kamu bawa pergi. Penggemar mengaitkannya dengan video \"drivers license\" milik Olivia Rodrigo, tetapi Rockstar belum mengonfirmasinya. Kami akan menambahkan pin peta setelah lokasi tepatnya diketahui."
+    }
+   }
+  },
+  {
+   "id": "find_santa_dubsta",
+   "date": "2026-12-27",
+   "kind": "find",
+   "title": "One-Eyed Willie's hides a Santa paint job for the Dubsta",
+   "body": "Drive a Benefactor Dubsta to One-Eyed Willie's Auto Shop, just north of Lake Leonida. Choose Cosmetics, Willie's Creations and then Mystery Paint Job, which costs about $995. The Dubsta comes out with Santa on the hood and Christmas lights. You can't preview the design and it replaces your current paint, so save first. The shop is only open to Ultimate Edition owners.",
+   "source": "Brent Koepp, VICE",
+   "link": "https://www.vice.com/en/article/gta-6-christmas-easter-eggs-locations/",
+   "pin": "L3912",
+   "tr": {
+    "de": {
+     "title": "One-Eyed Willie's versteckt eine Santa-Lackierung für den Dubsta",
+     "body": "Fahr mit einem Benefactor Dubsta zu One-Eyed Willie's Auto Shop, direkt nördlich von Lake Leonida. Wähle Cosmetics, Willie's Creations und dann Mystery Paint Job für rund 995 $. Der Dubsta bekommt einen Weihnachtsmann auf der Motorhaube und Lichterketten. Eine Vorschau gibt es nicht und dein aktueller Lack wird ersetzt, also speichere vorher. Die Werkstatt ist nur mit der Ultimate Edition zugänglich."
+    },
+    "es": {
+     "title": "One-Eyed Willie's esconde una pintura de Papá Noel para el Dubsta",
+     "body": "Lleva un Benefactor Dubsta a One-Eyed Willie's Auto Shop, justo al norte de Lake Leonida. Elige Cosmetics, Willie's Creations y luego Mystery Paint Job, que cuesta unos 995 $. El Dubsta sale con Papá Noel en el capó y luces de Navidad. No puedes ver el diseño antes y sustituye tu pintura actual, así que guarda primero. El taller solo está disponible con la Ultimate Edition."
+    },
+    "fr": {
+     "title": "One-Eyed Willie's cache une peinture Père Noël pour le Dubsta",
+     "body": "Amène un Benefactor Dubsta chez One-Eyed Willie's Auto Shop, juste au nord de Lake Leonida. Choisis Cosmetics, Willie's Creations puis Mystery Paint Job, pour environ 995 $. Le Dubsta ressort avec le Père Noël sur le capot et des guirlandes lumineuses. Pas d'aperçu possible et ta peinture actuelle est remplacée, alors sauvegarde avant. Le garage est réservé à l'Ultimate Edition."
+    },
+    "it": {
+     "title": "One-Eyed Willie's nasconde una livrea di Babbo Natale per il Dubsta",
+     "body": "Porta un Benefactor Dubsta da One-Eyed Willie's Auto Shop, appena a nord di Lake Leonida. Scegli Cosmetics, Willie's Creations e poi Mystery Paint Job, che costa circa 995 $. Il Dubsta esce con Babbo Natale sul cofano e luci natalizie. Non puoi vedere il disegno in anteprima e sostituisce la vernice attuale, quindi salva prima. L'officina è aperta solo a chi ha la Ultimate Edition."
+    },
+    "pt": {
+     "title": "One-Eyed Willie's esconde uma pintura de Papai Noel para o Dubsta",
+     "body": "Leve um Benefactor Dubsta à One-Eyed Willie's Auto Shop, logo ao norte de Lake Leonida. Escolha Cosmetics, Willie's Creations e depois Mystery Paint Job, que custa cerca de US$ 995. O Dubsta sai com o Papai Noel no capô e luzes de Natal. Não há prévia do desenho e ele substitui a pintura atual, então salve antes. A oficina só abre para quem tem a Ultimate Edition."
+    },
+    "ru": {
+     "title": "В One-Eyed Willie's спрятана раскраска с Сантой для Dubsta",
+     "body": "Пригоните Benefactor Dubsta в One-Eyed Willie's Auto Shop чуть севернее Lake Leonida. Выберите Cosmetics, Willie's Creations и затем Mystery Paint Job примерно за 995 $. На капоте Dubsta появится Санта, а на кузове — рождественские огни. Посмотреть рисунок заранее нельзя, и он заменит текущую покраску, поэтому сначала сохранитесь. Мастерская доступна только владельцам Ultimate Edition."
+    },
+    "uk": {
+     "title": "У One-Eyed Willie's сховане різдвяне фарбування з Сантою для Dubsta",
+     "body": "Приженіть Benefactor Dubsta до One-Eyed Willie's Auto Shop трохи північніше Lake Leonida. Виберіть Cosmetics, Willie's Creations, а потім Mystery Paint Job приблизно за 995 $. На капоті Dubsta з'явиться Санта, а на кузові — різдвяні вогні. Переглянути малюнок заздалегідь не можна, і він замінить поточну фарбу, тож спершу збережіться. Майстерня доступна лише власникам Ultimate Edition."
+    },
+    "pl": {
+     "title": "One-Eyed Willie's skrywa malowanie z Mikołajem dla Dubsty",
+     "body": "Pojedź Benefactorem Dubsta do One-Eyed Willie's Auto Shop, tuż na północ od Lake Leonida. Wybierz Cosmetics, Willie's Creations, a potem Mystery Paint Job za około 995 $. Dubsta wyjedzie z Mikołajem na masce i świątecznymi lampkami. Wzoru nie da się podejrzeć i zastępuje obecny lakier, więc najpierw zapisz grę. Warsztat jest dostępny tylko dla posiadaczy Ultimate Edition."
+    },
+    "ja": {
+     "title": "One-Eyed Willie'sにDubsta用のサンタ塗装が隠されている",
+     "body": "Benefactor DubstaでLake Leonidaのすぐ北にあるOne-Eyed Willie's Auto Shopへ行きましょう。Cosmetics、Willie's Creations、Mystery Paint Jobの順に選びます（約995ドル）。ボンネットにサンタ、車体にクリスマスライトが描かれたDubstaになります。デザインは事前に確認できず、今の塗装は上書きされるので、先にセーブしましょう。この店を使えるのはUltimate Editionの所有者だけです。"
+    },
+    "ko": {
+     "title": "One-Eyed Willie's에 숨겨진 Dubsta용 산타 도색",
+     "body": "Benefactor Dubsta를 타고 Lake Leonida 바로 북쪽의 One-Eyed Willie's Auto Shop으로 가세요. Cosmetics, Willie's Creations, Mystery Paint Job 순서로 선택하면 되고 가격은 약 $995입니다. 보닛에 산타, 차체에 크리스마스 조명이 그려진 Dubsta가 됩니다. 디자인은 미리 볼 수 없고 기존 도색을 덮어쓰니 먼저 저장하세요. 이 정비소는 Ultimate Edition 소유자만 이용할 수 있습니다."
+    },
+    "nl": {
+     "title": "One-Eyed Willie's verbergt een kerstman-lakbeurt voor de Dubsta",
+     "body": "Rijd met een Benefactor Dubsta naar One-Eyed Willie's Auto Shop, net ten noorden van Lake Leonida. Kies Cosmetics, Willie's Creations en dan Mystery Paint Job voor ongeveer $995. De Dubsta krijgt de kerstman op de motorkap en kerstlampjes. Je kunt het ontwerp niet vooraf bekijken en het vervangt je huidige lak, dus sla eerst op. De garage is alleen open voor bezitters van de Ultimate Edition."
+    },
+    "tr": {
+     "title": "One-Eyed Willie's, Dubsta için Noel Babalı bir boya saklıyor",
+     "body": "Bir Benefactor Dubsta'yı Lake Leonida'nın hemen kuzeyindeki One-Eyed Willie's Auto Shop'a götür. Cosmetics, Willie's Creations ve ardından yaklaşık 995 $ tutan Mystery Paint Job'ı seç. Dubsta, kaputunda Noel Baba ve üzerinde Noel ışıklarıyla çıkar. Deseni önceden göremezsin ve mevcut boyanın yerine geçer, bu yüzden önce kaydet. Dükkân yalnızca Ultimate Edition sahiplerine açık."
+    },
+    "vi": {
+     "title": "One-Eyed Willie's giấu lớp sơn ông già Noel cho Dubsta",
+     "body": "Lái một chiếc Benefactor Dubsta đến One-Eyed Willie's Auto Shop, ngay phía bắc Lake Leonida. Chọn Cosmetics, Willie's Creations rồi Mystery Paint Job, giá khoảng 995 $. Chiếc Dubsta sẽ có hình ông già Noel trên nắp ca-pô và đèn Giáng sinh. Bạn không thể xem trước mẫu và nó thay lớp sơn hiện tại, nên hãy lưu game trước. Tiệm chỉ mở cho người có Ultimate Edition."
+    },
+    "el": {
+     "title": "Το One-Eyed Willie's κρύβει βαφή με τον Άγιο Βασίλη για το Dubsta",
+     "body": "Πήγαινε ένα Benefactor Dubsta στο One-Eyed Willie's Auto Shop, ακριβώς βόρεια της Lake Leonida. Διάλεξε Cosmetics, Willie's Creations και μετά Mystery Paint Job, που κοστίζει περίπου 995 $. Το Dubsta βγαίνει με τον Άγιο Βασίλη στο καπό και χριστουγεννιάτικα φωτάκια. Δεν μπορείς να δεις πρώτα το σχέδιο και αντικαθιστά την τωρινή βαφή, οπότε αποθήκευσε πριν. Το συνεργείο είναι ανοιχτό μόνο για κατόχους της Ultimate Edition."
+    },
+    "zh": {
+     "title": "One-Eyed Willie's 藏有 Dubsta 專屬聖誕老人塗裝",
+     "body": "把 Benefactor Dubsta 開到 Lake Leonida 正北方的 One-Eyed Willie's Auto Shop。依序選擇 Cosmetics、Willie's Creations 和 Mystery Paint Job，價格約 $995。完成後 Dubsta 的引擎蓋上會有聖誕老人，車身則有聖誕燈飾。圖案無法預覽，而且會取代目前的烤漆，請先存檔。只有 Ultimate Edition 玩家能使用這間車廠。"
+    },
+    "th": {
+     "title": "One-Eyed Willie's ซ่อนลายซานต้าสำหรับ Dubsta",
+     "body": "ขับ Benefactor Dubsta ไปที่ One-Eyed Willie's Auto Shop ทางเหนือของ Lake Leonida เลือก Cosmetics, Willie's Creations แล้วเลือก Mystery Paint Job ราคาประมาณ $995 Dubsta จะได้ลายซานต้าบนฝากระโปรงและไฟคริสต์มาส ดูลายล่วงหน้าไม่ได้และลายนี้จะแทนที่สีเดิม ควรเซฟเกมก่อน อู่นี้เปิดให้เฉพาะผู้ที่มี Ultimate Edition"
+    },
+    "id": {
+     "title": "One-Eyed Willie's menyimpan cat bertema Sinterklas untuk Dubsta",
+     "body": "Bawa Benefactor Dubsta ke One-Eyed Willie's Auto Shop, tepat di utara Lake Leonida. Pilih Cosmetics, Willie's Creations, lalu Mystery Paint Job seharga sekitar $995. Dubsta akan keluar dengan gambar Sinterklas di kap mesin dan lampu Natal. Desainnya tidak bisa dilihat dulu dan akan menggantikan cat saat ini, jadi simpan permainan lebih dulu. Bengkel ini hanya terbuka untuk pemilik Ultimate Edition."
+    }
+   }
+  },
   {
    "id": "find_older_jason_lucia",
    "date": "2026-12-26",
