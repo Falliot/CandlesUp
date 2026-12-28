@@ -1,6 +1,246 @@
 {
- "version": 15,
+ "version": 16,
  "items": [
+  {
+   "id": "find_1010_cheetah_again",
+   "date": "2026-12-28",
+   "kind": "find",
+   "title": "Missed the 1010 Cheetah? It still drives around Ocean Beach",
+   "body": "The '95 Grotti Cheetah from the 1010 mural quest can still be found after Chapter 3. Save at the north end of Shore Dr in Ocean Beach, then walk south to Seaview Blvd and check the traffic and parked cars. If it does not show up, reload and try again. Steal it, lose the cops and register it at a Pay 'n' Spray for $32,750. It comes without the quest's special paint job and does not unlock the free garage.",
+   "source": "Players, tested by Game Rant and VICE",
+   "link": "https://gamerant.com/gta-6-1010-grotti-cheetah-how-get-no-snapmatic/",
+   "pin": "L25",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "1010 Cheetah verpasst? Er fährt noch durch Ocean Beach",
+     "body": "Den '95 Grotti Cheetah aus der 1010-Wandbild-Quest findest du auch nach Kapitel 3 noch. Speichere am Nordende des Shore Dr in Ocean Beach, geh dann nach Süden bis zum Seaview Blvd und achte auf Verkehr und geparkte Autos. Taucht er nicht auf, lade neu und versuch es noch einmal. Klau ihn, häng die Polizei ab und registriere ihn bei einem Pay 'n' Spray für 32.750 $. Die besondere Quest-Lackierung fehlt, und die kostenlose Garage schaltet er nicht frei."
+    },
+    "es": {
+     "title": "¿Te perdiste el Cheetah 1010? Aún circula por Ocean Beach",
+     "body": "El Grotti Cheetah del 95 de la misión de los murales de 1010 todavía se puede encontrar después del capítulo 3. Guarda en el extremo norte de Shore Dr, en Ocean Beach, camina hacia el sur hasta Seaview Blvd y fíjate en el tráfico y los coches aparcados. Si no aparece, carga la partida y vuelve a intentarlo. Róbalo, despista a la policía y regístralo en un Pay 'n' Spray por 32.750 $. No trae la pintura especial de la misión ni desbloquea el garaje gratis."
+    },
+    "fr": {
+     "title": "Cheetah 1010 ratée ? Elle roule encore à Ocean Beach",
+     "body": "La Grotti Cheetah de 95 de la quête des fresques de 1010 se trouve encore après le chapitre 3. Sauvegarde au bout nord de Shore Dr, à Ocean Beach, puis marche vers le sud jusqu'à Seaview Blvd en surveillant la circulation et les voitures garées. Si elle n'apparaît pas, recharge et réessaie. Vole-la, sème la police et enregistre-la dans un Pay 'n' Spray pour 32 750 $. Elle n'a pas la peinture spéciale de la quête et ne débloque pas le garage gratuit."
+    },
+    "it": {
+     "title": "Hai perso la Cheetah 1010? Gira ancora per Ocean Beach",
+     "body": "La Grotti Cheetah del '95 della missione dei murales di 1010 si trova ancora dopo il capitolo 3. Salva all'estremità nord di Shore Dr, a Ocean Beach, poi cammina verso sud fino a Seaview Blvd e controlla il traffico e le auto parcheggiate. Se non compare, ricarica e riprova. Rubala, semina la polizia e registrala in un Pay 'n' Spray per 32.750 $. Non ha la verniciatura speciale della missione e non sblocca il garage gratuito."
+    },
+    "pt": {
+     "title": "Perdeu o Cheetah 1010? Ele ainda roda por Ocean Beach",
+     "body": "O Grotti Cheetah 95 da missão dos murais de 1010 ainda pode ser encontrado depois do Capítulo 3. Salve na ponta norte da Shore Dr, em Ocean Beach, depois ande para o sul até a Seaview Blvd e observe o trânsito e os carros estacionados. Se ele não aparecer, recarregue e tente de novo. Roube o carro, despiste a polícia e registre-o em um Pay 'n' Spray por US$ 32.750. Ele vem sem a pintura especial da missão e não libera a garagem grátis."
+    },
+    "ru": {
+     "title": "Упустили Cheetah 1010? Она всё ещё ездит по Ocean Beach",
+     "body": "Grotti Cheetah 95 года из задания с муралами 1010 можно найти и после 3-й главы. Сохранитесь на северном конце Shore Dr в Ocean Beach, затем идите на юг до Seaview Blvd и смотрите на поток и припаркованные машины. Если её нет, загрузите сохранение и попробуйте снова. Угоните её, оторвитесь от полиции и зарегистрируйте в Pay 'n' Spray за $32 750. Особой раскраски из задания на ней нет, и бесплатный гараж она не открывает."
+    },
+    "uk": {
+     "title": "Проґавили Cheetah 1010? Вона досі їздить по Ocean Beach",
+     "body": "Grotti Cheetah 95 року із завдання з муралами 1010 можна знайти й після 3-го розділу. Збережіться на північному кінці Shore Dr в Ocean Beach, потім ідіть на південь до Seaview Blvd і дивіться на потік та припарковані авто. Якщо її немає, завантажте збереження і спробуйте ще раз. Викрадіть її, відірвіться від поліції та зареєструйте в Pay 'n' Spray за $32 750. Особливого фарбування із завдання на ній немає, і безкоштовний гараж вона не відкриває."
+    },
+    "pl": {
+     "title": "Przegapiony Cheetah 1010? Wciąż jeździ po Ocean Beach",
+     "body": "Grotti Cheetah z 95 roku z zadania o muralach 1010 można znaleźć także po rozdziale 3. Zapisz grę na północnym końcu Shore Dr w Ocean Beach, a potem idź na południe do Seaview Blvd i obserwuj ruch oraz zaparkowane auta. Jeśli się nie pojawi, wczytaj zapis i spróbuj ponownie. Ukradnij go, zgub policję i zarejestruj w Pay 'n' Spray za 32 750 $. Nie ma specjalnego malowania z zadania i nie odblokowuje darmowego garażu."
+    },
+    "ja": {
+     "title": "1010のCheetahを逃した人へ、Ocean Beachでまだ見つかります",
+     "body": "1010の壁画クエストに登場する95年式Grotti Cheetahは、チャプター3の後でも見つかります。Ocean BeachのShore Drの北端でセーブし、南のSeaview Blvdまで歩きながら、走っている車と駐車中の車を確認しましょう。見つからなければロードしてやり直します。盗んだら警察を振り切り、Pay 'n' Sprayで$32,750を払って登録します。クエスト限定の塗装はなく、無料ガレージも解放されません。"
+    },
+    "ko": {
+     "title": "1010 Cheetah를 놓쳤나요? 아직 Ocean Beach를 돌아다닙니다",
+     "body": "1010 벽화 퀘스트의 95년식 Grotti Cheetah는 챕터 3 이후에도 찾을 수 있습니다. Ocean Beach의 Shore Dr 북쪽 끝에서 저장한 뒤 남쪽 Seaview Blvd까지 걸으며 지나가는 차와 주차된 차를 살펴보세요. 보이지 않으면 저장을 불러와 다시 시도하세요. 차를 훔쳐 경찰을 따돌린 뒤 Pay 'n' Spray에서 $32,750에 등록하면 됩니다. 퀘스트 전용 도색은 없고 무료 차고도 열리지 않습니다."
+    },
+    "nl": {
+     "title": "1010 Cheetah gemist? Hij rijdt nog rond in Ocean Beach",
+     "body": "De Grotti Cheetah uit '95 van de 1010-muurschilderingenquest is ook na hoofdstuk 3 nog te vinden. Sla op aan het noordelijke eind van Shore Dr in Ocean Beach, loop dan naar het zuiden tot Seaview Blvd en let op het verkeer en de geparkeerde auto's. Zie je hem niet, laad dan opnieuw en probeer het nog eens. Steel hem, schud de politie af en registreer hem bij een Pay 'n' Spray voor $32.750. De speciale lak van de quest zit er niet op en de gratis garage krijg je er niet mee."
+    },
+    "tr": {
+     "title": "1010 Cheetah'yı kaçırdın mı? Hâlâ Ocean Beach'te dolaşıyor",
+     "body": "1010 duvar resmi görevindeki 95 model Grotti Cheetah, 3. Bölüm'den sonra da bulunabiliyor. Ocean Beach'te Shore Dr'ın kuzey ucunda kaydet, sonra güneye, Seaview Blvd'a kadar yürü ve trafiğe ve park hâlindeki arabalara bak. Çıkmazsa kaydı yükleyip tekrar dene. Arabayı çal, polisi atlat ve bir Pay 'n' Spray'de 32.750 $ karşılığında kaydettir. Görevin özel boyası yok ve ücretsiz garajı açmıyor."
+    },
+    "vi": {
+     "title": "Lỡ mất Cheetah 1010? Xe vẫn chạy quanh Ocean Beach",
+     "body": "Chiếc Grotti Cheetah đời 95 trong nhiệm vụ tranh tường của 1010 vẫn có thể tìm thấy sau Chương 3. Hãy lưu game ở đầu phía bắc của Shore Dr tại Ocean Beach, rồi đi bộ về phía nam đến Seaview Blvd và để ý xe đang chạy lẫn xe đang đỗ. Nếu không thấy, tải lại và thử lần nữa. Trộm xe, cắt đuôi cảnh sát rồi đăng ký tại Pay 'n' Spray với giá 32.750 $. Xe không có lớp sơn đặc biệt của nhiệm vụ và không mở khóa gara miễn phí."
+    },
+    "el": {
+     "title": "Έχασες την Cheetah 1010; Κυκλοφορεί ακόμα στο Ocean Beach",
+     "body": "Η Grotti Cheetah του '95 από την αποστολή με τις τοιχογραφίες του 1010 βρίσκεται ακόμα και μετά το Κεφάλαιο 3. Αποθήκευσε στο βόρειο άκρο της Shore Dr στο Ocean Beach, περπάτησε νότια ως τη Seaview Blvd και κοίτα την κίνηση και τα παρκαρισμένα αυτοκίνητα. Αν δεν εμφανιστεί, φόρτωσε ξανά και δοκίμασε πάλι. Κλέψ' την, ξέφυγε από την αστυνομία και δήλωσέ την σε ένα Pay 'n' Spray για 32.750 $. Δεν έχει το ειδικό χρώμα της αποστολής και δεν ξεκλειδώνει το δωρεάν γκαράζ."
+    },
+    "zh": {
+     "title": "錯過 1010 的 Cheetah？它還在 Ocean Beach 街上跑",
+     "body": "1010 壁畫任務裡的 95 年式 Grotti Cheetah，在第三章之後仍然找得到。先在 Ocean Beach 的 Shore Dr 北端存檔，再往南走到 Seaview Blvd，沿路留意行駛中和停在路邊的車。如果沒出現，就讀檔再試一次。偷到車後甩掉警察，到 Pay 'n' Spray 花 $32,750 登記。這輛車沒有任務專屬塗裝，也不會解鎖免費車庫。"
+    },
+    "th": {
+     "title": "พลาด Cheetah ของ 1010 ไปแล้วใช่ไหม ยังวิ่งอยู่แถว Ocean Beach",
+     "body": "Grotti Cheetah ปี 95 จากเควสต์ภาพวาดฝาผนังของ 1010 ยังหาได้แม้จบบทที่ 3 แล้ว ให้เซฟเกมที่ปลายด้านเหนือของ Shore Dr ใน Ocean Beach แล้วเดินลงใต้ไปจนถึง Seaview Blvd พร้อมสังเกตรถที่วิ่งและรถที่จอดอยู่ ถ้าไม่เจอให้โหลดเซฟแล้วลองใหม่ ขโมยรถ หนีตำรวจให้พ้น แล้วจดทะเบียนที่ Pay 'n' Spray ในราคา $32,750 รถคันนี้ไม่มีสีพิเศษของเควสต์ และไม่ปลดล็อกโรงรถฟรี"
+    },
+    "id": {
+     "title": "Ketinggalan Cheetah 1010? Mobilnya masih berkeliaran di Ocean Beach",
+     "body": "Grotti Cheetah '95 dari misi mural 1010 masih bisa ditemukan setelah Bab 3. Simpan game di ujung utara Shore Dr di Ocean Beach, lalu jalan ke selatan sampai Seaview Blvd dan perhatikan lalu lintas serta mobil yang diparkir. Jika tidak muncul, muat ulang dan coba lagi. Curi mobilnya, lepas dari kejaran polisi, lalu daftarkan di Pay 'n' Spray seharga $32.750. Mobil ini tidak punya cat khusus dari misi dan tidak membuka garasi gratis."
+    }
+   }
+  },
+  {
+   "id": "find_toilet_loot",
+   "date": "2026-12-28",
+   "kind": "find",
+   "title": "Some toilets hide drugs and jewelry under the lid",
+   "body": "Check the toilets when you rob a place: some have drugs or jewelry under the tank lid. Use Focus to see the loot through the lid, then lift the lid by hand. You can also shoot it off, but the noise can ruin a quiet robbery. Sell the finds at a pawn shop. Players also report loot in mailboxes in the Keys and in the trunks of parked cars.",
+   "source": "u/Proud_Researcher5661, reported by TheGamer",
+   "link": "https://www.thegamer.com/gta-6-toilet-hidden-loot/",
+   "tr": {
+    "de": {
+     "title": "In manchen Toiletten liegen Drogen und Schmuck unter dem Deckel",
+     "body": "Schau bei Einbrüchen in die Toiletten: In manchen liegen Drogen oder Schmuck unter dem Deckel des Spülkastens. Mit Focus siehst du die Beute durch den Deckel, dann hebst du ihn von Hand ab. Du kannst ihn auch wegschießen, aber der Lärm kann einen leisen Raub verderben. Verkauf die Funde im Pfandhaus. Spieler berichten auch von Beute in Briefkästen auf den Keys und in Kofferräumen geparkter Autos."
+    },
+    "es": {
+     "title": "Algunos inodoros esconden drogas y joyas bajo la tapa",
+     "body": "Revisa los baños cuando robes un sitio: algunos inodoros tienen drogas o joyas bajo la tapa de la cisterna. Usa Focus para ver el botín a través de la tapa y luego levántala con la mano. También puedes volarla de un disparo, pero el ruido puede arruinar un robo silencioso. Vende lo que encuentres en una casa de empeños. Los jugadores también hablan de botín en buzones de los Keys y en maleteros de coches aparcados."
+    },
+    "fr": {
+     "title": "Certaines toilettes cachent drogue et bijoux sous le couvercle",
+     "body": "Vérifie les toilettes quand tu cambrioles un lieu : certaines cachent de la drogue ou des bijoux sous le couvercle du réservoir. Utilise Focus pour voir le butin à travers le couvercle, puis soulève-le à la main. Tu peux aussi le faire sauter d'une balle, mais le bruit peut gâcher un vol discret. Revends tes trouvailles chez un prêteur sur gages. Des joueurs signalent aussi du butin dans des boîtes aux lettres des Keys et dans des coffres de voitures garées."
+    },
+    "it": {
+     "title": "Alcuni WC nascondono droga e gioielli sotto il coperchio",
+     "body": "Controlla i bagni quando fai una rapina: alcuni WC hanno droga o gioielli sotto il coperchio della cassetta. Usa Focus per vedere il bottino attraverso il coperchio, poi sollevalo a mano. Puoi anche farlo saltare con uno sparo, ma il rumore può rovinare un furto silenzioso. Vendi quello che trovi al banco dei pegni. I giocatori segnalano bottino anche nelle cassette postali delle Keys e nei bagagliai delle auto parcheggiate."
+    },
+    "pt": {
+     "title": "Alguns vasos sanitários escondem drogas e joias sob a tampa",
+     "body": "Confira os banheiros quando roubar um lugar: alguns vasos têm drogas ou joias sob a tampa da caixa de descarga. Use Focus para ver o item através da tampa e depois levante-a com a mão. Também dá para arrancá-la com um tiro, mas o barulho pode estragar um roubo silencioso. Venda o que achar em uma loja de penhores. Jogadores também relatam itens em caixas de correio nas Keys e em porta-malas de carros estacionados."
+    },
+    "ru": {
+     "title": "В некоторых унитазах под крышкой спрятаны наркотики и украшения",
+     "body": "Проверяйте туалеты во время ограблений: иногда под крышкой бачка лежат наркотики или украшения. Включите Focus, чтобы увидеть добычу сквозь крышку, а потом снимите её руками. Крышку можно и отстрелить, но шум способен сорвать тихое ограбление. Продайте находки в ломбарде. Игроки сообщают и о добыче в почтовых ящиках на Keys и в багажниках припаркованных машин."
+    },
+    "uk": {
+     "title": "У деяких унітазах під кришкою сховані наркотики й прикраси",
+     "body": "Перевіряйте туалети під час пограбувань: інколи під кришкою бачка лежать наркотики або прикраси. Увімкніть Focus, щоб побачити здобич крізь кришку, а потім зніміть її руками. Кришку можна й відстрелити, але шум здатен зірвати тихе пограбування. Продайте знахідки в ломбарді. Гравці повідомляють і про здобич у поштових скриньках на Keys та в багажниках припаркованих авто."
+    },
+    "pl": {
+     "title": "W niektórych toaletach pod pokrywą leżą narkotyki i biżuteria",
+     "body": "Podczas włamań zaglądaj do toalet: w niektórych pod pokrywą spłuczki leżą narkotyki lub biżuteria. Użyj Focus, żeby zobaczyć łup przez pokrywę, a potem zdejmij ją ręką. Możesz ją też odstrzelić, ale hałas może zepsuć cichy skok. Sprzedaj znaleziska w lombardzie. Gracze donoszą też o łupach w skrzynkach pocztowych na Keys i w bagażnikach zaparkowanych aut."
+    },
+    "ja": {
+     "title": "一部のトイレはタンクのふたの下に薬物や宝石が隠されています",
+     "body": "盗みに入ったらトイレも確認しましょう。一部のトイレではタンクのふたの下に薬物や宝石があります。Focusを使うとふた越しに中身が見えるので、手でふたを持ち上げます。撃って外すこともできますが、音で静かな盗みが台無しになることがあります。見つけた物は質屋で売れます。Keysの郵便受けや駐車中の車のトランクにも戦利品があるとの報告があります。"
+    },
+    "ko": {
+     "title": "일부 변기 뚜껑 아래에 마약과 보석이 숨겨져 있습니다",
+     "body": "집이나 가게를 털 때 화장실도 확인하세요. 일부 변기는 물탱크 뚜껑 아래에 마약이나 보석이 있습니다. Focus를 쓰면 뚜껑 너머로 물건이 보이고, 그다음 손으로 뚜껑을 들어 올리면 됩니다. 총으로 쏴서 떼어낼 수도 있지만 소음 때문에 조용한 도둑질을 망칠 수 있습니다. 찾은 물건은 전당포에 파세요. Keys의 우편함과 주차된 차 트렁크에서도 물건을 찾았다는 제보가 있습니다."
+    },
+    "nl": {
+     "title": "Sommige toiletten verbergen drugs en sieraden onder het deksel",
+     "body": "Kijk bij een inbraak ook op het toilet: soms liggen er drugs of sieraden onder het deksel van de stortbak. Gebruik Focus om de buit door het deksel heen te zien en til het er dan met de hand af. Je kunt het er ook afschieten, maar het lawaai kan een stille overval verpesten. Verkoop je vondsten bij een pandjeshuis. Spelers melden ook buit in brievenbussen op de Keys en in kofferbakken van geparkeerde auto's."
+    },
+    "tr": {
+     "title": "Bazı tuvaletlerin kapağının altında uyuşturucu ve mücevher var",
+     "body": "Bir yeri soyarken tuvaletlere de bak: bazılarında rezervuar kapağının altında uyuşturucu veya mücevher var. Focus ile ganimeti kapağın içinden gör, sonra kapağı elinle kaldır. Kapağı ateş ederek de kırabilirsin ama gürültü sessiz bir soygunu bozabilir. Bulduklarını rehinci dükkânında sat. Oyuncular Keys'teki posta kutularında ve park hâlindeki arabaların bagajlarında da ganimet bulduklarını söylüyor."
+    },
+    "vi": {
+     "title": "Một số bồn cầu giấu ma túy và trang sức dưới nắp",
+     "body": "Khi đột nhập để trộm, hãy kiểm tra nhà vệ sinh: một số bồn cầu có ma túy hoặc trang sức dưới nắp két nước. Dùng Focus để nhìn thấy đồ xuyên qua nắp, rồi nhấc nắp bằng tay. Bạn cũng có thể bắn bay nắp, nhưng tiếng ồn có thể làm hỏng một vụ trộm êm thấm. Bán đồ tìm được ở tiệm cầm đồ. Người chơi còn cho biết có đồ trong hộp thư ở Keys và trong cốp xe đang đỗ."
+    },
+    "el": {
+     "title": "Κάποιες τουαλέτες κρύβουν ναρκωτικά και κοσμήματα κάτω από το καπάκι",
+     "body": "Όταν ληστεύεις ένα μέρος, έλεγξε και τις τουαλέτες: κάποιες έχουν ναρκωτικά ή κοσμήματα κάτω από το καπάκι του καζανιού. Με το Focus βλέπεις τα λάφυρα μέσα από το καπάκι και μετά το σηκώνεις με το χέρι. Μπορείς και να το πυροβολήσεις, αλλά ο θόρυβος μπορεί να χαλάσει μια αθόρυβη ληστεία. Πούλησε ό,τι βρεις σε ενεχυροδανειστήριο. Παίκτες αναφέρουν λάφυρα και σε γραμματοκιβώτια στα Keys και σε πορτμπαγκάζ παρκαρισμένων αυτοκινήτων."
+    },
+    "zh": {
+     "title": "有些馬桶水箱蓋下藏著毒品和珠寶",
+     "body": "闖空門時別忘了檢查廁所：有些馬桶的水箱蓋下藏著毒品或珠寶。使用 Focus 可以隔著蓋子看到東西，再用手掀開蓋子。也可以開槍把蓋子打掉，但槍聲可能會毀掉一次安靜的行竊。找到的東西可以拿去當鋪賣。玩家也回報，Keys 的信箱和停放車輛的後車廂裡同樣有戰利品。"
+    },
+    "th": {
+     "title": "โถส้วมบางที่ซ่อนยาและเครื่องประดับไว้ใต้ฝา",
+     "body": "เวลาเข้าไปขโมยของ ลองเช็กห้องน้ำด้วย โถส้วมบางที่มียาเสพติดหรือเครื่องประดับอยู่ใต้ฝาถังพักน้ำ ใช้ Focus เพื่อมองเห็นของผ่านฝา แล้วยกฝาออกด้วยมือ จะยิงฝาออกก็ได้ แต่เสียงอาจทำให้การขโมยแบบเงียบๆ พัง นำของที่เจอไปขายที่โรงรับจำนำ ผู้เล่นยังรายงานว่ามีของในตู้จดหมายแถบ Keys และในท้ายรถที่จอดอยู่ด้วย"
+    },
+    "id": {
+     "title": "Beberapa toilet menyembunyikan narkoba dan perhiasan di bawah tutupnya",
+     "body": "Periksa toilet saat merampok suatu tempat: beberapa menyimpan narkoba atau perhiasan di bawah tutup tangki airnya. Gunakan Focus untuk melihat isinya menembus tutup, lalu angkat tutupnya dengan tangan. Tutupnya juga bisa ditembak sampai lepas, tetapi suaranya bisa merusak perampokan yang senyap. Jual temuanmu di toko gadai. Pemain juga melaporkan barang di kotak surat di Keys dan di bagasi mobil yang diparkir."
+    }
+   }
+  },
+  {
+   "id": "find_starlet_motel_box",
+   "date": "2026-12-28",
+   "kind": "find",
+   "title": "Go back to the Starlet Motel after Chapter 2 for cash",
+   "body": "Spoiler for the end of Chapter 2. After the shootout the Starlet Motel is boarded up and full of police, and your old room stays closed. You can still sneak into the reception: jump over the desk, go into the office and break open the locked box for your rent money and some jewelry. The police leave later in the story, so it is easier to come back then.",
+   "source": "Insider Gaming and Game Rant",
+   "link": "https://insider-gaming.com/starlet-motel-gta-6/",
+   "pin": "L304",
+   "tr": {
+    "de": {
+     "title": "Nach Kapitel 2 lohnt sich die Rückkehr zum Starlet Motel",
+     "body": "Spoiler zum Ende von Kapitel 2. Nach der Schießerei ist das Starlet Motel vernagelt und voller Polizei, und euer altes Zimmer bleibt zu. In die Rezeption kannst du dich trotzdem schleichen: Spring über den Tresen, geh ins Büro und brich die verschlossene Kassette auf. Darin liegen euer Mietgeld und etwas Schmuck. Die Polizei zieht später in der Story ab, dann ist es einfacher."
+    },
+    "es": {
+     "title": "Vuelve al Starlet Motel tras el capítulo 2 a por dinero",
+     "body": "Spoiler del final del capítulo 2. Tras el tiroteo, el Starlet Motel queda tapiado y lleno de policías, y vuestra antigua habitación sigue cerrada. Aun así puedes colarte en la recepción: salta el mostrador, entra en la oficina y fuerza la caja cerrada para llevarte el dinero del alquiler y algunas joyas. La policía se va más adelante en la historia, así que entonces es más fácil volver."
+    },
+    "fr": {
+     "title": "Retourne au Starlet Motel après le chapitre 2 pour du cash",
+     "body": "Spoiler sur la fin du chapitre 2. Après la fusillade, le Starlet Motel est condamné et rempli de policiers, et votre ancienne chambre reste fermée. Tu peux quand même te glisser dans la réception : saute par-dessus le comptoir, entre dans le bureau et force la boîte verrouillée pour récupérer l'argent du loyer et quelques bijoux. La police part plus tard dans l'histoire, il est donc plus facile d'y revenir à ce moment-là."
+    },
+    "it": {
+     "title": "Torna allo Starlet Motel dopo il capitolo 2 per i contanti",
+     "body": "Spoiler sulla fine del capitolo 2. Dopo la sparatoria lo Starlet Motel è sbarrato e pieno di polizia, e la vostra vecchia stanza resta chiusa. Puoi comunque intrufolarti nella reception: salta il bancone, entra nell'ufficio e forza la cassetta chiusa per prendere i soldi dell'affitto e qualche gioiello. La polizia se ne va più avanti nella storia, quindi conviene tornare allora."
+    },
+    "pt": {
+     "title": "Volte ao Starlet Motel depois do Capítulo 2 para pegar dinheiro",
+     "body": "Spoiler do fim do Capítulo 2. Depois do tiroteio, o Starlet Motel fica lacrado e cheio de policiais, e o antigo quarto de vocês continua fechado. Mesmo assim dá para entrar escondido na recepção: pule o balcão, vá até o escritório e arrombe a caixa trancada para pegar o dinheiro do aluguel e algumas joias. A polícia vai embora mais adiante na história, então fica mais fácil voltar nessa hora."
+    },
+    "ru": {
+     "title": "Вернитесь в Starlet Motel после 2-й главы за деньгами",
+     "body": "Спойлер к концу 2-й главы. После перестрелки Starlet Motel заколочен и полон полиции, а ваш старый номер закрыт. Но пробраться на ресепшен всё ещё можно: перепрыгните через стойку, зайдите в кабинет и вскройте запертый ящик, там деньги за аренду и немного украшений. Позже по сюжету полиция уезжает, и вернуться становится проще."
+    },
+    "uk": {
+     "title": "Поверніться до Starlet Motel після 2-го розділу по гроші",
+     "body": "Спойлер до кінця 2-го розділу. Після перестрілки Starlet Motel забитий дошками й повний поліції, а ваш старий номер зачинений. Але прокрастися на рецепцію все ще можна: перестрибніть через стійку, зайдіть у кабінет і зламайте замкнену скриньку, там гроші за оренду й трохи прикрас. Пізніше за сюжетом поліція їде, і повернутися стає легше."
+    },
+    "pl": {
+     "title": "Wróć do Starlet Motel po rozdziale 2 po gotówkę",
+     "body": "Spoiler dotyczący końca rozdziału 2. Po strzelaninie Starlet Motel jest zabity deskami i pełen policji, a wasz stary pokój pozostaje zamknięty. Nadal możesz zakraść się do recepcji: przeskocz ladę, wejdź do biura i włam się do zamkniętej skrzynki po pieniądze z czynszu i trochę biżuterii. Policja odjeżdża w dalszej części fabuły, więc wtedy łatwiej tam wrócić."
+    },
+    "ja": {
+     "title": "チャプター2の後にStarlet Motelへ戻ると現金が手に入ります",
+     "body": "チャプター2の結末のネタバレがあります。銃撃戦の後、Starlet Motelは板でふさがれて警察だらけになり、元の部屋には入れません。それでも受付には忍び込めます。カウンターを飛び越えて事務所に入り、鍵のかかった箱をこじ開けると、払った家賃と宝石が手に入ります。ストーリーが進むと警察はいなくなるので、その頃に戻るほうが楽です。"
+    },
+    "ko": {
+     "title": "챕터 2 이후 Starlet Motel로 돌아가 현금을 챙기세요",
+     "body": "챕터 2 결말 스포일러가 있습니다. 총격전 이후 Starlet Motel은 판자로 막히고 경찰로 가득하며, 예전 방은 계속 닫혀 있습니다. 그래도 접수처에는 몰래 들어갈 수 있습니다. 카운터를 뛰어넘어 사무실로 들어간 뒤 잠긴 상자를 억지로 열면 냈던 방세와 보석을 얻습니다. 경찰은 스토리가 더 진행되면 떠나므로 그때 돌아가는 편이 쉽습니다."
+    },
+    "nl": {
+     "title": "Ga na hoofdstuk 2 terug naar het Starlet Motel voor geld",
+     "body": "Spoiler voor het einde van hoofdstuk 2. Na de schietpartij is het Starlet Motel dichtgetimmerd en vol politie, en jullie oude kamer blijft dicht. Je kunt nog wel de receptie in sluipen: spring over de balie, ga het kantoor in en breek het afgesloten kistje open voor jullie huurgeld en wat sieraden. Later in het verhaal vertrekt de politie, dus dan is teruggaan makkelijker."
+    },
+    "tr": {
+     "title": "2. Bölüm'den sonra para için Starlet Motel'e geri dön",
+     "body": "2. Bölüm'ün sonuyla ilgili spoiler içerir. Çatışmadan sonra Starlet Motel tahtalarla kapatılıyor ve polisle doluyor, eski odanız da kapalı kalıyor. Yine de resepsiyona gizlice girebilirsin: tezgâhın üzerinden atla, ofise gir ve kilitli kutuyu zorla açıp kira paranızı ve biraz mücevheri al. Polis hikâyenin ilerleyen kısmında gidiyor, o zaman dönmek daha kolay."
+    },
+    "vi": {
+     "title": "Quay lại Starlet Motel sau Chương 2 để lấy tiền",
+     "body": "Có tiết lộ đoạn kết Chương 2. Sau vụ đấu súng, Starlet Motel bị đóng ván và đầy cảnh sát, còn phòng cũ thì không vào được nữa. Bạn vẫn có thể lẻn vào quầy lễ tân: nhảy qua quầy, vào văn phòng và phá chiếc hộp khóa để lấy tiền thuê phòng cùng ít trang sức. Về sau trong cốt truyện cảnh sát sẽ rời đi, nên quay lại lúc đó sẽ dễ hơn."
+    },
+    "el": {
+     "title": "Γύρνα στο Starlet Motel μετά το Κεφάλαιο 2 για μετρητά",
+     "body": "Spoiler για το τέλος του Κεφαλαίου 2. Μετά το πιστολίδι το Starlet Motel είναι σφραγισμένο και γεμάτο αστυνομία, και το παλιό σας δωμάτιο μένει κλειστό. Μπορείς όμως να τρυπώσεις στη ρεσεψιόν: πήδα τον πάγκο, μπες στο γραφείο και σπάσε το κλειδωμένο κουτί για τα χρήματα του ενοικίου και μερικά κοσμήματα. Η αστυνομία φεύγει αργότερα στην ιστορία, οπότε τότε είναι πιο εύκολο να γυρίσεις."
+    },
+    "zh": {
+     "title": "第二章之後回 Starlet Motel 拿現金",
+     "body": "內含第二章結尾劇透。槍戰過後，Starlet Motel 被木板封住，到處都是警察，原本的房間也進不去了。不過還是可以溜進接待處：跳過櫃檯，走進辦公室，撬開上鎖的箱子，就能拿回房租和一些珠寶。劇情推進後警察會離開，到時候再回來會比較輕鬆。"
+    },
+    "th": {
+     "title": "กลับไป Starlet Motel หลังบทที่ 2 เพื่อเอาเงินสด",
+     "body": "มีสปอยล์ตอนจบบทที่ 2 หลังการยิงกัน Starlet Motel ถูกตอกไม้ปิดและเต็มไปด้วยตำรวจ ส่วนห้องเดิมเข้าไม่ได้อีก แต่ยังแอบเข้าไปที่แผนกต้อนรับได้ กระโดดข้ามเคาน์เตอร์ เข้าไปในห้องทำงาน แล้วงัดกล่องที่ล็อกไว้เพื่อเอาเงินค่าเช่ากับเครื่องประดับบางชิ้น เมื่อเนื้อเรื่องเดินหน้าไปอีกตำรวจจะออกไป ตอนนั้นกลับมาจะง่ายกว่า"
+    },
+    "id": {
+     "title": "Kembali ke Starlet Motel setelah Bab 2 untuk uang tunai",
+     "body": "Spoiler akhir Bab 2. Setelah baku tembak, Starlet Motel ditutup papan dan penuh polisi, dan kamar lama kalian tetap tertutup. Kamu masih bisa menyelinap ke resepsionis: lompati meja, masuk ke kantor, dan bobol kotak yang terkunci untuk mengambil uang sewa dan beberapa perhiasan. Polisi pergi di bagian cerita selanjutnya, jadi lebih mudah kembali saat itu."
+    }
+   }
+  },
   {
    "id": "find_consume_signs",
    "date": "2026-12-27",
