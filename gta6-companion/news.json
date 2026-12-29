@@ -1,6 +1,247 @@
 {
- "version": 16,
+ "version": 17,
  "items": [
+  {
+   "id": "find_splattered_vitello",
+   "date": "2026-12-29",
+   "kind": "find",
+   "title": "A paint-splattered house in Capri hides a supercar and a free mask",
+   "body": "Look for the house covered in paint on Vela Rota Drive, in the northwest of Capri. A matching Pegassi Splattered Vitello is usually parked in the driveway. You need the Key Cloner from Chapter 3 to steal it, and it has an alarm and a tracker. Go around the side to the patio by the pool: a free Half Respirator mask for Lucia lies on the workbench. An Aimie trading card is on the bed on the rear balcony.",
+   "source": "xGarbett on X, reported by PlayStation LifeStyle, ComingSoon and TechWiser",
+   "link": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
+   "pin": "L3628",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Ein Haus voller Farbkleckse in Capri versteckt einen Supersportwagen und eine Gratis-Maske",
+     "body": "Such am Vela Rota Drive im Nordwesten von Capri das Haus voller Farbkleckse. In der Einfahrt steht meist ein passender Pegassi Splattered Vitello. Zum Klauen brauchst du den Key Cloner aus Kapitel 3, und der Wagen hat Alarmanlage und Tracker. Geh seitlich ums Haus zur Terrasse am Pool: Auf der Werkbank liegt eine kostenlose Half-Respirator-Maske für Lucia. Auf dem Bett auf dem hinteren Balkon liegt eine Aimie-Sammelkarte."
+    },
+    "es": {
+     "title": "Una casa salpicada de pintura en Capri esconde un superdeportivo y una máscara gratis",
+     "body": "Busca la casa cubierta de pintura en Vela Rota Drive, al noroeste de Capri. En la entrada suele haber un Pegassi Splattered Vitello a juego. Para robarlo necesitas el Key Cloner del capítulo 3, y lleva alarma y rastreador. Rodea la casa hasta el patio de la piscina: en el banco de trabajo hay una máscara Half Respirator gratis para Lucia. En la cama del balcón trasero hay un cromo de Aimie."
+    },
+    "fr": {
+     "title": "Une maison couverte de peinture à Capri cache une supercar et un masque gratuit",
+     "body": "Cherche la maison couverte de peinture sur Vela Rota Drive, au nord-ouest de Capri. Une Pegassi Splattered Vitello assortie est généralement garée dans l'allée. Il te faut le Key Cloner du chapitre 3 pour la voler, et elle a une alarme et un traceur. Contourne la maison jusqu'à la terrasse près de la piscine : un masque Half Respirator gratuit pour Lucia est posé sur l'établi. Une carte à collectionner Aimie se trouve sur le lit du balcon arrière."
+    },
+    "it": {
+     "title": "Una casa coperta di vernice a Capri nasconde una supercar e una maschera gratis",
+     "body": "Cerca la casa coperta di vernice su Vela Rota Drive, nel nord-ovest di Capri. Nel vialetto di solito c'è una Pegassi Splattered Vitello abbinata. Per rubarla serve il Key Cloner del capitolo 3, e ha allarme e localizzatore. Gira attorno alla casa fino al patio vicino alla piscina: sul banco da lavoro c'è una maschera Half Respirator gratis per Lucia. Sul letto del balcone posteriore c'è una carta collezionabile di Aimie."
+    },
+    "pt": {
+     "title": "Uma casa coberta de tinta em Capri esconde um supercarro e uma máscara grátis",
+     "body": "Procure a casa coberta de tinta na Vela Rota Drive, no noroeste de Capri. Um Pegassi Splattered Vitello combinando costuma ficar na entrada da garagem. Para roubá-lo você precisa do Key Cloner do Capítulo 3, e ele tem alarme e rastreador. Dê a volta pela lateral até o pátio da piscina: há uma máscara Half Respirator grátis para a Lucia na bancada. Uma carta colecionável da Aimie está na cama da varanda dos fundos."
+    },
+    "ru": {
+     "title": "Забрызганный краской дом в Capri скрывает суперкар и бесплатную маску",
+     "body": "Найдите дом в пятнах краски на Vela Rota Drive, на северо-западе Capri. На подъездной дорожке обычно стоит Pegassi Splattered Vitello в той же раскраске. Чтобы угнать её, нужен Key Cloner из 3-й главы, а в машине есть сигнализация и трекер. Обойдите дом сбоку и выйдите к террасе у бассейна: на верстаке лежит бесплатная маска Half Respirator для Лусии. На кровати на заднем балконе лежит коллекционная карточка Aimie."
+    },
+    "uk": {
+     "title": "Заляпаний фарбою будинок у Capri ховає суперкар і безкоштовну маску",
+     "body": "Знайдіть будинок у плямах фарби на Vela Rota Drive, на північному заході Capri. На під'їзній доріжці зазвичай стоїть Pegassi Splattered Vitello в такому ж забарвленні. Щоб викрасти її, потрібен Key Cloner із 3-го розділу, а в машині є сигналізація й трекер. Обійдіть будинок збоку до тераси біля басейну: на верстаку лежить безкоштовна маска Half Respirator для Лусії. На ліжку на задньому балконі лежить колекційна картка Aimie."
+    },
+    "pl": {
+     "title": "Zachlapany farbą dom w Capri skrywa supersamochód i darmową maskę",
+     "body": "Znajdź dom cały w plamach farby przy Vela Rota Drive, w północno-zachodniej części Capri. Na podjeździe zwykle stoi pasujący Pegassi Splattered Vitello. Do kradzieży potrzebujesz Key Clonera z rozdziału 3, a auto ma alarm i lokalizator. Obejdź dom z boku i wejdź na taras przy basenie: na stole warsztatowym leży darmowa maska Half Respirator dla Lucii. Na łóżku na tylnym balkonie leży karta kolekcjonerska Aimie."
+    },
+    "ja": {
+     "title": "Capriのペンキまみれの家にスーパーカーと無料マスクが隠されている",
+     "body": "Capri北西部のVela Rota Driveで、ペンキだらけの家を探しましょう。私道にはたいてい、同じ柄のPegassi Splattered Vitelloが停まっています。盗むにはチャプター3で手に入るKey Clonerが必要で、アラームと追跡装置も付いています。家の横を回ってプール脇のテラスへ行くと、作業台にルシア用のHalf Respiratorマスクが無料で置いてあります。裏のバルコニーのベッドにはAimieのトレーディングカードがあります。"
+    },
+    "ko": {
+     "title": "Capri의 페인트 범벅 집에 슈퍼카와 무료 마스크가 숨어 있습니다",
+     "body": "Capri 북서쪽 Vela Rota Drive에서 페인트로 뒤덮인 집을 찾으세요. 진입로에는 보통 같은 무늬의 Pegassi Splattered Vitello가 주차되어 있습니다. 훔치려면 챕터 3에서 얻는 Key Cloner가 필요하고, 차에는 경보기와 추적기가 달려 있습니다. 집 옆으로 돌아 수영장 옆 테라스로 가면 작업대 위에 루시아용 Half Respirator 마스크가 무료로 놓여 있습니다. 뒤쪽 발코니 침대에는 Aimie 트레이딩 카드가 있습니다."
+    },
+    "nl": {
+     "title": "Een huis vol verfspatten in Capri verbergt een supercar en een gratis masker",
+     "body": "Zoek het huis vol verfspatten aan Vela Rota Drive, in het noordwesten van Capri. Op de oprit staat meestal een bijpassende Pegassi Splattered Vitello. Om hem te stelen heb je de Key Cloner uit hoofdstuk 3 nodig, en de auto heeft een alarm en een tracker. Loop om het huis heen naar het terras bij het zwembad: op de werkbank ligt een gratis Half Respirator-masker voor Lucia. Op het bed op het achterbalkon ligt een verzamelkaart van Aimie."
+    },
+    "tr": {
+     "title": "Capri'deki boya lekeli ev bir süper araba ve ücretsiz maske saklıyor",
+     "body": "Capri'nin kuzeybatısında, Vela Rota Drive üzerindeki boyayla kaplı evi bul. Garaj yolunda genellikle aynı desenli bir Pegassi Splattered Vitello durur. Çalmak için 3. Bölüm'deki Key Cloner gerekir; araçta alarm ve takip cihazı var. Evin yanından dolanıp havuz kenarındaki verandaya geç: çalışma tezgâhında Lucia için ücretsiz bir Half Respirator maskesi duruyor. Arka balkondaki yatağın üzerinde de bir Aimie koleksiyon kartı var."
+    },
+    "vi": {
+     "title": "Ngôi nhà vấy sơn ở Capri giấu một siêu xe và mặt nạ miễn phí",
+     "body": "Hãy tìm ngôi nhà phủ đầy sơn trên Vela Rota Drive, phía tây bắc Capri. Trên lối vào thường có một chiếc Pegassi Splattered Vitello cùng họa tiết. Muốn trộm xe, bạn cần Key Cloner từ Chương 3, và xe có báo động lẫn thiết bị theo dõi. Đi vòng bên hông nhà ra hiên cạnh hồ bơi: trên bàn thợ có mặt nạ Half Respirator miễn phí cho Lucia. Trên chiếc giường ở ban công sau có một thẻ sưu tập Aimie."
+    },
+    "el": {
+     "title": "Ένα σπίτι γεμάτο μπογιές στο Capri κρύβει ένα supercar και μια δωρεάν μάσκα",
+     "body": "Βρες το σπίτι που είναι γεμάτο μπογιές στη Vela Rota Drive, στα βορειοδυτικά του Capri. Στο δρομάκι είναι συνήθως παρκαρισμένη μια ασορτί Pegassi Splattered Vitello. Για να την κλέψεις χρειάζεσαι το Key Cloner από το Κεφάλαιο 3, και έχει συναγερμό και εντοπιστή. Κάνε τον γύρο από το πλάι ως τη βεράντα δίπλα στην πισίνα: στον πάγκο εργασίας υπάρχει μια δωρεάν μάσκα Half Respirator για τη Lucia. Στο κρεβάτι του πίσω μπαλκονιού υπάρχει μια συλλεκτική κάρτα Aimie."
+    },
+    "zh": {
+     "title": "Capri 一棟潑滿油漆的房子藏著超跑和免費面具",
+     "body": "到 Capri 西北部的 Vela Rota Drive，找那棟潑滿油漆的房子。車道上通常停著一輛同款塗裝的 Pegassi Splattered Vitello。要偷它需要第三章取得的 Key Cloner，而且車上有警報器和追蹤器。從側面繞到泳池旁的露台，工作台上有一個給 Lucia 的免費 Half Respirator 面具。後方陽台的床上還有一張 Aimie 收藏卡。"
+    },
+    "th": {
+     "title": "บ้านเปื้อนสีใน Capri ซ่อนซูเปอร์คาร์และหน้ากากฟรี",
+     "body": "มองหาบ้านที่เปื้อนสีทั้งหลังบนถนน Vela Rota Drive ทางตะวันตกเฉียงเหนือของ Capri บนทางเข้าบ้านมักมี Pegassi Splattered Vitello ลายเดียวกันจอดอยู่ จะขโมยได้ต้องมี Key Cloner จากบทที่ 3 และรถมีทั้งสัญญาณกันขโมยกับเครื่องติดตาม เดินอ้อมข้างบ้านไปที่ลานริมสระ บนโต๊ะช่างมีหน้ากาก Half Respirator ฟรีสำหรับ Lucia ส่วนบนเตียงที่ระเบียงด้านหลังมีการ์ดสะสม Aimie"
+    },
+    "id": {
+     "title": "Rumah penuh cipratan cat di Capri menyimpan supercar dan masker gratis",
+     "body": "Cari rumah yang penuh cipratan cat di Vela Rota Drive, di barat laut Capri. Di jalan masuknya biasanya terparkir Pegassi Splattered Vitello dengan motif yang sama. Untuk mencurinya kamu butuh Key Cloner dari Bab 3, dan mobil ini punya alarm serta pelacak. Lewat samping rumah, pergi ke teras dekat kolam renang: ada masker Half Respirator gratis untuk Lucia di meja kerja. Di ranjang balkon belakang ada kartu koleksi Aimie."
+    }
+   }
+  },
+  {
+   "id": "find_mermaid_display",
+   "date": "2026-12-29",
+   "kind": "find",
+   "title": "A mermaid in a tank unlocks two hidden tattoos",
+   "body": "Go to the storage buildings behind the Vice City Oceanarium on Catalan Key. Sneak past the guards and use the door propped open with a bucket. Scan the magazine on the floor next to the mermaid sign: it unlocks the Seductive Mermaid tattoo for Jason and Humanatee for Lucia. Then follow the black-light corridor to the glass tank and scan it with WAiNK too, because it counts as one of the curiosities for 100%.",
+   "source": "Game Rant and Gamer.org",
+   "link": "https://gamerant.com/gta-6-mermaid-location-humanatee-tattoo/",
+   "pin": "V0b31dca6",
+   "tr": {
+    "de": {
+     "title": "Eine Meerjungfrau im Glastank schaltet zwei versteckte Tattoos frei",
+     "body": "Geh zu den Lagergebäuden hinter dem Vice City Oceanarium auf Catalan Key. Schleich dich an den Wachen vorbei und nimm die Tür, die ein Eimer offen hält. Scanne das Magazin auf dem Boden neben dem Meerjungfrauen-Schild: Es schaltet das Tattoo Seductive Mermaid für Jason und Humanatee für Lucia frei. Folge dann dem Schwarzlicht-Gang zum Glastank und scanne auch ihn mit WAiNK, denn er zählt als eine der Kuriositäten für 100 %."
+    },
+    "es": {
+     "title": "Una sirena en un tanque desbloquea dos tatuajes ocultos",
+     "body": "Ve a los almacenes que hay detrás del Vice City Oceanarium, en Catalan Key. Esquiva a los guardias y entra por la puerta que un cubo mantiene abierta. Escanea la revista del suelo junto al cartel de la sirena: desbloquea el tatuaje Seductive Mermaid para Jason y Humanatee para Lucia. Luego sigue el pasillo de luz negra hasta el tanque de cristal y escanéalo también con WAiNK, porque cuenta como una de las curiosidades para el 100 %."
+    },
+    "fr": {
+     "title": "Une sirène dans un bassin débloque deux tatouages cachés",
+     "body": "Va aux entrepôts derrière le Vice City Oceanarium, sur Catalan Key. Évite les gardes et passe par la porte calée avec un seau. Scanne le magazine posé au sol à côté du panneau de sirène : il débloque le tatouage Seductive Mermaid pour Jason et Humanatee pour Lucia. Suis ensuite le couloir à lumière noire jusqu'au bassin vitré et scanne-le aussi avec WAiNK, car il compte parmi les curiosités pour les 100 %."
+    },
+    "it": {
+     "title": "Una sirena in una vasca sblocca due tatuaggi nascosti",
+     "body": "Vai ai magazzini dietro il Vice City Oceanarium, a Catalan Key. Evita le guardie ed entra dalla porta tenuta aperta da un secchio. Scansiona la rivista a terra accanto al cartello della sirena: sblocca il tatuaggio Seductive Mermaid per Jason e Humanatee per Lucia. Poi segui il corridoio a luce nera fino alla vasca di vetro e scansiona anche quella con WAiNK, perché conta tra le curiosità per il 100%."
+    },
+    "pt": {
+     "title": "Uma sereia em um tanque libera duas tatuagens escondidas",
+     "body": "Vá aos depósitos atrás do Vice City Oceanarium, em Catalan Key. Passe pelos guardas sem ser visto e use a porta que um balde mantém aberta. Escaneie a revista no chão, ao lado da placa de sereia: ela libera a tatuagem Seductive Mermaid para o Jason e Humanatee para a Lucia. Depois siga o corredor de luz negra até o tanque de vidro e escaneie-o também com o WAiNK, pois ele conta como uma das curiosidades para os 100%."
+    },
+    "ru": {
+     "title": "Русалка в аквариуме открывает две скрытые татуировки",
+     "body": "Идите к складам за Vice City Oceanarium на Catalan Key. Проскользните мимо охраны и войдите в дверь, подпёртую ведром. Отсканируйте журнал на полу рядом с вывеской с русалкой: он открывает татуировку Seductive Mermaid для Джейсона и Humanatee для Лусии. Затем пройдите по коридору с ультрафиолетом к стеклянному резервуару и тоже отсканируйте его через WAiNK: он входит в диковинки, нужные для 100%."
+    },
+    "uk": {
+     "title": "Русалка в акваріумі відкриває два приховані татуювання",
+     "body": "Ідіть до складів за Vice City Oceanarium на Catalan Key. Прослизніть повз охорону й зайдіть у двері, підперті відром. Відскануйте журнал на підлозі біля вивіски з русалкою: він відкриває татуювання Seductive Mermaid для Джейсона та Humanatee для Лусії. Потім пройдіть коридором з ультрафіолетом до скляного резервуара й теж відскануйте його через WAiNK, бо він входить до дивовиж, потрібних для 100%."
+    },
+    "pl": {
+     "title": "Syrena w akwarium odblokowuje dwa ukryte tatuaże",
+     "body": "Idź do magazynów za Vice City Oceanarium na Catalan Key. Omiń strażników i wejdź drzwiami podpartymi wiadrem. Zeskanuj magazyn leżący na podłodze obok znaku z syreną: odblokowuje tatuaż Seductive Mermaid dla Jasona i Humanatee dla Lucii. Potem przejdź korytarzem z ultrafioletem do szklanego zbiornika i też zeskanuj go aplikacją WAiNK, bo liczy się jako jedna z osobliwości do 100%."
+    },
+    "ja": {
+     "title": "水槽の人魚が隠しタトゥー2種を解放する",
+     "body": "Catalan KeyにあるVice City Oceanariumの裏手の倉庫へ向かいましょう。警備員をかわし、バケツで開いたままになっているドアから入ります。人魚の看板の横の床にある雑誌をスキャンすると、ジェイソン用のSeductive Mermaidとルシア用のHumanateeのタトゥーが解放されます。続いてブラックライトの通路を進み、ガラスの水槽もWAiNKでスキャンしましょう。100%達成に必要な珍品の一つです。"
+    },
+    "ko": {
+     "title": "수조 속 인어가 숨겨진 문신 두 개를 해금합니다",
+     "body": "Catalan Key에 있는 Vice City Oceanarium 뒤편 창고 건물로 가세요. 경비를 피해 양동이로 받쳐 열어 둔 문으로 들어갑니다. 인어 표지판 옆 바닥의 잡지를 스캔하면 제이슨용 Seductive Mermaid와 루시아용 Humanatee 문신이 해금됩니다. 그다음 블랙라이트 복도를 따라 유리 수조까지 가서 WAiNK로 수조도 스캔하세요. 100% 달성에 필요한 진기한 것 중 하나입니다."
+    },
+    "nl": {
+     "title": "Een zeemeermin in een tank ontgrendelt twee verborgen tattoos",
+     "body": "Ga naar de opslaggebouwen achter het Vice City Oceanarium op Catalan Key. Sluip langs de bewakers en neem de deur die met een emmer openstaat. Scan het tijdschrift op de grond naast het zeemeerminbord: het ontgrendelt de tattoo Seductive Mermaid voor Jason en Humanatee voor Lucia. Volg daarna de gang met blacklight naar de glazen tank en scan die ook met WAiNK, want hij telt als een van de curiositeiten voor 100%."
+    },
+    "tr": {
+     "title": "Tanktaki deniz kızı iki gizli dövmenin kilidini açıyor",
+     "body": "Catalan Key'deki Vice City Oceanarium'un arkasındaki depo binalarına git. Korumalara görünmeden geç ve kovayla açık tutulan kapıdan gir. Deniz kızı tabelasının yanında yerde duran dergiyi tara: Jason için Seductive Mermaid, Lucia için Humanatee dövmesini açar. Sonra siyah ışıklı koridordan cam tanka ilerle ve onu da WAiNK ile tara, çünkü %100 için gereken ilginçliklerden biri sayılıyor."
+    },
+    "vi": {
+     "title": "Nàng tiên cá trong bể mở khóa hai hình xăm ẩn",
+     "body": "Hãy đến khu nhà kho phía sau Vice City Oceanarium trên Catalan Key. Lẻn qua lính gác và vào bằng cánh cửa được chèn mở bằng một cái xô. Quét cuốn tạp chí trên sàn cạnh biển hiệu tiên cá: nó mở khóa hình xăm Seductive Mermaid cho Jason và Humanatee cho Lucia. Sau đó đi theo hành lang đèn cực tím đến bể kính và quét luôn bằng WAiNK, vì nó được tính là một trong các điều kỳ lạ cho mốc 100%."
+    },
+    "el": {
+     "title": "Μια γοργόνα σε δεξαμενή ξεκλειδώνει δύο κρυφά τατουάζ",
+     "body": "Πήγαινε στις αποθήκες πίσω από το Vice City Oceanarium στο Catalan Key. Πέρνα κρυφά από τους φρουρούς και μπες από την πόρτα που κρατά ανοιχτή ένας κουβάς. Σκάναρε το περιοδικό στο πάτωμα δίπλα στην πινακίδα με τη γοργόνα: ξεκλειδώνει το τατουάζ Seductive Mermaid για τον Jason και το Humanatee για τη Lucia. Μετά ακολούθησε τον διάδρομο με το μαύρο φως ως τη γυάλινη δεξαμενή και σκάναρέ την κι αυτή με το WAiNK, γιατί μετράει στα αξιοπερίεργα για το 100%."
+    },
+    "zh": {
+     "title": "水槽裡的美人魚可解鎖兩款隱藏刺青",
+     "body": "前往 Catalan Key 的 Vice City Oceanarium 後方倉庫。避開警衛，從那扇用水桶撐開的門進去。掃描美人魚標誌旁地上的雜誌，就能解鎖 Jason 的 Seductive Mermaid 和 Lucia 的 Humanatee 刺青。接著沿著黑光走廊走到玻璃水槽，也用 WAiNK 掃描它，因為它是 100% 完成度所需的奇物之一。"
+    },
+    "th": {
+     "title": "นางเงือกในตู้กระจกปลดล็อกรอยสักลับสองลาย",
+     "body": "ไปที่อาคารเก็บของด้านหลัง Vice City Oceanarium บน Catalan Key แอบผ่านยามแล้วเข้าทางประตูที่มีถังค้ำเปิดไว้ สแกนนิตยสารบนพื้นข้างป้ายนางเงือก จะปลดล็อกรอยสัก Seductive Mermaid ของ Jason และ Humanatee ของ Lucia จากนั้นเดินตามทางเดินไฟแบล็กไลต์ไปที่ตู้กระจก แล้วสแกนด้วย WAiNK ด้วย เพราะนับเป็นหนึ่งในสิ่งแปลกที่ต้องเก็บเพื่อให้ครบ 100%"
+    },
+    "id": {
+     "title": "Putri duyung di dalam tangki membuka dua tato tersembunyi",
+     "body": "Pergi ke gudang di belakang Vice City Oceanarium di Catalan Key. Menyelinaplah melewati penjaga dan masuk lewat pintu yang diganjal ember. Pindai majalah di lantai dekat papan bergambar putri duyung: tato Seductive Mermaid untuk Jason dan Humanatee untuk Lucia akan terbuka. Lalu ikuti lorong lampu UV ke tangki kaca dan pindai juga dengan WAiNK, karena termasuk salah satu keunikan untuk 100%."
+    }
+   }
+  },
+  {
+   "id": "find_wishing_well",
+   "date": "2026-12-29",
+   "kind": "find",
+   "title": "Make a wish as both Jason and Lucia at the Lovers' Lookout well",
+   "body": "The stone well stands at Lovers' Lookout, southwest of Mount Kalaga National Park. Bring Jason and Lucia, toss a coin as one of them, then switch and toss another as the other. A few in-game days later, check the private room of your safehouse next to the trading cards: a small handmade gift raises their Relationship Level. So far players have only confirmed it in the Chapter 5 apartment, so it may take a while. Scan the lookout with WAiNK while you are there.",
+   "source": "Game Rant, TechWiser and XboxPlay",
+   "link": "https://gamerant.com/gta-6-wishing-well-location-rewards/",
+   "pin": "V21011994",
+   "tr": {
+    "de": {
+     "title": "Wünsch dir am Brunnen am Lovers' Lookout etwas mit Jason und Lucia",
+     "body": "Der Steinbrunnen steht am Lovers' Lookout, südwestlich vom Mount Kalaga National Park. Bring Jason und Lucia mit, wirf mit einer Figur eine Münze hinein, wechsle dann und wirf mit der anderen noch eine. Schau ein paar Spieltage später im privaten Raum deines Verstecks neben den Sammelkarten nach: Ein kleines selbst gemachtes Geschenk erhöht ihre Beziehungsstufe. Bisher ist das nur in der Wohnung aus Kapitel 5 bestätigt, es kann also dauern. Scanne den Aussichtspunkt dabei gleich mit WAiNK."
+    },
+    "es": {
+     "title": "Pide un deseo con Jason y con Lucia en el pozo de Lovers' Lookout",
+     "body": "El pozo de piedra está en Lovers' Lookout, al suroeste de Mount Kalaga National Park. Lleva a Jason y a Lucia, lanza una moneda con uno, cambia de personaje y lanza otra con el otro. Unos días de juego después, mira en la habitación privada de tu piso franco, junto a los cromos: un pequeño regalo hecho a mano sube su nivel de relación. Por ahora solo se ha confirmado en el apartamento del capítulo 5, así que puede tardar. Aprovecha para escanear el mirador con WAiNK."
+    },
+    "fr": {
+     "title": "Fais un vœu avec Jason et Lucia au puits de Lovers' Lookout",
+     "body": "Le puits en pierre se trouve à Lovers' Lookout, au sud-ouest de Mount Kalaga National Park. Viens avec Jason et Lucia, lance une pièce avec l'un, puis change de personnage et lances-en une autre. Quelques jours de jeu plus tard, regarde dans la pièce privée de ta planque, à côté des cartes à collectionner : un petit cadeau fait main augmente leur niveau de relation. Pour l'instant, ce n'est confirmé que dans l'appartement du chapitre 5, donc cela peut prendre du temps. Profites-en pour scanner le belvédère avec WAiNK."
+    },
+    "it": {
+     "title": "Esprimi un desiderio con Jason e Lucia al pozzo di Lovers' Lookout",
+     "body": "Il pozzo di pietra si trova a Lovers' Lookout, a sud-ovest del Mount Kalaga National Park. Porta Jason e Lucia, lancia una moneta con uno dei due, poi cambia personaggio e lanciane un'altra. Qualche giorno di gioco dopo, controlla nella stanza privata del tuo rifugio, accanto alle carte collezionabili: un piccolo regalo fatto a mano aumenta il loro livello di relazione. Finora è confermato solo nell'appartamento del capitolo 5, quindi può volerci un po'. Già che ci sei, scansiona il belvedere con WAiNK."
+    },
+    "pt": {
+     "title": "Faça um pedido com Jason e Lucia no poço de Lovers' Lookout",
+     "body": "O poço de pedra fica em Lovers' Lookout, a sudoeste do Mount Kalaga National Park. Leve Jason e Lucia, jogue uma moeda com um deles, depois troque de personagem e jogue outra. Alguns dias de jogo depois, confira o quarto privado do seu esconderijo, ao lado das cartas colecionáveis: um pequeno presente feito à mão aumenta o nível de relacionamento dos dois. Até agora isso só foi confirmado no apartamento do Capítulo 5, então pode demorar. Aproveite para escanear o mirante com o WAiNK."
+    },
+    "ru": {
+     "title": "Загадайте желание за Джейсона и Лусию у колодца в Lovers' Lookout",
+     "body": "Каменный колодец стоит в Lovers' Lookout, к юго-западу от Mount Kalaga National Park. Приходите с Джейсоном и Лусией, бросьте монету одним персонажем, затем переключитесь и бросьте ещё одну вторым. Через несколько игровых дней загляните в личную комнату убежища, рядом с коллекционными карточками: небольшой самодельный подарок повышает уровень их отношений. Пока это подтвердили только в квартире из 5-й главы, так что ждать, возможно, придётся долго. Заодно отсканируйте смотровую площадку через WAiNK."
+    },
+    "uk": {
+     "title": "Загадайте бажання за Джейсона й Лусію біля колодязя в Lovers' Lookout",
+     "body": "Кам'яний колодязь стоїть у Lovers' Lookout, на південний захід від Mount Kalaga National Park. Приходьте з Джейсоном і Лусією, киньте монету одним персонажем, потім перемкніться й киньте ще одну другим. За кілька ігрових днів зазирніть до особистої кімнати сховища, біля колекційних карток: невеликий саморобний подарунок підвищує рівень їхніх стосунків. Поки що це підтвердили лише у квартирі з 5-го розділу, тож чекати, можливо, доведеться довго. Заразом відскануйте оглядовий майданчик через WAiNK."
+    },
+    "pl": {
+     "title": "Pomyśl życzenie jako Jason i Lucia przy studni w Lovers' Lookout",
+     "body": "Kamienna studnia stoi w Lovers' Lookout, na południowy zachód od Mount Kalaga National Park. Przyjdź z Jasonem i Lucią, wrzuć monetę jedną postacią, potem przełącz się i wrzuć drugą. Po kilku dniach w grze zajrzyj do prywatnego pokoju w kryjówce, obok kart kolekcjonerskich: mały ręcznie zrobiony prezent podnosi poziom ich relacji. Na razie potwierdzono to tylko w mieszkaniu z rozdziału 5, więc może to potrwać. Przy okazji zeskanuj punkt widokowy aplikacją WAiNK."
+    },
+    "ja": {
+     "title": "Lovers' Lookoutの井戸でジェイソンとルシア両方の願いをかけよう",
+     "body": "石造りの井戸はMount Kalaga National Parkの南西、Lovers' Lookoutにあります。ジェイソンとルシアの2人で行き、1人でコインを投げたら、キャラクターを切り替えてもう1枚投げましょう。ゲーム内で数日たったら、隠れ家の個室でトレーディングカードの隣を確認してください。手作りの小さな贈り物があり、2人の関係レベルが上がります。今のところ確認されているのはチャプター5のアパートだけなので、時間がかかるかもしれません。ついでに展望台をWAiNKでスキャンしておきましょう。"
+    },
+    "ko": {
+     "title": "Lovers' Lookout 우물에서 제이슨과 루시아 둘 다 소원을 빌어 보세요",
+     "body": "돌로 된 우물은 Mount Kalaga National Park 남서쪽 Lovers' Lookout에 있습니다. 제이슨과 루시아를 함께 데려가 한 명으로 동전을 던진 뒤, 캐릭터를 바꿔 한 번 더 던지세요. 게임 시간으로 며칠 뒤 은신처 개인 방의 트레이딩 카드 옆을 확인하면, 손으로 만든 작은 선물이 있고 두 사람의 관계 레벨이 오릅니다. 지금까지는 챕터 5 아파트에서만 확인되어 시간이 걸릴 수 있습니다. 간 김에 전망대도 WAiNK로 스캔하세요."
+    },
+    "nl": {
+     "title": "Doe als Jason en als Lucia een wens bij de put van Lovers' Lookout",
+     "body": "De stenen put staat bij Lovers' Lookout, ten zuidwesten van Mount Kalaga National Park. Neem Jason en Lucia mee, gooi met de een een munt, wissel dan en gooi er met de ander nog een. Kijk een paar speldagen later in de privékamer van je schuilplaats, naast de verzamelkaarten: een klein handgemaakt cadeau verhoogt hun relatieniveau. Tot nu toe is dit alleen bevestigd in het appartement uit hoofdstuk 5, dus het kan even duren. Scan het uitzichtpunt meteen met WAiNK."
+    },
+    "tr": {
+     "title": "Lovers' Lookout kuyusunda hem Jason hem Lucia ile dilek tut",
+     "body": "Taş kuyu, Mount Kalaga National Park'ın güneybatısındaki Lovers' Lookout'ta. Jason ve Lucia'yı birlikte götür, biriyle bozuk para at, sonra karakter değiştirip diğeriyle bir tane daha at. Birkaç oyun günü sonra sığınağının özel odasında, koleksiyon kartlarının yanına bak: el yapımı küçük bir hediye ilişki seviyelerini yükseltiyor. Şimdilik yalnızca 5. Bölüm'deki dairede doğrulandı, yani zaman alabilir. Oradayken seyir noktasını da WAiNK ile tara."
+    },
+    "vi": {
+     "title": "Hãy ước bằng cả Jason và Lucia tại giếng ở Lovers' Lookout",
+     "body": "Giếng đá nằm ở Lovers' Lookout, phía tây nam Mount Kalaga National Park. Đưa Jason và Lucia đến, tung đồng xu bằng một người, rồi đổi nhân vật và tung thêm một đồng nữa. Vài ngày trong game sau, hãy xem phòng riêng ở nơi ẩn náu, cạnh các thẻ sưu tập: một món quà nhỏ làm bằng tay sẽ tăng cấp độ quan hệ của họ. Đến nay điều này mới chỉ được xác nhận ở căn hộ trong Chương 5, nên có thể phải chờ khá lâu. Tiện thể hãy quét điểm ngắm cảnh bằng WAiNK."
+    },
+    "el": {
+     "title": "Κάνε μια ευχή και με τον Jason και με τη Lucia στο πηγάδι του Lovers' Lookout",
+     "body": "Το πέτρινο πηγάδι βρίσκεται στο Lovers' Lookout, νοτιοδυτικά του Mount Kalaga National Park. Πήγαινε με τον Jason και τη Lucia, ρίξε ένα κέρμα με τον έναν, μετά άλλαξε χαρακτήρα και ρίξε άλλο ένα. Λίγες μέρες αργότερα στο παιχνίδι, κοίτα στο ιδιωτικό δωμάτιο του κρησφύγετού σου, δίπλα στις συλλεκτικές κάρτες: ένα μικρό χειροποίητο δώρο ανεβάζει το επίπεδο της σχέσης τους. Ως τώρα έχει επιβεβαιωθεί μόνο στο διαμέρισμα του Κεφαλαίου 5, οπότε ίσως αργήσει. Όσο είσαι εκεί, σκάναρε το σημείο θέας με το WAiNK."
+    },
+    "zh": {
+     "title": "在 Lovers' Lookout 許願井，讓 Jason 和 Lucia 都許個願",
+     "body": "這口石井位於 Mount Kalaga National Park 西南方的 Lovers' Lookout。帶 Jason 和 Lucia 一起去，先用其中一人投一枚硬幣，再切換角色投另一枚。過幾個遊戲日後，到藏身處的私人房間，看看收藏卡旁邊：一份手工小禮物會提升兩人的關係等級。目前只在第五章的公寓確認過，所以可能要等一陣子。到了那裡，也順便用 WAiNK 掃描觀景點。"
+    },
+    "th": {
+     "title": "ขอพรด้วยทั้ง Jason และ Lucia ที่บ่อน้ำใน Lovers' Lookout",
+     "body": "บ่อน้ำหินอยู่ที่ Lovers' Lookout ทางตะวันตกเฉียงใต้ของ Mount Kalaga National Park พา Jason และ Lucia ไปด้วยกัน โยนเหรียญด้วยคนหนึ่ง แล้วสลับตัวละครไปโยนอีกเหรียญ ผ่านไปไม่กี่วันในเกม ให้ดูในห้องส่วนตัวของเซฟเฮาส์ ข้างการ์ดสะสม จะมีของขวัญทำมือชิ้นเล็กที่เพิ่มระดับความสัมพันธ์ของทั้งคู่ ตอนนี้ยืนยันได้เฉพาะในอพาร์ตเมนต์บทที่ 5 จึงอาจต้องรอนาน ระหว่างอยู่ที่นั่นอย่าลืมสแกนจุดชมวิวด้วย WAiNK"
+    },
+    "id": {
+     "title": "Ucapkan permohonan sebagai Jason dan Lucia di sumur Lovers' Lookout",
+     "body": "Sumur batu ini ada di Lovers' Lookout, di barat daya Mount Kalaga National Park. Ajak Jason dan Lucia, lempar koin dengan salah satunya, lalu ganti karakter dan lempar satu lagi. Beberapa hari dalam game kemudian, periksa ruang pribadi di tempat persembunyianmu, di sebelah kartu koleksi: hadiah kecil buatan tangan menaikkan level hubungan mereka. Sejauh ini baru terkonfirmasi di apartemen Bab 5, jadi mungkin butuh waktu. Sekalian pindai titik pandangnya dengan WAiNK."
+    }
+   }
+  },
   {
    "id": "find_1010_cheetah_again",
    "date": "2026-12-28",
