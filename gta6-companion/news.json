@@ -1,6 +1,247 @@
 {
- "version": 17,
+ "version": 18,
  "items": [
+  {
+   "id": "find_fireworks_truck",
+   "date": "2026-12-30",
+   "kind": "find",
+   "title": "Set off your own New Year fireworks in Key Lento",
+   "body": "A black truck full of fireworks is parked outside Ill-Eagle Fireworks in Key Lento, next to Chuck's Tackle & Shot. Break open the back doors, throw a Molotov at the boxes inside and back away. Do it out of sight, because witnesses can get you a wanted star. There is a second show on Mount Kalaga: knock down the jogger with the American flag on the cycling trail, carry the flag to the eagle's nest at the summit and choose Place. The jogger does not always appear, so it can take a few tries.",
+   "source": "Player finds, reported by GTA Playbook, Tpose Gaming and Zero1Gaming",
+   "link": "https://tposegaming.com/gta-6-fireworks/",
+   "pin": "G1131",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Zünde dein eigenes Neujahrsfeuerwerk in Key Lento",
+     "body": "Vor Ill-Eagle Fireworks in Key Lento, gleich neben Chuck's Tackle & Shot, parkt ein schwarzer Laster voller Feuerwerk. Brich die Hecktüren auf, wirf einen Molotow auf die Kisten und geh auf Abstand. Mach es ungesehen, denn Zeugen können dir einen Fahndungsstern einbringen. Eine zweite Show gibt es auf dem Mount Kalaga: Schlag auf dem Radweg den Jogger mit der US-Flagge nieder, trag die Flagge zum Adlernest am Gipfel und wähle Platzieren. Der Jogger taucht nicht immer auf, also brauchst du vielleicht mehrere Versuche."
+    },
+    "es": {
+     "title": "Lanza tus propios fuegos artificiales de Año Nuevo en Key Lento",
+     "body": "Frente a Ill-Eagle Fireworks, en Key Lento, junto a Chuck's Tackle & Shot, hay un camión negro lleno de fuegos artificiales. Fuerza las puertas traseras, lanza un cóctel molotov a las cajas y aléjate. Hazlo sin que te vean, porque los testigos pueden costarte una estrella de búsqueda. Hay otro espectáculo en Mount Kalaga: derriba al corredor con la bandera estadounidense en el sendero ciclista, lleva la bandera al nido de águila de la cima y elige Colocar. El corredor no siempre aparece, así que puede que necesites varios intentos."
+    },
+    "fr": {
+     "title": "Tire ton propre feu d'artifice du Nouvel An à Key Lento",
+     "body": "Un camion noir rempli de feux d'artifice est garé devant Ill-Eagle Fireworks à Key Lento, à côté de Chuck's Tackle & Shot. Force les portes arrière, lance un cocktail Molotov sur les caisses et recule. Fais-le à l'abri des regards, car des témoins peuvent te valoir une étoile de recherche. Un deuxième spectacle t'attend sur le Mount Kalaga : mets à terre le joggeur au drapeau américain sur la piste cyclable, porte le drapeau jusqu'au nid d'aigle au sommet et choisis Placer. Le joggeur n'apparaît pas toujours, il faut parfois plusieurs essais."
+    },
+    "it": {
+     "title": "Accendi i tuoi fuochi d'artificio di Capodanno a Key Lento",
+     "body": "Davanti a Ill-Eagle Fireworks a Key Lento, accanto a Chuck's Tackle & Shot, c'è un furgone nero pieno di fuochi d'artificio. Forza le porte posteriori, lancia una molotov sulle casse e allontanati. Fallo senza farti vedere, perché i testimoni possono costarti una stella di sospetto. C'è un secondo spettacolo sul Mount Kalaga: stendi il corridore con la bandiera americana sul sentiero ciclabile, porta la bandiera al nido d'aquila in cima e scegli Posiziona. Il corridore non compare sempre, quindi possono servire più tentativi."
+    },
+    "pt": {
+     "title": "Solte seus próprios fogos de Ano-Novo em Key Lento",
+     "body": "Em frente à Ill-Eagle Fireworks, em Key Lento, ao lado da Chuck's Tackle & Shot, fica um caminhão preto cheio de fogos de artifício. Arrombe as portas traseiras, jogue um molotov nas caixas e se afaste. Faça isso sem ninguém ver, porque testemunhas podem render uma estrela de procurado. Há um segundo show no Mount Kalaga: derrube o corredor com a bandeira americana na trilha de bicicleta, leve a bandeira até o ninho de águia no topo e escolha Colocar. O corredor nem sempre aparece, então pode levar algumas tentativas."
+    },
+    "ru": {
+     "title": "Устройте свой новогодний салют в Key Lento",
+     "body": "Возле магазина Ill-Eagle Fireworks в Key Lento, рядом с Chuck's Tackle & Shot, стоит чёрный грузовик с фейерверками. Взломайте задние двери, бросьте коктейль Молотова в ящики и отойдите. Делайте это без свидетелей, иначе можно получить звезду розыска. Второй салют ждёт на Mount Kalaga: сбейте с ног бегуна с американским флагом на велотропе, отнесите флаг к орлиному гнезду на вершине и выберите «Установить». Бегун появляется не всегда, так что может понадобиться несколько попыток."
+    },
+    "uk": {
+     "title": "Влаштуйте власний новорічний салют у Key Lento",
+     "body": "Біля магазину Ill-Eagle Fireworks у Key Lento, поруч із Chuck's Tackle & Shot, стоїть чорна вантажівка з феєрверками. Зламайте задні двері, киньте коктейль Молотова в ящики й відійдіть. Робіть це без свідків, інакше можна отримати зірку розшуку. Другий салют чекає на Mount Kalaga: збийте з ніг бігуна з американським прапором на велостежці, віднесіть прапор до орлиного гнізда на вершині й виберіть «Встановити». Бігун з'являється не завжди, тож може знадобитися кілька спроб."
+    },
+    "pl": {
+     "title": "Odpal własne noworoczne fajerwerki w Key Lento",
+     "body": "Przed Ill-Eagle Fireworks w Key Lento, obok Chuck's Tackle & Shot, stoi czarna ciężarówka pełna fajerwerków. Wyłam tylne drzwi, rzuć koktajl Mołotowa w skrzynie i się odsuń. Zrób to bez świadków, bo możesz dostać gwiazdkę pościgu. Drugi pokaz czeka na Mount Kalaga: na trasie rowerowej powal biegacza z amerykańską flagą, zanieś flagę do orlego gniazda na szczycie i wybierz Umieść. Biegacz nie zawsze się pojawia, więc może to wymagać kilku prób."
+    },
+    "ja": {
+     "title": "Key Lentoで自分だけの新年の花火を打ち上げよう",
+     "body": "Key LentoのIll-Eagle Fireworksの前、Chuck's Tackle & Shotの隣に、花火を満載した黒いトラックが停まっています。後ろのドアをこじ開け、中の箱に火炎瓶を投げて離れましょう。目撃者がいると手配度が付くことがあるので、人目のない時にどうぞ。Mount Kalagaでも花火が見られます。サイクリングトレイルでアメリカ国旗を持つジョガーを倒し、旗を山頂のワシの巣まで運んで「設置」を選びます。ジョガーは必ず現れるわけではないので、何度か試す必要があるかもしれません。"
+    },
+    "ko": {
+     "title": "Key Lento에서 나만의 새해 불꽃놀이를 터뜨려 보세요",
+     "body": "Key Lento의 Ill-Eagle Fireworks 앞, Chuck's Tackle & Shot 옆에 폭죽이 가득 실린 검은색 트럭이 서 있습니다. 뒷문을 뜯어내고 안쪽 상자에 화염병을 던진 뒤 물러나세요. 목격자가 있으면 수배 별이 붙을 수 있으니 눈에 띄지 않게 하세요. Mount Kalaga에서도 불꽃놀이를 볼 수 있습니다. 자전거 길에서 성조기를 든 조깅하는 사람을 쓰러뜨리고, 깃발을 정상의 독수리 둥지로 가져가 놓기를 선택하세요. 이 사람은 항상 나타나지는 않아서 여러 번 시도해야 할 수도 있습니다."
+    },
+    "nl": {
+     "title": "Steek je eigen nieuwjaarsvuurwerk af in Key Lento",
+     "body": "Voor Ill-Eagle Fireworks in Key Lento, naast Chuck's Tackle & Shot, staat een zwarte truck vol vuurwerk. Breek de achterdeuren open, gooi een molotov op de dozen en ga op afstand staan. Doe het ongezien, want getuigen kunnen je een opsporingsster opleveren. Op Mount Kalaga is een tweede show: sla op het fietspad de jogger met de Amerikaanse vlag neer, draag de vlag naar het arendsnest op de top en kies Plaatsen. De jogger verschijnt niet altijd, dus het kan een paar pogingen kosten."
+    },
+    "tr": {
+     "title": "Key Lento'da kendi yılbaşı havai fişeklerini patlat",
+     "body": "Key Lento'da Ill-Eagle Fireworks'ün önünde, Chuck's Tackle & Shot'ın yanında havai fişek dolu siyah bir kamyon duruyor. Arka kapıları zorla aç, içerideki kutulara molotof at ve uzaklaş. Kimse görmeden yap, çünkü tanıklar yüzünden aranma yıldızı alabilirsin. Mount Kalaga'da ikinci bir gösteri var: bisiklet yolunda Amerikan bayrağı taşıyan koşucuyu yere ser, bayrağı zirvedeki kartal yuvasına götür ve Yerleştir'i seç. Koşucu her zaman çıkmıyor, bu yüzden birkaç deneme gerekebilir."
+    },
+    "vi": {
+     "title": "Tự bắn pháo hoa mừng năm mới ở Key Lento",
+     "body": "Một chiếc xe tải đen chở đầy pháo hoa đậu trước Ill-Eagle Fireworks ở Key Lento, ngay cạnh Chuck's Tackle & Shot. Phá cửa sau, ném bom xăng vào các thùng bên trong rồi lùi ra xa. Hãy làm khi không ai nhìn thấy, vì nhân chứng có thể khiến bạn bị một sao truy nã. Trên Mount Kalaga còn một màn nữa: đánh ngã người chạy bộ cầm cờ Mỹ trên đường mòn xe đạp, mang lá cờ đến tổ đại bàng trên đỉnh và chọn Đặt. Người này không phải lúc nào cũng xuất hiện, nên có thể phải thử vài lần."
+    },
+    "el": {
+     "title": "Ρίξε τα δικά σου πρωτοχρονιάτικα πυροτεχνήματα στο Key Lento",
+     "body": "Έξω από το Ill-Eagle Fireworks στο Key Lento, δίπλα στο Chuck's Tackle & Shot, είναι παρκαρισμένο ένα μαύρο φορτηγό γεμάτο πυροτεχνήματα. Παραβίασε τις πίσω πόρτες, πέτα μια μολότοφ στα κουτιά και απομακρύνσου. Κάν' το χωρίς να σε δουν, γιατί οι μάρτυρες μπορεί να σου φέρουν ένα αστέρι καταζητούμενου. Υπάρχει και δεύτερο θέαμα στο Mount Kalaga: ρίξε κάτω τον δρομέα με την αμερικανική σημαία στο ποδηλατικό μονοπάτι, πήγαινε τη σημαία στη φωλιά του αετού στην κορυφή και διάλεξε Τοποθέτηση. Ο δρομέας δεν εμφανίζεται πάντα, οπότε ίσως χρειαστούν μερικές προσπάθειες."
+    },
+    "zh": {
+     "title": "在 Key Lento 施放你自己的新年煙火",
+     "body": "Key Lento 的 Ill-Eagle Fireworks 門前、Chuck's Tackle & Shot 旁邊停著一輛載滿煙火的黑色貨車。撬開後門,把汽油彈丟向裡面的箱子,然後退開。記得避開他人視線,被目擊可能會讓你多一顆通緝星。Mount Kalaga 還有另一場煙火:在自行車步道上打倒拿著美國國旗的慢跑者,把旗子帶到山頂的鷹巢,再選擇「放置」。慢跑者不一定每次都會出現,可能要多試幾次。"
+    },
+    "th": {
+     "title": "จุดพลุปีใหม่ของคุณเองที่ Key Lento",
+     "body": "มีรถบรรทุกสีดำที่เต็มไปด้วยพลุจอดอยู่หน้า Ill-Eagle Fireworks ใน Key Lento ข้างร้าน Chuck's Tackle & Shot งัดประตูหลัง ปาระเบิดขวดใส่กล่องข้างใน แล้วถอยออกมา ทำตอนไม่มีใครเห็น เพราะพยานอาจทำให้คุณติดดาวค่าหัว บน Mount Kalaga ยังมีพลุอีกชุด: ล้มนักวิ่งที่ถือธงชาติอเมริกันบนเส้นทางจักรยาน นำธงไปที่รังนกอินทรีบนยอดเขา แล้วเลือกวาง นักวิ่งคนนี้ไม่ได้โผล่มาทุกครั้ง จึงอาจต้องลองหลายรอบ"
+    },
+    "id": {
+     "title": "Nyalakan kembang api Tahun Barumu sendiri di Key Lento",
+     "body": "Sebuah truk hitam penuh kembang api terparkir di depan Ill-Eagle Fireworks di Key Lento, di sebelah Chuck's Tackle & Shot. Bobol pintu belakangnya, lempar molotov ke kotak-kotak di dalam, lalu menjauh. Lakukan tanpa terlihat, karena saksi bisa membuatmu mendapat bintang buronan. Ada pertunjukan kedua di Mount Kalaga: jatuhkan pelari yang membawa bendera Amerika di jalur sepeda, bawa benderanya ke sarang elang di puncak, lalu pilih Letakkan. Pelari itu tidak selalu muncul, jadi mungkin perlu beberapa kali coba."
+    }
+   }
+  },
+  {
+   "id": "find_safe_word_scene",
+   "date": "2026-12-30",
+   "kind": "find",
+   "title": "Chapter 3 hides a scene most players miss (spoiler)",
+   "body": "Spoiler for the Chapter 3 mission Safe Word. Once the safe is out of Gil Reynolds's mansion in Peacock Estates, the game tells you to escape. Turn around instead, drive back onto the property and run Gil over with the safe still dragging behind the truck. The mission carries on, but a later phone call changes: Nicole talks to his wife Cindy and hears that he is dead. The game never hints that you can do this.",
+   "source": "xGarbett on YouTube and X, reported by Dexerto",
+   "link": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
+   "pin": "V1d1d57f0",
+   "tr": {
+    "de": {
+     "title": "Kapitel 3 versteckt eine Szene, die fast alle verpassen (Spoiler)",
+     "body": "Spoiler zur Mission Safe Word in Kapitel 3. Sobald der Safe aus Gil Reynolds' Villa in Peacock Estates raus ist, sollst du fliehen. Dreh stattdessen um, fahr zurück aufs Grundstück und überfahre Gil, während der Safe noch hinter dem Truck schleift. Die Mission läuft weiter, aber ein späteres Telefonat ändert sich: Nicole spricht mit seiner Frau Cindy und erfährt, dass er tot ist. Das Spiel deutet nie an, dass das geht."
+    },
+    "es": {
+     "title": "El capítulo 3 esconde una escena que casi todos se pierden (spoiler)",
+     "body": "Spoiler de la misión Safe Word, del capítulo 3. Cuando la caja fuerte ya está fuera de la mansión de Gil Reynolds en Peacock Estates, el juego te pide que huyas. En vez de eso, da la vuelta, regresa a la propiedad y atropella a Gil con la caja aún a rastras de la camioneta. La misión sigue, pero cambia una llamada posterior: Nicole habla con su esposa Cindy y se entera de que ha muerto. El juego nunca insinúa que puedas hacerlo."
+    },
+    "fr": {
+     "title": "Le chapitre 3 cache une scène que presque tout le monde rate (spoiler)",
+     "body": "Spoiler sur la mission Safe Word du chapitre 3. Une fois le coffre sorti du manoir de Gil Reynolds à Peacock Estates, le jeu te dit de fuir. Fais plutôt demi-tour, reviens sur la propriété et écrase Gil avec le coffre toujours traîné derrière le pick-up. La mission continue, mais un appel change plus tard : Nicole parle à sa femme Cindy et apprend sa mort. Le jeu ne laisse jamais deviner que c'est possible."
+    },
+    "it": {
+     "title": "Il capitolo 3 nasconde una scena che quasi tutti si perdono (spoiler)",
+     "body": "Spoiler sulla missione Safe Word del capitolo 3. Quando la cassaforte è fuori dalla villa di Gil Reynolds a Peacock Estates, il gioco ti dice di scappare. Invece torna indietro, rientra nella proprietà e investi Gil con la cassaforte ancora trascinata dal pick-up. La missione continua, ma più avanti cambia una telefonata: Nicole parla con sua moglie Cindy e scopre che è morto. Il gioco non fa mai capire che si può fare."
+    },
+    "pt": {
+     "title": "O capítulo 3 esconde uma cena que quase todo mundo perde (spoiler)",
+     "body": "Spoiler da missão Safe Word, do capítulo 3. Quando o cofre já está fora da mansão de Gil Reynolds em Peacock Estates, o jogo manda você fugir. Em vez disso, dê meia-volta, volte para a propriedade e atropele Gil com o cofre ainda arrastando atrás da picape. A missão continua, mas uma ligação muda mais tarde: Nicole fala com a esposa dele, Cindy, e descobre que ele morreu. O jogo nunca dá a entender que isso é possível."
+    },
+    "ru": {
+     "title": "В главе 3 спрятана сцена, которую почти все пропускают (спойлер)",
+     "body": "Спойлер к миссии Safe Word из главы 3. Когда сейф уже вытащен из особняка Гила Рейнольдса в Peacock Estates, игра велит уезжать. Вместо этого развернитесь, вернитесь на участок и сбейте Гила, пока сейф ещё волочится за пикапом. Миссия продолжится, но позже изменится телефонный звонок: Николь говорит с его женой Синди и узнаёт, что он мёртв. Игра нигде не намекает, что так можно."
+    },
+    "uk": {
+     "title": "У розділі 3 схована сцена, яку майже всі пропускають (спойлер)",
+     "body": "Спойлер до місії Safe Word із розділу 3. Коли сейф уже витягнуто з маєтку Гіла Рейнольдса в Peacock Estates, гра каже тікати. Натомість розверніться, поверніться на ділянку й збийте Гіла, поки сейф іще волочиться за пікапом. Місія триватиме, але згодом зміниться телефонна розмова: Ніколь говорить з його дружиною Сінді й дізнається, що він мертвий. Гра ніде не натякає, що так можна."
+    },
+    "pl": {
+     "title": "Rozdział 3 kryje scenę, którą prawie wszyscy przegapiają (spoiler)",
+     "body": "Spoiler z misji Safe Word w rozdziale 3. Gdy sejf jest już poza rezydencją Gila Reynoldsa w Peacock Estates, gra każe uciekać. Zamiast tego zawróć, wjedź z powrotem na posesję i przejedź Gila, wciąż ciągnąc sejf za pickupem. Misja toczy się dalej, ale później zmienia się rozmowa telefoniczna: Nicole rozmawia z jego żoną Cindy i dowiaduje się, że on nie żyje. Gra nigdzie nie podpowiada, że tak można."
+    },
+    "ja": {
+     "title": "チャプター3にはほとんどの人が見逃すシーンがある(ネタバレ)",
+     "body": "チャプター3のミッション「Safe Word」のネタバレです。Peacock EstatesにあるGil Reynoldsの豪邸から金庫を引き出すと、逃げるよう指示されます。そこで引き返して敷地に戻り、金庫をトラックで引きずったままGilをひいてみましょう。ミッションはそのまま続きますが、後の電話の内容が変わり、Nicoleが彼の妻Cindyと話して彼の死を知ります。ゲーム内にヒントは一切ありません。"
+    },
+    "ko": {
+     "title": "챕터 3에는 대부분이 놓치는 장면이 있습니다 (스포일러)",
+     "body": "챕터 3 미션 Safe Word의 스포일러입니다. Peacock Estates에 있는 Gil Reynolds의 저택에서 금고를 끌어내면 도망치라는 지시가 나옵니다. 대신 차를 돌려 저택으로 돌아가, 금고를 트럭 뒤에 매단 채 Gil을 치어 보세요. 미션은 계속되지만 나중의 전화 통화가 달라집니다. Nicole이 그의 아내 Cindy와 통화하다가 그가 죽었다는 소식을 듣습니다. 게임은 이런 선택이 가능하다는 힌트를 전혀 주지 않습니다."
+    },
+    "nl": {
+     "title": "Hoofdstuk 3 verbergt een scène die bijna iedereen mist (spoiler)",
+     "body": "Spoiler voor de missie Safe Word in hoofdstuk 3. Zodra de kluis uit de villa van Gil Reynolds in Peacock Estates is, moet je vluchten. Keer in plaats daarvan om, rijd terug het terrein op en rijd Gil omver terwijl de kluis nog achter de truck sleept. De missie gaat door, maar een later telefoongesprek verandert: Nicole praat met zijn vrouw Cindy en hoort dat hij dood is. Het spel laat nergens merken dat dit kan."
+    },
+    "tr": {
+     "title": "Bölüm 3'te çoğu oyuncunun kaçırdığı bir sahne var (spoiler)",
+     "body": "Bölüm 3'teki Safe Word görevi için spoiler. Kasa, Gil Reynolds'ın Peacock Estates'teki malikânesinden çıkınca oyun kaçmanı söylüyor. Bunun yerine geri dön, araziye gir ve kasa hâlâ kamyonetin arkasında sürüklenirken Gil'i ez. Görev devam ediyor ama sonraki bir telefon konuşması değişiyor: Nicole, karısı Cindy ile konuşurken onun öldüğünü öğreniyor. Oyun bunun mümkün olduğuna dair hiçbir ipucu vermiyor."
+    },
+    "vi": {
+     "title": "Chương 3 giấu một cảnh mà hầu hết người chơi bỏ lỡ (tiết lộ nội dung)",
+     "body": "Tiết lộ nội dung nhiệm vụ Safe Word ở chương 3. Khi két sắt đã ra khỏi dinh thự của Gil Reynolds ở Peacock Estates, trò chơi bảo bạn tẩu thoát. Thay vào đó, hãy quay xe trở lại khuôn viên và tông Gil trong khi két vẫn bị kéo lê sau xe. Nhiệm vụ vẫn tiếp tục, nhưng một cuộc gọi sau đó sẽ khác: Nicole nói chuyện với vợ ông ta là Cindy và biết tin ông ta đã chết. Trò chơi không hề gợi ý rằng bạn có thể làm vậy."
+    },
+    "el": {
+     "title": "Το κεφάλαιο 3 κρύβει μια σκηνή που χάνουν σχεδόν όλοι (spoiler)",
+     "body": "Spoiler για την αποστολή Safe Word στο κεφάλαιο 3. Μόλις βγει το χρηματοκιβώτιο από την έπαυλη του Gil Reynolds στο Peacock Estates, το παιχνίδι σου λέει να ξεφύγεις. Αντί γι' αυτό, κάνε στροφή, γύρνα στο κτήμα και πάτησε τον Gil με το χρηματοκιβώτιο να σέρνεται ακόμα πίσω από το φορτηγάκι. Η αποστολή συνεχίζεται, αλλά αλλάζει ένα μετέπειτα τηλεφώνημα: η Nicole μιλά με τη γυναίκα του, τη Cindy, και μαθαίνει ότι είναι νεκρός. Το παιχνίδι δεν αφήνει ποτέ να εννοηθεί ότι γίνεται."
+    },
+    "zh": {
+     "title": "第 3 章藏著一段多數玩家錯過的劇情(劇透)",
+     "body": "以下是第 3 章任務 Safe Word 的劇透。把保險箱從 Gil Reynolds 在 Peacock Estates 的豪宅拖出來後,遊戲會叫你逃走。這時改為掉頭開回宅邸,趁保險箱還拖在卡車後面時把 Gil 撞倒。任務會繼續進行,但之後的一通電話會改變:Nicole 會和他的妻子 Cindy 通話,並得知他已經死了。遊戲完全沒有提示你可以這麼做。"
+    },
+    "th": {
+     "title": "บทที่ 3 ซ่อนฉากที่ผู้เล่นส่วนใหญ่พลาด (สปอยล์)",
+     "body": "สปอยล์ภารกิจ Safe Word ในบทที่ 3 เมื่อลากตู้เซฟออกจากคฤหาสน์ของ Gil Reynolds ใน Peacock Estates แล้ว เกมจะบอกให้หนี ให้เลี้ยวกลับเข้าไปในบ้านแทน แล้วขับรถชน Gil ขณะที่ตู้เซฟยังลากอยู่ท้ายรถ ภารกิจจะดำเนินต่อ แต่สายโทรศัพท์หลังจากนั้นจะเปลี่ยนไป: Nicole คุยกับ Cindy ภรรยาของเขา และได้รู้ว่าเขาตายแล้ว เกมไม่เคยบอกใบ้เลยว่าทำแบบนี้ได้"
+    },
+    "id": {
+     "title": "Bab 3 menyembunyikan adegan yang dilewatkan kebanyakan pemain (spoiler)",
+     "body": "Spoiler untuk misi Safe Word di Bab 3. Setelah brankas keluar dari rumah mewah Gil Reynolds di Peacock Estates, game menyuruhmu kabur. Sebagai gantinya, putar balik, kembali ke halaman rumah, dan tabrak Gil saat brankas masih terseret di belakang truk. Misi tetap berlanjut, tetapi sebuah panggilan telepon setelahnya berubah: Nicole berbicara dengan istrinya, Cindy, dan mendengar bahwa ia sudah mati. Game tidak pernah memberi petunjuk bahwa ini bisa dilakukan."
+    }
+   }
+  },
+  {
+   "id": "find_spy_vessel_pistol",
+   "date": "2026-12-30",
+   "kind": "find",
+   "title": "A wrecked spy boat hides a free silenced pistol",
+   "body": "The Derelict Spy Vessel lies at the southern tip of the long island in the Permit Keys, just east of Southwind. Climb onto the wreck, drop down to the open deck and open the small wooden hatch. Inside are the Assassin Nipper .38, a pistol with a built-in silencer, and a note to an Agent Trogon. You can get it from Chapter 1 and need no mission for it. The wreck is also a WAiNK Curiosity, so scan it while you are there.",
+   "source": "Player find, reported by Player.One and Beebom",
+   "link": "https://www.player.one/gta-6-has-secret-silenced-pistol-you-can-get-free-exact-location-how-unlock-it-164950",
+   "pin": "G1990",
+   "tr": {
+    "de": {
+     "title": "Ein Spionageboot-Wrack versteckt eine kostenlose Schalldämpferpistole",
+     "body": "Das Derelict Spy Vessel liegt an der Südspitze der langen Insel in den Permit Keys, gleich östlich von Southwind. Kletter auf das Wrack, spring aufs offene Deck und öffne die kleine Holzluke. Darin liegen die Assassin Nipper .38, eine Pistole mit eingebautem Schalldämpfer, und eine Notiz an einen Agent Trogon. Du bekommst sie ab Kapitel 1, ganz ohne Mission. Das Wrack ist auch eine WAiNK-Kuriosität, also scann es gleich mit."
+    },
+    "es": {
+     "title": "Un barco espía naufragado esconde una pistola con silenciador gratis",
+     "body": "El Derelict Spy Vessel está en la punta sur de la isla larga de los Permit Keys, justo al este de Southwind. Súbete al pecio, baja a la cubierta abierta y abre la pequeña trampilla de madera. Dentro están la Assassin Nipper .38, una pistola con silenciador integrado, y una nota para un tal Agent Trogon. Puedes conseguirla desde el capítulo 1 y sin ninguna misión. El pecio también es una curiosidad de WAiNK, así que escanéalo ya que estás ahí."
+    },
+    "fr": {
+     "title": "Une épave de bateau espion cache un pistolet silencieux gratuit",
+     "body": "Le Derelict Spy Vessel se trouve à la pointe sud de la longue île des Permit Keys, juste à l'est de Southwind. Grimpe sur l'épave, descends sur le pont ouvert et ouvre la petite trappe en bois. Elle contient l'Assassin Nipper .38, un pistolet avec silencieux intégré, et un mot adressé à un certain Agent Trogon. Tu peux l'avoir dès le chapitre 1, sans aucune mission. L'épave est aussi une curiosité WAiNK, alors scanne-la au passage."
+    },
+    "it": {
+     "title": "Il relitto di una barca spia nasconde una pistola silenziata gratis",
+     "body": "Il Derelict Spy Vessel si trova sulla punta sud dell'isola lunga delle Permit Keys, appena a est di Southwind. Sali sul relitto, scendi sul ponte aperto e apri la piccola botola di legno. Dentro ci sono l'Assassin Nipper .38, una pistola con silenziatore integrato, e un biglietto per un certo Agent Trogon. Puoi prenderla dal capitolo 1, senza nessuna missione. Il relitto è anche una curiosità WAiNK, quindi scansionalo già che ci sei."
+    },
+    "pt": {
+     "title": "Um barco espião naufragado esconde uma pistola silenciada grátis",
+     "body": "O Derelict Spy Vessel fica na ponta sul da ilha comprida das Permit Keys, logo a leste de Southwind. Suba no barco, desça para o convés aberto e abra a pequena escotilha de madeira. Dentro estão a Assassin Nipper .38, uma pistola com silenciador embutido, e um bilhete para um tal Agent Trogon. Dá para pegar desde o capítulo 1, sem nenhuma missão. O barco também é uma curiosidade do WAiNK, então aproveite para escanear."
+    },
+    "ru": {
+     "title": "На разбитом шпионском судне спрятан бесплатный пистолет с глушителем",
+     "body": "Derelict Spy Vessel лежит на южном конце длинного острова в Permit Keys, чуть восточнее Southwind. Заберитесь на обломки, спуститесь на открытую палубу и откройте маленький деревянный люк. Внутри лежат Assassin Nipper .38, пистолет со встроенным глушителем, и записка для некоего Agent Trogon. Забрать его можно с главы 1, миссии для этого не нужны. Судно также входит в диковинки WAiNK, так что заодно отсканируйте его."
+    },
+    "uk": {
+     "title": "На розбитому шпигунському судні схований безкоштовний пістолет із глушником",
+     "body": "Derelict Spy Vessel лежить на південному кінці довгого острова в Permit Keys, трохи на схід від Southwind. Залізьте на уламки, спустіться на відкриту палубу й відчиніть маленький дерев'яний люк. Усередині лежать Assassin Nipper .38, пістолет із вбудованим глушником, і записка для такого собі Agent Trogon. Забрати його можна з розділу 1, місії для цього не потрібні. Судно також є дивовижею WAiNK, тож заразом відскануйте його."
+    },
+    "pl": {
+     "title": "Wrak łodzi szpiegowskiej kryje darmowy pistolet z tłumikiem",
+     "body": "Derelict Spy Vessel leży na południowym krańcu długiej wyspy w Permit Keys, tuż na wschód od Southwind. Wejdź na wrak, zeskocz na otwarty pokład i otwórz mały drewniany właz. W środku są Assassin Nipper .38, pistolet z wbudowanym tłumikiem, i notatka do niejakiego Agent Trogon. Możesz go zdobyć od rozdziału 1, bez żadnej misji. Wrak to też osobliwość WAiNK, więc przy okazji go zeskanuj."
+    },
+    "ja": {
+     "title": "難破したスパイ船に無料のサイレンサー付きピストル",
+     "body": "Derelict Spy VesselはSouthwindのすぐ東、Permit Keysの細長い島の南端にあります。難破船に登り、開けた甲板に降りて、小さな木製ハッチを開けましょう。中にはサイレンサー内蔵のピストルAssassin Nipper .38と、Agent Trogon宛てのメモがあります。チャプター1から入手でき、ミッションは不要です。この船はWAiNKの珍スポットでもあるので、ついでにスキャンしておきましょう。"
+    },
+    "ko": {
+     "title": "난파된 첩보선에 무료 소음 권총이 숨어 있습니다",
+     "body": "Derelict Spy Vessel은 Southwind 바로 동쪽, Permit Keys의 긴 섬 남쪽 끝에 있습니다. 난파선에 올라가 열린 갑판으로 내려간 뒤 작은 나무 해치를 여세요. 안에는 소음기가 내장된 권총 Assassin Nipper .38과 Agent Trogon에게 보내는 쪽지가 있습니다. 챕터 1부터 미션 없이 얻을 수 있습니다. 이 난파선은 WAiNK 진기한 볼거리이기도 하니 간 김에 스캔하세요."
+    },
+    "nl": {
+     "title": "In een gestrande spionageboot ligt een gratis pistool met demper",
+     "body": "De Derelict Spy Vessel ligt op de zuidpunt van het lange eiland in de Permit Keys, net ten oosten van Southwind. Klim op het wrak, spring op het open dek en open het kleine houten luik. Daarin liggen de Assassin Nipper .38, een pistool met ingebouwde demper, en een briefje aan ene Agent Trogon. Je kunt hem vanaf hoofdstuk 1 pakken, zonder missie. Het wrak is ook een WAiNK-curiositeit, dus scan het meteen even."
+    },
+    "tr": {
+     "title": "Batık bir casus teknesinde bedava susturuculu tabanca var",
+     "body": "Derelict Spy Vessel, Southwind'in hemen doğusunda, Permit Keys'teki uzun adanın güney ucunda. Enkaza tırman, açık güverteye in ve küçük ahşap kapağı aç. İçinde dahili susturuculu bir tabanca olan Assassin Nipper .38 ve Agent Trogon'a yazılmış bir not var. Bölüm 1'den itibaren, hiçbir görev gerekmeden alabilirsin. Enkaz aynı zamanda bir WAiNK ilginçliği, gitmişken onu da tara."
+    },
+    "vi": {
+     "title": "Xác tàu gián điệp giấu khẩu súng lục giảm thanh miễn phí",
+     "body": "Derelict Spy Vessel nằm ở mũi phía nam của hòn đảo dài trong Permit Keys, ngay phía đông Southwind. Trèo lên xác tàu, nhảy xuống boong trống và mở cửa hầm gỗ nhỏ. Bên trong có Assassin Nipper .38, khẩu súng lục gắn sẵn giảm thanh, và một mẩu giấy gửi Agent Trogon. Bạn có thể lấy từ chương 1 mà không cần làm nhiệm vụ nào. Xác tàu cũng là một điểm kỳ lạ của WAiNK, nên tiện thể hãy quét luôn."
+    },
+    "el": {
+     "title": "Ένα ναυαγισμένο κατασκοπευτικό σκάφος κρύβει δωρεάν πιστόλι με σιγαστήρα",
+     "body": "Το Derelict Spy Vessel βρίσκεται στη νότια άκρη του μακρόστενου νησιού στα Permit Keys, αμέσως ανατολικά του Southwind. Ανέβα στο ναυάγιο, πήδα στο ανοιχτό κατάστρωμα και άνοιξε τη μικρή ξύλινη καταπακτή. Μέσα είναι το Assassin Nipper .38, ένα πιστόλι με ενσωματωμένο σιγαστήρα, και ένα σημείωμα προς κάποιον Agent Trogon. Μπορείς να το πάρεις από το κεφάλαιο 1, χωρίς καμία αποστολή. Το ναυάγιο είναι και αξιοπερίεργο του WAiNK, οπότε σκάναρέ το αφού είσαι εκεί."
+    },
+    "zh": {
+     "title": "失事的間諜船裡藏著一把免費的消音手槍",
+     "body": "Derelict Spy Vessel 位於 Permit Keys 長島的最南端,就在 Southwind 東邊。爬上殘骸,跳到露天甲板,打開小木艙口。裡面有內建消音器的手槍 Assassin Nipper .38,還有一張寫給 Agent Trogon 的紙條。從第 1 章就能拿到,不需要任何任務。這艘殘骸也是 WAiNK 奇景,順便掃描一下吧。"
+    },
+    "th": {
+     "title": "ซากเรือสายลับซ่อนปืนพกเก็บเสียงฟรี",
+     "body": "Derelict Spy Vessel อยู่ที่ปลายด้านใต้ของเกาะยาวใน Permit Keys ทางตะวันออกของ Southwind เพียงนิดเดียว ปีนขึ้นซากเรือ ลงไปที่ดาดฟ้าเปิด แล้วเปิดฝาไม้เล็ก ๆ ข้างในมี Assassin Nipper .38 ปืนพกที่มีที่เก็บเสียงในตัว และโน้ตถึง Agent Trogon เก็บได้ตั้งแต่บทที่ 1 โดยไม่ต้องทำภารกิจ ซากเรือนี้ยังเป็นของแปลกใน WAiNK ด้วย ไปถึงแล้วก็สแกนไว้เลย"
+    },
+    "id": {
+     "title": "Bangkai kapal mata-mata menyimpan pistol berperedam gratis",
+     "body": "Derelict Spy Vessel berada di ujung selatan pulau panjang di Permit Keys, tepat di timur Southwind. Naiki bangkai kapal itu, turun ke dek terbuka, lalu buka palka kayu kecil. Di dalamnya ada Assassin Nipper .38, pistol dengan peredam bawaan, dan catatan untuk Agent Trogon. Kamu bisa mengambilnya sejak Bab 1 tanpa misi apa pun. Bangkai kapal ini juga termasuk keunikan WAiNK, jadi sekalian pindai saja."
+    }
+   }
+  },
   {
    "id": "find_splattered_vitello",
    "date": "2026-12-29",
