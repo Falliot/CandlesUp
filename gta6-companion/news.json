@@ -1,6 +1,247 @@
 {
- "version": 18,
+ "version": 19,
  "items": [
+  {
+   "id": "find_capri_cpd_shotgun",
+   "date": "2026-12-31",
+   "kind": "find",
+   "title": "Get arrested in Capri to win a unique shotgun",
+   "body": "Go to Beacon Circle in the middle of Capri and talk back to a police officer until you are arrested. Don't run or fight. Instead of the usual Busted screen, the hidden mission By Invitation Only starts. Break out, and outside take the CPD Moreland 850 from the police car with the open trunk. It is a separate pickup from your own gear. If you missed it, look by a chair on the patio behind the same house. Guides disagree on whether you need to reach Chapter 3 first.",
+   "source": "Player finds, reported by GameRant and PowerPyx",
+   "link": "https://gamerant.com/gta-6-capri-arrest-cpd-moreland-850-how-get/",
+   "pin": "L1606",
+   "push": true,
+   "tr": {
+    "de": {
+     "title": "Lass dich in Capri verhaften und hol dir eine einzigartige Schrotflinte",
+     "body": "Geh zum Beacon Circle mitten in Capri und gib einem Polizisten so lange Widerworte, bis er dich verhaftet. Nicht weglaufen, nicht kämpfen. Statt des üblichen Busted-Bildschirms startet die versteckte Mission By Invitation Only. Brich aus und nimm draußen die CPD Moreland 850 aus dem Polizeiauto mit offenem Kofferraum. Du musst sie getrennt von deiner Ausrüstung aufheben. Verpasst? Schau bei einem Stuhl auf der Terrasse hinter demselben Haus nach. Ob du vorher Kapitel 3 erreichen musst, ist je nach Guide unterschiedlich."
+    },
+    "es": {
+     "title": "Deja que te arresten en Capri y llévate una escopeta única",
+     "body": "Ve a Beacon Circle, en el centro de Capri, y contesta mal a un policía hasta que te arreste. No huyas ni pelees. En lugar de la pantalla Busted de siempre, empieza la misión oculta By Invitation Only. Escapa y, ya fuera, coge la CPD Moreland 850 del coche de policía con el maletero abierto. Se recoge aparte de tu equipo. Si se te pasó, mira junto a una silla en el patio trasero de la misma casa. Las guías no coinciden en si antes hay que llegar al capítulo 3."
+    },
+    "fr": {
+     "title": "Fais-toi arrêter à Capri pour obtenir un fusil à pompe unique",
+     "body": "Va à Beacon Circle, au centre de Capri, et réponds à un policier jusqu'à ce qu'il t'arrête. Ne fuis pas et ne te bats pas. Au lieu de l'écran Busted habituel, la mission cachée By Invitation Only démarre. Évade-toi puis, dehors, prends le CPD Moreland 850 dans la voiture de police au coffre ouvert. Il se ramasse à part de ton équipement. Tu l'as raté ? Regarde près d'une chaise sur la terrasse derrière la même maison. Les guides ne sont pas d'accord sur la nécessité d'atteindre d'abord le chapitre 3."
+    },
+    "it": {
+     "title": "Fatti arrestare a Capri per avere un fucile a pompa unico",
+     "body": "Vai a Beacon Circle, nel centro di Capri, e rispondi male a un poliziotto finché non ti arresta. Non scappare e non combattere. Al posto della solita schermata Busted parte la missione nascosta By Invitation Only. Evadi e, una volta fuori, prendi il CPD Moreland 850 dall'auto della polizia con il bagagliaio aperto. Va raccolto a parte rispetto al tuo equipaggiamento. Se l'hai perso, cerca vicino a una sedia sul patio dietro la stessa casa. Le guide non concordano sul fatto che serva prima arrivare al capitolo 3."
+    },
+    "pt": {
+     "title": "Seja preso em Capri e ganhe uma escopeta única",
+     "body": "Vá até Beacon Circle, no centro de Capri, e responda a um policial até ele prender você. Não fuja nem lute. Em vez da tela Busted de sempre, começa a missão secreta By Invitation Only. Escape e, do lado de fora, pegue a CPD Moreland 850 no carro da polícia com o porta-malas aberto. Ela é recolhida separadamente do seu equipamento. Se você deixou passar, procure perto de uma cadeira no pátio atrás da mesma casa. Os guias discordam se é preciso chegar antes ao capítulo 3."
+    },
+    "ru": {
+     "title": "Дайте себя арестовать в Capri и получите уникальный дробовик",
+     "body": "Идите на Beacon Circle в центре Capri и пререкайтесь с полицейским, пока он вас не арестует. Не убегайте и не деритесь. Вместо обычного экрана Busted начнётся скрытая миссия By Invitation Only. Выберитесь, а снаружи возьмите CPD Moreland 850 из полицейской машины с открытым багажником. Дробовик подбирается отдельно от вашего снаряжения. Если пропустили, поищите у стула на террасе за тем же домом. Гайды расходятся в том, нужно ли сначала дойти до главы 3."
+    },
+    "uk": {
+     "title": "Дайте себе заарештувати в Capri й отримайте унікальний дробовик",
+     "body": "Ідіть на Beacon Circle у центрі Capri та сперечайтеся з поліцейським, доки він вас не заарештує. Не тікайте й не бийтеся. Замість звичного екрана Busted почнеться прихована місія By Invitation Only. Виберіться, а надворі візьміть CPD Moreland 850 з поліцейської машини з відкритим багажником. Дробовик підбирається окремо від вашого спорядження. Якщо пропустили, пошукайте біля стільця на терасі за тим самим будинком. Гайди розходяться в тому, чи треба спершу дійти до розділу 3."
+    },
+    "pl": {
+     "title": "Daj się aresztować w Capri i zdobądź wyjątkową strzelbę",
+     "body": "Idź na Beacon Circle w centrum Capri i pyskuj policjantowi, aż cię aresztuje. Nie uciekaj i nie walcz. Zamiast zwykłego ekranu Busted zacznie się ukryta misja By Invitation Only. Ucieknij, a na zewnątrz weź CPD Moreland 850 z radiowozu z otwartym bagażnikiem. Strzelbę podnosi się osobno, niezależnie od twojego sprzętu. Jeśli ją przegapisz, szukaj przy krześle na tarasie za tym samym domem. Poradniki różnią się co do tego, czy trzeba najpierw dojść do rozdziału 3."
+    },
+    "ja": {
+     "title": "Capriで逮捕されると特別なショットガンが手に入る",
+     "body": "Capri中心部のBeacon Circleへ行き、逮捕されるまで警官に口答えを続けよう。逃げたり戦ったりしないこと。いつものBusted画面の代わりに、隠しミッション「By Invitation Only」が始まる。脱出したら、外にあるトランクの開いたパトカーからCPD Moreland 850を取ろう。自分の装備とは別に拾う必要がある。取り逃した場合は、同じ家の裏のテラスにある椅子のそばを探そう。先にチャプター3まで進む必要があるかは、ガイドによって意見が分かれている。"
+    },
+    "ko": {
+     "title": "Capri에서 체포되면 특별한 샷건을 얻는다",
+     "body": "Capri 중심의 Beacon Circle로 가서 체포될 때까지 경찰관에게 말대꾸하세요. 도망치거나 싸우지 마세요. 평소의 Busted 화면 대신 숨겨진 미션 By Invitation Only가 시작됩니다. 탈출한 뒤 밖에서 트렁크가 열린 경찰차에 있는 CPD Moreland 850을 챙기세요. 내 장비와는 따로 주워야 합니다. 놓쳤다면 같은 집 뒤쪽 테라스의 의자 옆을 확인하세요. 먼저 챕터 3까지 가야 하는지는 가이드마다 말이 다릅니다."
+    },
+    "nl": {
+     "title": "Laat je arresteren in Capri voor een uniek jachtgeweer",
+     "body": "Ga naar Beacon Circle in het centrum van Capri en geef een agent een grote mond tot hij je arresteert. Vlucht niet en vecht niet. In plaats van het gewone Busted-scherm begint de verborgen missie By Invitation Only. Breek uit en pak buiten de CPD Moreland 850 uit de politieauto met de open kofferbak. Je raapt hem apart op van je eigen uitrusting. Gemist? Kijk bij een stoel op het terras achter hetzelfde huis. Gidsen zijn het er niet over eens of je eerst hoofdstuk 3 moet bereiken."
+    },
+    "tr": {
+     "title": "Capri'de tutuklan, eşsiz bir pompalı tüfek kazan",
+     "body": "Capri'nin merkezindeki Beacon Circle'a git ve bir polise seni tutuklayana kadar karşılık ver. Kaçma, dövüşme. Alışılmış Busted ekranı yerine gizli görev By Invitation Only başlar. Kaç ve dışarıda bagajı açık polis arabasından CPD Moreland 850'yi al. Kendi ekipmanından ayrı olarak alınır. Kaçırdıysan aynı evin arkasındaki terasta bir sandalyenin yanına bak. Önce 3. Bölüm'e ulaşmak gerekip gerekmediği konusunda rehberler farklı şeyler söylüyor."
+    },
+    "vi": {
+     "title": "Để bị bắt ở Capri và nhận khẩu shotgun độc nhất",
+     "body": "Đến Beacon Circle ở trung tâm Capri và cãi lại một cảnh sát cho đến khi bị bắt. Đừng chạy hay đánh trả. Thay cho màn hình Busted quen thuộc, nhiệm vụ ẩn By Invitation Only sẽ bắt đầu. Hãy trốn thoát, rồi ra ngoài lấy CPD Moreland 850 từ chiếc xe cảnh sát đang mở cốp. Súng này phải nhặt riêng với đồ của bạn. Nếu bỏ lỡ, hãy tìm cạnh một chiếc ghế ở hiên sau của chính ngôi nhà đó. Các hướng dẫn chưa thống nhất việc có cần đến Chương 3 trước hay không."
+    },
+    "el": {
+     "title": "Άσε να σε συλλάβουν στο Capri και πάρε μια μοναδική καραμπίνα",
+     "body": "Πήγαινε στο Beacon Circle, στο κέντρο του Capri, και αντιμίλα σε έναν αστυνομικό μέχρι να σε συλλάβει. Μην τρέξεις και μην παλέψεις. Αντί για τη συνηθισμένη οθόνη Busted ξεκινά η κρυφή αποστολή By Invitation Only. Δραπέτευσε και έξω πάρε το CPD Moreland 850 από το περιπολικό με το ανοιχτό πορτμπαγκάζ. Το μαζεύεις ξεχωριστά από τον εξοπλισμό σου. Αν το έχασες, ψάξε δίπλα σε μια καρέκλα στη βεράντα πίσω από το ίδιο σπίτι. Οι οδηγοί διαφωνούν για το αν πρέπει πρώτα να φτάσεις στο Κεφάλαιο 3."
+    },
+    "zh": {
+     "title": "在 Capri 被捕，就能拿到獨特霰彈槍",
+     "body": "前往 Capri 中心的 Beacon Circle，不斷跟警察頂嘴，直到被逮捕。別逃跑，也別動手。這時不會出現平常的 Busted 畫面，而是開始隱藏任務 By Invitation Only。逃出去後，在外面那輛打開後車廂的警車上拿走 CPD Moreland 850。它要和你自己的裝備分開拾取。如果錯過了，可以到同一棟房子後方露台的椅子旁找找。至於是否要先進行到第 3 章，各攻略說法不一。"
+    },
+    "th": {
+     "title": "ยอมให้จับที่ Capri แล้วรับปืนลูกซองพิเศษ",
+     "body": "ไปที่ Beacon Circle ใจกลาง Capri แล้วเถียงตำรวจไปเรื่อย ๆ จนโดนจับ อย่าหนีและอย่าสู้ แทนที่จะขึ้นหน้าจอ Busted ตามปกติ ภารกิจลับ By Invitation Only จะเริ่มขึ้น แหกออกมาแล้วหยิบ CPD Moreland 850 จากรถตำรวจที่เปิดท้ายไว้ด้านนอก ปืนนี้ต้องเก็บแยกจากอุปกรณ์ของคุณ ถ้าพลาดไป ให้ลองดูข้างเก้าอี้ที่ลานหลังบ้านหลังเดิม ไกด์แต่ละแห่งยังบอกไม่ตรงกันว่าต้องไปถึงบทที่ 3 ก่อนหรือไม่"
+    },
+    "id": {
+     "title": "Biarkan dirimu ditangkap di Capri demi shotgun unik",
+     "body": "Pergi ke Beacon Circle di pusat Capri dan bantah seorang polisi sampai kamu ditangkap. Jangan lari atau melawan. Alih-alih layar Busted yang biasa, misi tersembunyi By Invitation Only akan dimulai. Kabur, lalu di luar ambil CPD Moreland 850 dari mobil polisi yang bagasinya terbuka. Senjata ini diambil terpisah dari perlengkapanmu. Kalau terlewat, cari di dekat kursi di teras belakang rumah yang sama. Panduan berbeda pendapat soal perlu tidaknya mencapai Bab 3 dulu."
+    }
+   }
+  },
+  {
+   "id": "find_scam_call_center",
+   "date": "2026-12-31",
+   "kind": "find",
+   "title": "A secret scam call center hides above a shop in Ambrosia",
+   "body": "In the north of Ambrosia, look for the street door by the bank. Players open it with a Snap Gun, go up to the top floor, follow the yellow hallway and use the Snap Gun again on the office door. Inside are racks of wired phones, a board with the scammers' earnings and a Top Targets wall of mostly elderly victims. The safe on the filing cabinet needs no code. No mission is known here, and nobody is in the office. The pin marks the shop next to the bank.",
+   "source": "Player clip shared by GTA VI Centre, reported by GameRant, Dexerto and GTA Vibes",
+   "link": "https://www.gtavibes.com/guides/gta-6-scam-call-center-location-ambrosia-safe",
+   "pin": "G1297",
+   "tr": {
+    "de": {
+     "title": "Über einem Laden in Ambrosia versteckt sich ein Betrüger-Callcenter",
+     "body": "Such im Norden von Ambrosia die Haustür an der Straße bei der Bank. Spieler öffnen sie mit einer Snap Gun, gehen ins oberste Stockwerk, folgen dem gelben Flur und nutzen die Snap Gun noch einmal an der Bürotür. Drinnen findest du Regale voller verkabelter Handys, eine Tafel mit den Einnahmen der Betrüger und eine Top-Targets-Wand mit meist älteren Opfern. Der Safe auf dem Aktenschrank braucht keinen Code. Eine Mission ist hier nicht bekannt, und das Büro ist leer. Der Pin zeigt den Laden neben der Bank."
+    },
+    "es": {
+     "title": "Un centro de llamadas de estafadores se esconde sobre una tienda de Ambrosia",
+     "body": "En el norte de Ambrosia, busca la puerta de la calle junto al banco. Los jugadores la abren con una Snap Gun, suben a la última planta, siguen el pasillo amarillo y usan otra vez la Snap Gun en la puerta de la oficina. Dentro hay estantes de móviles conectados, una pizarra con las ganancias de los estafadores y un muro Top Targets con víctimas casi todas mayores. La caja fuerte sobre el archivador no necesita código. No se conoce ninguna misión aquí y la oficina está vacía. El pin marca la tienda junto al banco."
+    },
+    "fr": {
+     "title": "Un centre d'appels d'arnaqueurs se cache au-dessus d'une boutique d'Ambrosia",
+     "body": "Dans le nord d'Ambrosia, cherche la porte sur rue près de la banque. Les joueurs l'ouvrent avec un Snap Gun, montent au dernier étage, suivent le couloir jaune et réutilisent le Snap Gun sur la porte du bureau. À l'intérieur : des rangées de téléphones câblés, un tableau avec les gains des arnaqueurs et un mur Top Targets de victimes surtout âgées. Le coffre posé sur le classeur n'a pas besoin de code. Aucune mission n'est connue ici et le bureau est vide. Le repère indique la boutique à côté de la banque."
+    },
+    "it": {
+     "title": "Un call center di truffatori si nasconde sopra un negozio di Ambrosia",
+     "body": "Nel nord di Ambrosia cerca la porta sulla strada vicino alla banca. I giocatori la aprono con una Snap Gun, salgono all'ultimo piano, seguono il corridoio giallo e usano di nuovo la Snap Gun sulla porta dell'ufficio. Dentro ci sono scaffali di telefoni collegati, una lavagna con i guadagni dei truffatori e una parete Top Targets con vittime quasi tutte anziane. La cassaforte sullo schedario non richiede codice. Non si conosce nessuna missione qui e l'ufficio è vuoto. Il segnaposto indica il negozio accanto alla banca."
+    },
+    "pt": {
+     "title": "Uma central de golpes se esconde em cima de uma loja em Ambrosia",
+     "body": "No norte de Ambrosia, procure a porta da rua perto do banco. Os jogadores a abrem com uma Snap Gun, sobem até o último andar, seguem o corredor amarelo e usam a Snap Gun de novo na porta do escritório. Lá dentro há prateleiras de celulares ligados por cabos, um quadro com os ganhos dos golpistas e uma parede Top Targets com vítimas quase todas idosas. O cofre em cima do arquivo não precisa de código. Nenhuma missão é conhecida aqui e o escritório está vazio. O marcador mostra a loja ao lado do banco."
+    },
+    "ru": {
+     "title": "Над магазином в Ambrosia спрятан колл-центр мошенников",
+     "body": "На севере Ambrosia найдите дверь с улицы рядом с банком. Игроки открывают её с помощью Snap Gun, поднимаются на верхний этаж, идут по жёлтому коридору и снова применяют Snap Gun на двери офиса. Внутри стойки с подключёнными телефонами, доска с заработком мошенников и стена Top Targets с фото жертв, в основном пожилых. Сейфу на картотечном шкафу код не нужен. Миссий здесь пока не нашли, и в офисе никого нет. Метка стоит на магазине рядом с банком."
+    },
+    "uk": {
+     "title": "Над крамницею в Ambrosia сховано кол-центр шахраїв",
+     "body": "На півночі Ambrosia знайдіть двері з вулиці біля банку. Гравці відчиняють їх за допомогою Snap Gun, піднімаються на верхній поверх, ідуть жовтим коридором і знову використовують Snap Gun на дверях офісу. Усередині стійки з під'єднаними телефонами, дошка із заробітком шахраїв і стіна Top Targets з фото жертв, здебільшого літніх. Сейфу на картотечній шафі код не потрібен. Місій тут поки не знайшли, і в офісі нікого немає. Мітка стоїть на крамниці поруч із банком."
+    },
+    "pl": {
+     "title": "Nad sklepem w Ambrosia ukryto call center oszustów",
+     "body": "W północnej części Ambrosia poszukaj drzwi od ulicy przy banku. Gracze otwierają je za pomocą Snap Gun, wchodzą na najwyższe piętro, idą żółtym korytarzem i ponownie używają Snap Gun na drzwiach biura. W środku są stojaki z podłączonymi telefonami, tablica z zarobkami oszustów i ściana Top Targets ze zdjęciami ofiar, głównie starszych osób. Sejf na szafce na dokumenty nie wymaga kodu. Nie znaleziono tu żadnej misji, a biuro jest puste. Pinezka wskazuje sklep obok banku."
+    },
+    "ja": {
+     "title": "Ambrosiaの店の上に詐欺コールセンターが隠れている",
+     "body": "Ambrosia北部で、銀行のそばにある通り沿いのドアを探そう。プレイヤーたちはSnap Gunで開け、最上階へ上がり、黄色い廊下を進んで、オフィスのドアにもう一度Snap Gunを使っている。中には配線されたスマホの棚、詐欺師の稼ぎを書いたボード、主に高齢の被害者の写真が並ぶ「Top Targets」の壁がある。書類棚の上の金庫はコード不要。ここで始まるミッションは見つかっておらず、オフィスは無人だ。ピンは銀行の隣の店を示している。"
+    },
+    "ko": {
+     "title": "Ambrosia의 한 가게 위에 사기 콜센터가 숨어 있다",
+     "body": "Ambrosia 북쪽에서 은행 옆 길가의 문을 찾으세요. 플레이어들은 Snap Gun으로 문을 열고 꼭대기 층으로 올라가 노란 복도를 따라간 뒤, 사무실 문에 Snap Gun을 한 번 더 씁니다. 안에는 케이블로 연결된 휴대폰 선반, 사기꾼들의 수입을 적은 보드, 대부분 노인인 피해자 사진이 붙은 Top Targets 벽이 있습니다. 서류함 위의 금고는 코드가 필요 없습니다. 여기서 알려진 미션은 없고 사무실은 비어 있습니다. 핀은 은행 옆 가게를 가리킵니다."
+    },
+    "nl": {
+     "title": "Boven een winkel in Ambrosia zit een geheim oplichterscallcenter",
+     "body": "Zoek in het noorden van Ambrosia de deur aan de straat bij de bank. Spelers openen die met een Snap Gun, gaan naar de bovenste verdieping, volgen de gele gang en gebruiken de Snap Gun nog eens op de kantoordeur. Binnen staan rekken met aangesloten telefoons, een bord met de opbrengst van de oplichters en een Top Targets-muur met vooral oudere slachtoffers. De kluis op de archiefkast heeft geen code nodig. Er is hier geen missie bekend en het kantoor is leeg. De pin wijst de winkel naast de bank aan."
+    },
+    "tr": {
+     "title": "Ambrosia'da bir dükkanın üstünde gizli dolandırıcı çağrı merkezi var",
+     "body": "Ambrosia'nın kuzeyinde, bankanın yanındaki sokak kapısını ara. Oyuncular kapıyı Snap Gun ile açıyor, en üst kata çıkıyor, sarı koridoru izliyor ve ofis kapısında Snap Gun'ı bir kez daha kullanıyor. İçeride kablolu telefon rafları, dolandırıcıların kazancını gösteren bir tahta ve çoğu yaşlı kurbanların olduğu bir Top Targets duvarı var. Dosya dolabının üstündeki kasa kod istemiyor. Burada bilinen bir görev yok ve ofis boş. İğne, bankanın yanındaki dükkanı gösteriyor."
+    },
+    "vi": {
+     "title": "Tổng đài lừa đảo bí mật ẩn trên một cửa hàng ở Ambrosia",
+     "body": "Ở phía bắc Ambrosia, hãy tìm cánh cửa trên phố cạnh ngân hàng. Người chơi mở cửa bằng Snap Gun, lên tầng trên cùng, đi theo hành lang màu vàng rồi dùng Snap Gun lần nữa ở cửa văn phòng. Bên trong có các giá điện thoại nối dây, bảng ghi thu nhập của nhóm lừa đảo và bức tường Top Targets với nạn nhân chủ yếu là người cao tuổi. Két sắt trên tủ hồ sơ không cần mã. Chưa ai tìm thấy nhiệm vụ nào ở đây và văn phòng không có người. Ghim đánh dấu cửa hàng cạnh ngân hàng."
+    },
+    "el": {
+     "title": "Ένα τηλεφωνικό κέντρο απατεώνων κρύβεται πάνω από μαγαζί στην Ambrosia",
+     "body": "Στα βόρεια της Ambrosia, ψάξε την πόρτα του δρόμου δίπλα στην τράπεζα. Οι παίκτες την ανοίγουν με Snap Gun, ανεβαίνουν στον τελευταίο όροφο, ακολουθούν τον κίτρινο διάδρομο και χρησιμοποιούν ξανά το Snap Gun στην πόρτα του γραφείου. Μέσα υπάρχουν ράφια με συνδεδεμένα κινητά, ένας πίνακας με τα κέρδη των απατεώνων και ένας τοίχος Top Targets με κυρίως ηλικιωμένα θύματα. Το χρηματοκιβώτιο πάνω στην αρχειοθήκη δεν θέλει κωδικό. Δεν είναι γνωστή κάποια αποστολή εδώ και το γραφείο είναι άδειο. Η πινέζα δείχνει το μαγαζί δίπλα στην τράπεζα."
+    },
+    "zh": {
+     "title": "Ambrosia 一家商店樓上藏著詐騙電話中心",
+     "body": "在 Ambrosia 北部，找銀行旁邊臨街的門。玩家用 Snap Gun 開門，上到頂樓，沿著黃色走廊前進，再用一次 Snap Gun 打開辦公室的門。裡面有一排排接線的手機、寫著詐騙集團收入的白板，還有一面 Top Targets 牆，貼著多為長者的受害者照片。檔案櫃上的保險箱不需要密碼。目前這裡沒有已知任務，辦公室也空無一人。圖釘標示的是銀行旁的商店。"
+    },
+    "th": {
+     "title": "ศูนย์คอลเซ็นเตอร์มิจฉาชีพซ่อนอยู่เหนือร้านค้าใน Ambrosia",
+     "body": "ทางเหนือของ Ambrosia ให้มองหาประตูริมถนนข้างธนาคาร ผู้เล่นใช้ Snap Gun เปิดประตู ขึ้นไปชั้นบนสุด เดินตามทางเดินสีเหลือง แล้วใช้ Snap Gun อีกครั้งที่ประตูสำนักงาน ข้างในมีชั้นวางโทรศัพท์ที่ต่อสายไว้ กระดานบอกรายได้ของแก๊ง และผนัง Top Targets ที่มีรูปเหยื่อซึ่งส่วนใหญ่เป็นผู้สูงอายุ ตู้เซฟบนตู้เอกสารไม่ต้องใช้รหัส ยังไม่พบภารกิจที่นี่ และไม่มีใครอยู่ในสำนักงาน หมุดชี้ไปที่ร้านค้าข้างธนาคาร"
+    },
+    "id": {
+     "title": "Call center penipu rahasia tersembunyi di atas toko di Ambrosia",
+     "body": "Di utara Ambrosia, cari pintu di pinggir jalan dekat bank. Pemain membukanya dengan Snap Gun, naik ke lantai teratas, mengikuti lorong kuning, lalu memakai Snap Gun lagi di pintu kantor. Di dalamnya ada rak ponsel yang terhubung kabel, papan penghasilan para penipu, dan dinding Top Targets berisi korban yang kebanyakan lansia. Brankas di atas lemari arsip tidak butuh kode. Belum ada misi yang diketahui di sini dan kantornya kosong. Pin menandai toko di sebelah bank."
+    }
+   }
+  },
+  {
+   "id": "find_teddy_bear_factory",
+   "date": "2026-12-31",
+   "kind": "find",
+   "title": "A teddy bear factory near Hamlet is full of loot",
+   "body": "Southeast of Hamlet, find the long red Apollo Aggregates warehouse just past three big pools by the highway. Break open the gray side door. The crew inside is already dead, so there is no fight. Take the stash bag with about $6,000 in marked bills, the cocaine hidden among the teddy bears and the guns lying around. The office safe needs no code and holds the silver Leroy Rook card. You can go as early as Chapter 1.",
+   "source": "Player finds, reported by KeenGamer and The Click",
+   "link": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+   "pin": "L2453",
+   "tr": {
+    "de": {
+     "title": "Eine Teddybärenfabrik bei Hamlet ist voller Beute",
+     "body": "Südöstlich von Hamlet steht das lange rote Lagerhaus von Apollo Aggregates, gleich hinter drei großen Becken an der Schnellstraße. Brich die graue Seitentür auf. Die Bande drinnen ist schon tot, es gibt also keinen Kampf. Nimm die Tasche mit etwa 6.000 $ in markierten Scheinen, das zwischen den Teddys versteckte Kokain und die herumliegenden Waffen mit. Der Safe im Büro braucht keinen Code und enthält die silberne Leroy-Rook-Karte. Das geht schon ab Kapitel 1."
+    },
+    "es": {
+     "title": "Una fábrica de ositos cerca de Hamlet está llena de botín",
+     "body": "Al sureste de Hamlet está el largo almacén rojo de Apollo Aggregates, justo después de tres grandes balsas junto a la autopista. Fuerza la puerta lateral gris. La banda de dentro ya está muerta, así que no hay pelea. Llévate la bolsa con unos 6.000 $ en billetes marcados, la cocaína escondida entre los ositos y las armas que hay por ahí. La caja fuerte de la oficina no necesita código y guarda la carta plateada de Leroy Rook. Puedes ir ya desde el capítulo 1."
+    },
+    "fr": {
+     "title": "Une usine d'ours en peluche près de Hamlet regorge de butin",
+     "body": "Au sud-est de Hamlet, trouve le long entrepôt rouge Apollo Aggregates, juste après trois grands bassins au bord de la route. Force la porte latérale grise. La bande à l'intérieur est déjà morte, donc pas de combat. Prends le sac avec environ 6 000 $ en billets marqués, la cocaïne cachée parmi les peluches et les armes qui traînent. Le coffre du bureau n'a pas besoin de code et contient la carte Leroy Rook argentée. C'est possible dès le chapitre 1."
+    },
+    "it": {
+     "title": "Una fabbrica di orsacchiotti vicino a Hamlet è piena di bottino",
+     "body": "A sud-est di Hamlet c'è il lungo magazzino rosso di Apollo Aggregates, subito dopo tre grandi vasche accanto alla statale. Forza la porta laterale grigia. La banda all'interno è già morta, quindi niente scontri. Prendi la borsa con circa 6.000 $ in banconote segnate, la cocaina nascosta tra gli orsacchiotti e le armi in giro. La cassaforte dell'ufficio non richiede codice e contiene la carta Leroy Rook argento. Puoi andarci già dal capitolo 1."
+    },
+    "pt": {
+     "title": "Uma fábrica de ursinhos perto de Hamlet está cheia de saque",
+     "body": "A sudeste de Hamlet fica o longo galpão vermelho da Apollo Aggregates, logo depois de três grandes tanques ao lado da rodovia. Arrombe a porta lateral cinza. A quadrilha lá dentro já está morta, então não há luta. Pegue a bolsa com cerca de US$ 6.000 em notas marcadas, a cocaína escondida entre os ursinhos e as armas espalhadas. O cofre do escritório não precisa de código e guarda a carta prateada de Leroy Rook. Dá para ir já no capítulo 1."
+    },
+    "ru": {
+     "title": "Фабрика плюшевых мишек у Hamlet полна добычи",
+     "body": "К юго-востоку от Hamlet стоит длинный красный склад Apollo Aggregates, сразу за тремя большими бассейнами у шоссе. Взломайте серую боковую дверь. Банда внутри уже мертва, так что драться не придётся. Заберите сумку примерно с 6000 $ мечеными купюрами, кокаин, спрятанный среди мишек, и лежащее вокруг оружие. Сейфу в офисе код не нужен, внутри серебряная карта Leroy Rook. Прийти можно уже в главе 1."
+    },
+    "uk": {
+     "title": "Фабрика плюшевих ведмедиків біля Hamlet повна здобичі",
+     "body": "На південний схід від Hamlet стоїть довгий червоний склад Apollo Aggregates, одразу за трьома великими басейнами біля шосе. Зламайте сірі бічні двері. Банда всередині вже мертва, тож битися не доведеться. Заберіть сумку приблизно з 6000 $ міченими купюрами, кокаїн, схований серед ведмедиків, і зброю, що лежить довкола. Сейфу в офісі код не потрібен, усередині срібна картка Leroy Rook. Прийти можна вже в розділі 1."
+    },
+    "pl": {
+     "title": "Fabryka pluszowych misiów koło Hamlet jest pełna łupów",
+     "body": "Na południowy wschód od Hamlet stoi długi czerwony magazyn Apollo Aggregates, tuż za trzema dużymi zbiornikami przy szosie. Wyłam szare boczne drzwi. Gang w środku już nie żyje, więc nie ma walki. Zabierz torbę z około 6000 $ w znaczonych banknotach, kokainę ukrytą wśród misiów i leżącą wokół broń. Sejf w biurze nie wymaga kodu i kryje srebrną kartę Leroy Rook. Możesz tam iść już w rozdziale 1."
+    },
+    "ja": {
+     "title": "Hamlet近くのテディベア工場はお宝だらけ",
+     "body": "Hamletの南東、幹線道路沿いの3つの大きな池のすぐ先に、Apollo Aggregatesの細長い赤い倉庫がある。灰色の横のドアをこじ開けよう。中の一味はすでに死んでいるので戦闘はない。印付き紙幣約6,000ドル入りのバッグ、テディベアに紛れたコカイン、置いてある銃を回収しよう。オフィスの金庫はコード不要で、Leroy Rookのシルバーカードが入っている。チャプター1から行ける。"
+    },
+    "ko": {
+     "title": "Hamlet 근처 곰인형 공장에 전리품이 가득하다",
+     "body": "Hamlet 남동쪽, 고속도로 옆 큰 웅덩이 세 개를 막 지난 곳에 길쭉한 빨간색 Apollo Aggregates 창고가 있습니다. 회색 옆문을 부수고 들어가세요. 안의 일당은 이미 죽어 있어 싸울 일이 없습니다. 표시된 지폐 약 6,000달러가 든 가방, 곰인형 사이에 숨긴 코카인, 주변에 놓인 총을 챙기세요. 사무실 금고는 코드가 필요 없고 Leroy Rook 실버 카드가 들어 있습니다. 챕터 1부터 갈 수 있습니다."
+    },
+    "nl": {
+     "title": "Een teddyberenfabriek bij Hamlet ligt vol buit",
+     "body": "Ten zuidoosten van Hamlet staat het lange rode magazijn van Apollo Aggregates, net voorbij drie grote bassins langs de snelweg. Breek de grijze zijdeur open. De bende binnen is al dood, dus je hoeft niet te vechten. Pak de tas met ongeveer $6.000 aan gemerkte biljetten, de cocaïne tussen de teddyberen en de wapens die er liggen. De kluis in het kantoor heeft geen code nodig en bevat de zilveren Leroy Rook-kaart. Je kunt er al in hoofdstuk 1 heen."
+    },
+    "tr": {
+     "title": "Hamlet yakınındaki oyuncak ayı fabrikası ganimet dolu",
+     "body": "Hamlet'in güneydoğusunda, otoyolun yanındaki üç büyük havuzun hemen ilerisinde Apollo Aggregates'in uzun kırmızı deposunu bul. Gri yan kapıyı kırıp aç. İçerideki çete çoktan ölmüş, yani çatışma yok. İşaretli banknotlarla yaklaşık 6.000 $ bulunan çantayı, oyuncak ayıların arasındaki kokaini ve ortadaki silahları al. Ofisteki kasa kod istemiyor ve içinde gümüş Leroy Rook kartı var. 1. Bölüm'den itibaren gidebilirsin."
+    },
+    "vi": {
+     "title": "Xưởng gấu bông gần Hamlet chứa đầy chiến lợi phẩm",
+     "body": "Ở phía đông nam Hamlet, hãy tìm nhà kho dài màu đỏ của Apollo Aggregates, ngay sau ba hồ nước lớn bên đường cao tốc. Phá cánh cửa hông màu xám. Băng nhóm bên trong đã chết nên không phải đánh nhau. Hãy lấy túi tiền có khoảng 6.000 $ tiền bị đánh dấu, số cocaine giấu giữa đám gấu bông và những khẩu súng nằm quanh đó. Két sắt trong văn phòng không cần mã và chứa thẻ Leroy Rook bạc. Bạn có thể đến ngay từ Chương 1."
+    },
+    "el": {
+     "title": "Ένα εργοστάσιο με αρκουδάκια κοντά στο Hamlet είναι γεμάτο λάφυρα",
+     "body": "Νοτιοανατολικά του Hamlet, βρες τη μακριά κόκκινη αποθήκη της Apollo Aggregates, αμέσως μετά από τρεις μεγάλες δεξαμενές δίπλα στον αυτοκινητόδρομο. Παραβίασε την γκρίζα πλαϊνή πόρτα. Η συμμορία μέσα είναι ήδη νεκρή, οπότε δεν υπάρχει μάχη. Πάρε την τσάντα με περίπου 6.000 $ σε σημαδεμένα χαρτονομίσματα, την κοκαΐνη που κρύβεται ανάμεσα στα αρκουδάκια και τα όπλα τριγύρω. Το χρηματοκιβώτιο του γραφείου δεν θέλει κωδικό και έχει την ασημένια κάρτα Leroy Rook. Μπορείς να πας ήδη από το Κεφάλαιο 1."
+    },
+    "zh": {
+     "title": "Hamlet 附近的泰迪熊工廠滿是戰利品",
+     "body": "在 Hamlet 東南方，公路旁三個大水池的後面，有一座長長的紅色 Apollo Aggregates 倉庫。撬開灰色側門。裡面的幫派早已死亡，不用戰鬥。拿走裝有約 6,000 美元標記鈔票的袋子、藏在泰迪熊之間的古柯鹼，以及散落的槍枝。辦公室的保險箱不需要密碼，裡面有銀色 Leroy Rook 卡。第 1 章就能去。"
+    },
+    "th": {
+     "title": "โรงงานตุ๊กตาหมีใกล้ Hamlet เต็มไปด้วยของมีค่า",
+     "body": "ทางตะวันออกเฉียงใต้ของ Hamlet ให้มองหาโกดังสีแดงยาวของ Apollo Aggregates ถัดจากบ่อน้ำใหญ่สามบ่อริมทางหลวง พังประตูข้างสีเทาเข้าไป แก๊งข้างในตายหมดแล้วจึงไม่ต้องสู้ เก็บกระเป๋าที่มีธนบัตรทำเครื่องหมายราว 6,000 ดอลลาร์ โคเคนที่ซ่อนอยู่ในกองตุ๊กตาหมี และปืนที่วางอยู่ ตู้เซฟในสำนักงานไม่ต้องใช้รหัสและมีการ์ด Leroy Rook สีเงิน ไปได้ตั้งแต่บทที่ 1"
+    },
+    "id": {
+     "title": "Pabrik boneka beruang dekat Hamlet penuh jarahan",
+     "body": "Di tenggara Hamlet, cari gudang merah panjang milik Apollo Aggregates, tepat setelah tiga kolam besar di tepi jalan raya. Dobrak pintu samping abu-abu. Komplotan di dalam sudah tewas, jadi tidak ada pertarungan. Ambil tas berisi sekitar $6.000 uang bertanda, kokain yang disembunyikan di antara boneka beruang, dan senjata yang tergeletak. Brankas di kantor tidak butuh kode dan berisi kartu Leroy Rook perak. Kamu bisa ke sana sejak Bab 1."
+    }
+   }
+  },
   {
    "id": "find_fireworks_truck",
    "date": "2026-12-30",
